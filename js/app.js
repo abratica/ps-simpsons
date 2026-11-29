@@ -243,17 +243,22 @@
       var count = sec.style === "prose" ? null
         : sec.style === "walkthrough" ? sec.items.filter(function (b) { return b.text; }).length
         : sec.items.length;
-      // The walkthrough stands on its own; every other section goes inside the Index drop-down.
+      // The walkthrough stands on its own; every other section goes inside the Deep Dive drop-down.
       if (sec.style === "walkthrough") html += card(sec.title, count, body, " walk", sec.id);
       else { indexHTML += card(sec.title, count, body, "", sec.id); indexCount += 1; }
       // Everything after the walkthrough is the index: the same notes, sorted by type.
 
     });
 
-    if (indexCount) html += card("Index", indexCount, indexHTML, " index", "index");
-    return html + card("Sources", order.length, '<ol class="srclist">' + order.map(function (k) {
-      return '<li><a href="' + esc(ep.sources[k].url) + '" target="_blank" rel="noopener">' + esc(ep.sources[k].title) + '</a></li>';
-    }).join("") + '</ol>', " small") +
+    // Sources sit at the bottom of Deep Dive.
+    if (order.length) {
+      indexHTML += card("Sources", order.length, '<ol class="srclist">' + order.map(function (k) {
+        return '<li><a href="' + esc(ep.sources[k].url) + '" target="_blank" rel="noopener">' + esc(ep.sources[k].title) + '</a></li>';
+      }).join("") + '</ol>', " small", "sources");
+      indexCount += 1;
+    }
+    if (indexCount) html += card("Deep Dive", indexCount, indexHTML, " index", "index");
+    return html +
       '<a class="tmdb" href="' + tmdbURL(ep) + '" target="_blank" rel="noopener">View on TMDB <span aria-hidden="true">↗</span></a>';
   }
 

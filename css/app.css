@@ -198,7 +198,7 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
   color: var(--ink); font: 700 13px var(--sans); cursor: pointer;
 }
 .ititle { font-weight: 700; margin-bottom: 2px !important; }
-/* Index: one drop-down holding every section after the walkthrough */
+/* Deep Dive: one drop-down holding every section after the walkthrough, plus Sources */
 .card.index > .cbody { padding: 0 10px 10px; }
 .card.index .card { background: var(--soft); border-color: transparent; box-shadow: none; margin-bottom: 8px; }
 .card.index .card:last-child { margin-bottom: 0; }
