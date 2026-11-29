@@ -1,0 +1,196 @@
+{
+  "id": "s01e03",
+  "season": 1,
+  "episode": 3,
+  "prodCode": "7G03",
+  "title": "Homer's Odyssey",
+  "airDate": "1990-01-21",
+  "writer": "Jay Kogen & Wallace Wolodarsky",
+  "director": "Wes Archer",
+  "runtime": "23 min",
+  "still": null,
+  "tmdbStill": null,
+  "sections": [
+    {
+      "id": "walkthrough",
+      "title": "Episode Walkthrough",
+      "style": "walkthrough",
+      "items": [
+        { "act": "Act One" },
+        { "scene": "The field trip", "text": "Mrs. Krabappel lines up Bart's class for a trip to the Springfield Nuclear Power Plant, with a warning not to repeat their infamous visit to the state prison. Otto pulls up in the bus, and Bart is thrilled to talk tattoos with him.", "src": ["snpp", "wsquotes", "fandom"] },
+        { "scene": "The bus ride", "text": "Bart gets stuck next to Wendell, who gets carsick on every ride, while Sherri and Terri make trouble behind him. When the twins get him yelling, Krabappel's punishment is making him sing for the class, which he enjoys way too much. Otto takes a shortcut past the dump and the prison.", "src": ["fandom", "tvtropes", "snpp"] },
+        { "scene": "Smilin' Joe Fission", "text": "At the plant, Smithers shows the class a corny nuclear-energy cartoon starring Smilin' Joe Fission, a grinning atom who makes radioactive waste sound like nothing to worry about.", "src": ["wiki", "snpp", "wsrefs"] },
+        { "scene": "The tour", "text": "On the tour, Sherri and Terri tell Bart that their dad, a supervisor, says Homer is incompetent. Bart has to ask what that means. Down below, Homer is lounging in a cart with a doughnut.", "src": ["fandom", "wsquotes", "snpp"] },
+        { "scene": "The crash", "text": "Bart waves to his dad from the catwalk, Homer waves back without looking, and his cart smashes into a vent pipe. The twins' father fires him on the spot, right in front of Bart's class.", "src": ["wiki", "fandom", "tvtropes"] },
+        { "act": "Act Two" },
+        { "scene": "Breakfast pep talk", "text": "The next morning Lisa has circled job listings and the family tries to cheer Homer up. It's a sweet scene, and Homer is too down to take any of it in.", "src": ["snpp", "fandom"] },
+        { "scene": "The job hunt", "text": "Homer spends the day getting doors slammed in his face. The last door to close on him is his own: Bart tells him not to give up, then shuts it.", "src": ["snpp", "tvtropes"] },
+        { "scene": "Moe's", "text": "At Moe's, Homer feels sorry for himself while Bart prank-calls the bar from home and Lisa laughs along. Homer finds out he's broke, and Moe won't let him run a tab.", "src": ["snpp", "fandom", "tvtropes"] },
+        { "scene": "Marge goes back to work", "text": "That night Homer can't sleep, and Marge offers to go back to her old job as a roller-skating waitress. Homer now can't even provide for his family, and it hits him hard.", "src": ["snpp", "fandom"] },
+        { "scene": "The unemployed whale", "text": "With Marge at work, Homer lies on the couch all day and ignores the kids. A Duff ad on TV sends him to the fridge, which is empty, so he breaks open Bart's piggy bank and finds there isn't even enough for one beer. It's rock bottom.", "src": ["fandom", "tvtropes", "wsquotes"] },
+        { "scene": "The note", "text": "Homer leaves a goodbye note and walks out, planning to take his own life. Lisa finds the note and the family runs after him. The show plays this part completely straight.", "src": ["wiki", "fandom", "tvtropes"] },
+        { "act": "Act Three" },
+        { "scene": "The bridge", "text": "Racing to the bridge, Marge and the kids are nearly hit by a car at an intersection with no stop sign, and Homer shoves them out of the way. Saving his family gives him a new purpose: that corner needs a stop sign.", "src": ["wiki", "fandom", "tvtropes"] },
+        { "scene": "City Hall", "text": "At the city council, Chief Wiggum is busy hunting a graffiti vandal called El Barto. Then Homer makes his pitch, and the stop sign is approved.", "src": ["snpp", "wsquotes", "fandom"] },
+        { "scene": "The safety crusade", "text": "Homer doesn't stop at one sign. A montage of signs, speed bumps and newspaper headlines shows him becoming Springfield's safety crusader. Then he decides the biggest danger in town is the power plant.", "src": ["wiki", "snpp", "wsrefs"] },
+        { "scene": "The rally", "text": "Homer leads a crowd outside the plant with a megaphone, telling them their lives are in the hands of incompetent people, and he should know. Mr. Burns watches from his window and has Smithers bring him up.", "src": ["snpp", "wsquotes", "fandom"] },
+        { "scene": "Burns' offer", "text": "Burns offers Homer a new job: plant safety inspector, with a big raise. He gives Homer until the hourglass runs out to decide, then sends him to the balcony to tell the crowd the plant is safe.", "src": ["wiki", "snpp", "fandom"] },
+        { "scene": "The balcony", "text": "Homer can't bring himself to sell out the crowd, so he levels with them and tells them they'll have to fight on without him. He's the new safety inspector, with a big fat raise. He celebrates on the ledge, falls off, and the crowd catches him and carries him off cheering.", "src": ["wiki", "snpp", "fandom"] }
+      ]
+    },
+    {
+      "id": "opening",
+      "title": "Opening",
+      "style": "opening",
+      "items": [
+        { "tag": "Chalkboard", "text": "I will not skateboard in the halls", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Couch gag", "text": "The family rushes onto the couch, and it collapses under them.", "src": ["wiki", "wikisimpsons", "tvtropes"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "plot",
+      "title": "Plot",
+      "style": "prose",
+      "items": [
+        { "text": "Bart's class takes a field trip to the Springfield Nuclear Power Plant. When Bart waves to Homer from the catwalk, Homer waves back, crashes his cart into a vent pipe, and is fired on the spot by his supervisor, whose twin daughters are in Bart's class.", "src": ["wiki", "fandom"] },
+        { "text": "Homer can't find another job. Marge goes back to work, and Homer sinks into the couch. When he breaks into Bart's piggy bank for beer money and comes up short, he decides his family would be better off without him, leaves a note, and heads for a bridge.", "src": ["wiki", "fandom", "tvtropes"] },
+        { "text": "His family chases after him and is nearly hit by a car at an intersection with no stop sign. Homer pulls them to safety and finds a new purpose: he gets the city to put up a stop sign, then becomes Springfield's safety crusader, plastering the town with signs and leading a protest against the power plant.", "src": ["wiki", "fandom"] },
+        { "text": "To end the uproar, Mr. Burns offers him a job as the plant's safety inspector, with a higher salary. Homer takes it and tells his followers they'll have to carry on without him.", "src": ["wiki", "snpp"] }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes",
+      "style": "quotes",
+      "items": [
+        { "beat": 1, "context": "Mrs. Krabappel sets the rules for the field trip", "lines": [{ "who": "Mrs. Krabappel", "text": "Now, class, I don't want this field trip to be a repeat of our infamous visit to the Springfield State Prison." }, { "who": "Bart", "text": "Mrs. Krabappel, I didn't unlock that door!" }], "src": ["wsquotes", "snpp"], "confirmed": true },
+        { "beat": 3, "context": "Smilin' Joe Fission deals with the nuclear waste", "lines": [{ "who": "Smilin' Joe Fission", "text": "I'll just put it where nobody'll find it for a million years." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 4, "context": "Sherri says their dad thinks Homer is incompetent", "lines": [{ "who": "Bart", "text": "What does \"incompetent\" mean?" }, { "who": "Terri", "text": "It means he spends more time yakking and scarfing down donuts than doing his job." }], "src": ["wsquotes", "fandomquotes"], "confirmed": true },
+        { "beat": 8, "context": "Feeling sorry for himself at Moe's", "lines": [{ "who": "Homer", "text": "I'm just a technical supervisor who cared too much." }], "src": ["snpp", "wsquotes"], "confirmed": true },
+        { "beat": 8, "context": "Moe on the prank caller", "lines": [{ "who": "Moe", "text": "He keeps changing his name." }], "src": ["wsquotes", "fandomquotes"], "confirmed": true },
+        { "context": "Marge tries to cheer Homer up", "lines": [{ "who": "Marge", "text": "There, there, Homer. You've caused plenty of industrial accidents and you've always bounced back." }], "src": ["wsquotes", "fandomquotes"], "confirmed": true },
+        { "beat": 10, "context": "Bart on Homer's days on the couch", "lines": [{ "who": "Bart", "text": "All he does is lie there like an unemployed whale." }], "src": ["wsquotes", "snpp"], "confirmed": false },
+        { "beat": 10, "context": "A Duff commercial speaks right to Homer", "lines": [{ "who": "Announcer", "text": "Unemployed? Out of work? Sober?" }, { "who": "Homer", "text": "Beer! Now there's a temporary solution." }], "src": ["fandomquotes", "wsquotes"], "confirmed": true },
+        { "beat": 13, "context": "Chief Wiggum unveils the sketch of El Barto", "lines": [{ "who": "Chief Wiggum", "text": "Our city is under siege by a graffiti vandal known as \"El Barto.\"" }, { "who": "Bart", "text": "Cool, man." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 15, "context": "Homer opens his rally at the plant", "lines": [{ "who": "Homer", "text": "Unlike most of you, I am not a nut." }], "src": ["wsquotes", "wsrefs", "fandomquotes"], "confirmed": true },
+        { "beat": 15, "context": "Homer warns the crowd", "lines": [{ "who": "Homer", "text": "Our lives are in the hands of men no smarter than you or I. Many of them incompetent boobs." }], "src": ["wsquotes", "fandomquotes", "snpp"], "confirmed": true },
+        { "beat": 16, "context": "Burns gives Homer his first assignment", "lines": [{ "who": "Mr. Burns", "text": "Your first assignment is go out on the balcony and tell those people that this is a safe plant." }], "src": ["fandomquotes"], "confirmed": false },
+        { "beat": 17, "context": "Homer breaks the news to the crowd", "lines": [{ "who": "Homer", "text": "But don't worry, I've just been appointed the new Safety Inspector at this very plant, and a big fat raise!" }], "src": ["snpp"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "jokes",
+      "title": "Best Jokes",
+      "style": "jokes",
+      "items": [
+        { "beat": 2, "title": "John Henry on the bus", "text": "Bart's punishment for yelling on the bus is singing \"John Henry\" for the class. He loves it, and Krabappel has to tell him to stop again and again. Meanwhile Wendell is carsick; at the plant, Bart slaps him on the back to congratulate him for holding it in, and he throws up.", "src": ["tvtropes", "fandom", "wiki"], "confirmed": true },
+        { "beat": 2, "title": "The scenic route", "text": "Otto's shortcut to the plant takes the class past the toxic waste dump, the tire yard (not on fire yet) and the state prison.", "src": ["snpp", "wsrefs"], "confirmed": true },
+        { "beat": 3, "title": "Smilin' Joe Fission", "text": "The plant's cartoon has a grinning atom mascot, a Jetsons-style cartoon family and a Texas-accented host. Joe's answer to nuclear waste is sweeping it under the rug, where nobody'll find it for a million years.", "src": ["snpp", "wsrefs", "wsquotes"], "confirmed": true },
+        { "beat": 5, "title": "Fired in front of the class", "text": "Homer waves back at Bart and drives straight into a vent pipe. The workers all point at him, the twins' dad fires him on the spot, the twins wave to Homer, and Bart hides his face.", "src": ["fandom", "tvtropes"], "confirmed": true },
+        { "beat": 7, "title": "Every door slams", "text": "Homer's job hunt is a montage of doors shutting in his face. The last one is his own front door, and it's Bart who closes it, while telling him not to give up.", "src": ["snpp", "tvtropes"], "confirmed": true },
+        { "beat": 8, "title": "I.P. Freely", "text": "Bart prank-calls Moe's asking for \"I.P. Freely,\" and Moe falls for it. Lisa laughs right along with him, which she'd never do in later seasons. Moe's excuse for never catching the caller: \"He keeps changing his name.\"", "src": ["snpp", "tvtropes", "wsquotes"], "confirmed": true },
+        { "beat": 10, "title": "A commercial just for Homer", "text": "Homer's TV runs an ad for the unemployed that describes him exactly: out of work, sober, stuck at home. Duff has the answer. The fridge is empty, so he raids Bart's piggy bank, and it isn't even enough for one beer.", "src": ["tvtropes", "fandomquotes", "fandom"], "confirmed": true },
+        { "beat": 12, "title": "\"Someone oughta put a stop sign here\"", "text": "After pulling his family out of the way of a speeding car, Homer has his big revelation, complete with a beam of light from the heavens: the intersection needs a stop sign. He vows not to rest until it gets one.", "src": ["snpp", "tvtropes"], "confirmed": true },
+        { "beat": 13, "title": "The El Barto sketch", "text": "Chief Wiggum's composite sketch of the graffiti vandal \"El Barto\" looks like an older, tougher, stubbly Bart. Bart's review: \"Cool, man.\"", "src": ["wsrefs", "wsquotes"], "confirmed": true },
+        { "beat": 14, "title": "Enough already", "text": "The Springfield Shopper charts Homer's crusade in headlines, from \"Simpson Says Safe!\" and \"Dozens Cheer Homer Simpson\" to \"Watch Out, Here Comes Homer\" and finally \"Enough Already, Homer Simpson!\" One of his signs just says \"Sign Ahead.\"", "src": ["wsrefs", "snpp"], "confirmed": true },
+        { "beat": 16, "title": "Principles vs. a raise", "text": "Burns puts Homer on an hourglass to decide. When Homer hesitates, Burns points out he'd be turning down a big raise on principle, and Homer has to admit that does sound far-fetched.", "src": ["tvtropes", "snpp"], "confirmed": true },
+        { "beat": 17, "title": "Off the ledge", "text": "Homer celebrates the new job by dancing on the balcony ledge, falls off, and lands in the arms of the crowd, who carry him off chanting his name.", "src": ["fandom", "snpp"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "eggs",
+      "title": "Easter Eggs",
+      "style": "items",
+      "note": "Times marked ~ are approximate.",
+      "items": [
+        { "title": "The title", "tag": "Reference", "time": null, "text": "Homer's Odyssey is another name for the Odyssey, the ancient Greek epic by the poet Homer, the character's namesake.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "John Henry", "beat": 2, "tag": "Reference", "time": null, "text": "Bart's punishment song is \"John Henry,\" the American folk song about a working-class hero who built railroads through the mountains of West Virginia.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "Visitors will be shot", "beat": 3, "tag": "Sight gag", "time": null, "text": "The plant's exterior sign reads \"Visitors will be shot.\" Inside, the steel doors say \"Danger: severe radiation, enter at your own risk\" and \"Enjoy your visit.\"", "src": ["snpp"], "confirmed": false },
+        { "title": "The Get Smart doors", "beat": 3, "tag": "Reference", "time": null, "text": "The plant's series of doors opening one after another is a nod to the opening of the 1960s spy comedy Get Smart.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "7 days since the last accident", "beat": 4, "tag": "Sight gag", "time": null, "text": "The safety sign reads 7 days since the last accident,. Nearby, a waste chute's sign says the waste will be reprocessed into weapons-grade material.", "src": ["snpp", "wsrefs"], "confirmed": true },
+        { "title": "Blinky", "beat": 4, "tag": "Setup", "time": null, "text": "Look in the pond outside the plant: that's a three-eyed fish. This is a quick cameo; Blinky gets a starring role in Season 2's \"Two Cars in Every Garage and Three Eyes on Every Fish.\" There's also someone sunbathing on the plant's outlet river.", "src": ["wiki", "wsrefs", "snpp"], "confirmed": true },
+        { "title": "Patsy Cline at Moe's", "beat": 8, "tag": "Reference", "time": null, "text": "The song playing at Moe's while Homer mopes is a cover of Patsy Cline's \"I Fall to Pieces.\" Fitting.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "Bart's report card", "beat": 10, "tag": "Sight gag", "time": null, "text": "Pause on the report card Bart signs for Homer while he lies on the couch: U in science, F in social studies, U in reading, F in math, U in writing, D in physical education.", "src": ["snpp", "wsrefs", "tvtropes"], "confirmed": true },
+        { "title": "El Barto", "beat": 13, "tag": "Running gag", "time": null, "text": "Bart's graffiti tag, El Barto, is on the school and on City Hall, and Chief Wiggum is hunting the vandal who signs it.", "src": ["snpp", "wsrefs"], "confirmed": true },
+        { "title": "The park of signs", "beat": 14, "tag": "Sight gag", "time": null, "text": "After Homer's crusade, the park is buried in signs: \"Go back,\" \"Keep off grass,\" \"Just say no!,\" \"Children at play\" and, best of all, \"No yelling.\"", "src": ["snpp"], "confirmed": false },
+        { "title": "Burns on a green horse", "beat": 16, "tag": "Sight gag", "time": null, "text": "This is the first look at Mr. Burns's office, smaller and laid out differently than in later seasons. On the wall is a painting of Burns riding a green horse.", "src": ["wsrefs", "tvtropes"], "confirmed": true },
+        { "title": "\"Since Jolson\"", "beat": 16, "tag": "Reference", "time": null, "text": "Watching Homer work the crowd, Burns says he hasn't seen crowd control like that \"since Jolson,\" as in Al Jolson.", "src": ["snpp"], "confirmed": false },
+        { "title": "A Happy Little Elf in the crowd", "beat": 15, "tag": "In-joke", "time": null, "text": "One of the people in the crowd at Homer's rally is a Happy Little Elf from Lisa's cartoon in Episode 1, colored like a human. The crowds in this episode have a lot of odd faces.", "src": ["wsrefs", "tvtropes"], "confirmed": false },
+        { "title": "Bart wants a tattoo?", "beat": 1, "tag": "Goof", "time": null, "text": "Bart tells Otto he wants a tattoo like his, even though he already got one in the Christmas episode. This episode was originally meant to air earlier.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "The floating twin", "beat": 4, "tag": "Goof", "time": null, "text": "While Sherri and Terri walk with Bart, one twin's body disappears and her head floats in midair.", "src": ["wsrefs", "snpp"], "confirmed": true },
+        { "title": "The unplugged phone", "beat": 8, "tag": "Goof", "time": null, "text": "Bart and Lisa laugh after the prank call, but the phone's cord isn't connected to the receiver.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "Marge's necklace", "beat": 17, "tag": "Goof", "time": null, "text": "As the crowd carries Homer off, Marge's necklace switches between red and white.", "src": ["wsrefs"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "moment",
+      "title": "At the Time",
+      "style": "items",
+      "items": [
+        { "tag": "TV in 1990", "text": "This was the second week of the weekly series, and the show was already climbing. It finished 28th for the week of Jan. 15–21 with a 14.9 Nielsen rating, about 13.7 million households, up from \"Bart the Genius\" the week before.", "src": ["wiki", "season1"], "confirmed": true },
+        { "tag": "TV in 1990", "text": "It was Fox's highest-rated show that week, beating Married... with Children.", "src": ["wiki"], "confirmed": true },
+        { "tag": "The world", "text": "Six days before it aired, a software bug in AT&T's network knocked out long-distance phone service, including 911 in some cities, for nine hours. Three days before, D.C. Mayor Marion Barry was arrested in an FBI drug sting.", "src": ["us1990"], "confirmed": true },
+        { "tag": "What came next", "text": "Bart-mania was about to explode, with T-shirts, posters and talking dolls everywhere, and the show cracked Nielsen's top 15 within two months of the weekly premiere.", "src": ["ebsco"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "writers",
+      "title": "Writers' Room",
+      "style": "items",
+      "items": [
+        { "tag": "The writers", "text": "Jay Kogen and Wallace Wolodarsky wrote it as a team, and theirs was the very first Simpsons script finished, though it ended up the third episode produced.", "src": ["wiki", "fandom"], "confirmed": true },
+        { "tag": "Smithers' color", "text": "Smithers' color came back wrong: the colorist made him Black. David Silverman has said Smithers was always meant to be Mr. Burns's white sycophant, and the staff felt a Black character being that subservient was a bad idea, so he was yellow from his next appearance on. His odd color was later explained away as an extreme tan.", "src": ["wiki", "wikisimpsons", "tvtropes"], "confirmed": true },
+        { "tag": "The old-film look", "text": "To make the plant's cartoon look like a scratched old reel, the animators dragged the cels across a cement floor. They used the trick again for years, until the show stopped using cels in 2002.", "src": ["wikisimpsons", "fandom"], "confirmed": true },
+        { "tag": "Background faces", "text": "The crowds here are full of strange-looking background people. Groening later made a rule against weird background characters.", "src": ["tvtropes"], "confirmed": false },
+        { "tag": "The tone", "text": "This is the show's first look at Homer losing his job, and unemployment is played as real pain, suicide attempt included. Later job-loss episodes are mostly played for laughs.", "src": ["tvtropes"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "commentary",
+      "title": "Commentary Notes",
+      "style": "items",
+      "note": "Stories from the DVD commentary, as retold in interviews and articles.",
+      "items": [
+        { "tag": "On the track", "text": "Matt Groening, director Wes Archer, and writers Jay Kogen and Wallace Wolodarsky, on The Complete First Season DVD (2001).", "src": ["wsdvd", "wiki"], "confirmed": true },
+        { "tag": "Wolodarsky", "text": "Marge was originally named Juliette, as a nod to Romeo and Juliet.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Groening", "text": "Homer's middle initial, J, mentioned here for the first time, is a tribute to Bullwinkle J. Moose and Rocky J. Squirrel.", "src": ["wiki", "wsrefs"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "firsts",
+      "title": "Firsts & Guest Voices",
+      "style": "items",
+      "items": [
+        { "tag": "Debuts", "text": "Smithers (first time on screen), Otto, Chief Wiggum, Jasper, Wendell, Sherri and Terri, their dad, Mr. and Mrs. Winfield, Smilin' Joe Fission and Blinky the three-eyed fish all first appear here.", "src": ["wiki", "wsrefs", "fandom"], "confirmed": true },
+        { "tag": "Firsts", "text": "First time Mr. Burns is called by name, first look at his office, first mention of Homer's middle initial, and the first episode with Homer's name in the title.", "src": ["wikisimpsons", "wsrefs", "wiki"], "confirmed": true },
+        { "tag": "Firsts", "text": "Homer becomes the plant's safety inspector, the job he's known for from then on.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "tag": "Guest voices", "text": "Sam McMurray, as a plant worker and the Duff commercial announcer, and Marcia Wallace as Mrs. Krabappel.", "src": ["wiki", "tvtropes"], "confirmed": true },
+        { "tag": "Early versions", "text": "Smithers is Black and has blue hair, Homer's boss is Sherri and Terri's dad (never seen again in that role), the tire yard isn't on fire, and Burns's office is smaller than it later becomes.", "src": ["wiki", "tvtropes", "wsrefs"], "confirmed": true },
+        { "tag": "Payoffs later", "text": "Blinky gets his big episode in Season 2's \"Two Cars in Every Garage and Three Eyes on Every Fish,\" and the name I.P. Freely comes back in Kent Brockman's report in \"Brother from the Same Planet.\"", "src": ["wiki", "wsrefs"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "reception",
+      "title": "Reception & Legacy",
+      "style": "items",
+      "items": [
+        { "tag": "Critics", "text": "Reviews were mixed. The authors of an early unofficial guide said it fizzles out at the end but has many good moments, especially at the plant. One DVD reviewer called it possibly the best of the first six episodes, clever and witty despite its odd tone; another gave it 1.5 out of 5, calling it boring and preachy, the first season at its worst.", "src": ["wiki", "fandom"], "confirmed": true },
+        { "tag": "Home video", "text": "In the UK it first came out on VHS paired with \"Moaning Lisa.\" In the US it's on The Complete First Season DVD (Sept. 25, 2001), and it went digital on Amazon Video and iTunes in December 2010.", "src": ["wiki"], "confirmed": true }
+      ]
+    }
+  ],
+  "sources": {
+    "wiki": { "title": "Wikipedia: Homer's Odyssey (The Simpsons)", "url": "https://en.wikipedia.org/wiki/Homer%27s_Odyssey_(The_Simpsons)" },
+    "season1": { "title": "Wikipedia: The Simpsons season 1", "url": "https://en.wikipedia.org/wiki/The_Simpsons_season_1" },
+    "snpp": { "title": "The Simpsons Archive (SNPP): 7G03 episode capsule", "url": "https://simpsonsarchive.com/episodes/7G03.txt" },
+    "wikisimpsons": { "title": "Wikisimpsons: Homer's Odyssey", "url": "https://simpsonswiki.com/wiki/7G03" },
+    "wsquotes": { "title": "Wikisimpsons: Homer's Odyssey/Quotes", "url": "https://simpsonswiki.com/wiki/Homer%27s_Odyssey/Quotes" },
+    "fandomquotes": { "title": "Simpsons Wiki (Fandom): Homer's Odyssey/Quotes", "url": "https://simpsons.fandom.com/wiki/Homer%27s_Odyssey/Quotes" },
+    "fandom": { "title": "Simpsons Wiki (Fandom): Homer's Odyssey", "url": "https://simpsons.fandom.com/wiki/Homer%27s_Odyssey" },
+    "wsrefs": { "title": "Wikisimpsons: References", "url": "https://simpsonswiki.com/wiki/Homer%27s_Odyssey/References" },
+    "wsdvd": { "title": "Wikisimpsons: DVD features", "url": "https://simpsonswiki.com/wiki/Homer%27s_Odyssey/DVD_features" },
+    "tvtropes": { "title": "TV Tropes: episode recap", "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheSimpsonsS1E3HomersOdyssey" },
+    "ebsco": { "title": "EBSCO Research Starters: The Simpsons debuts, anchoring Fox", "url": "https://www.ebsco.com/research-starters/arts-and-entertainment/simpsons-debuts-anchoring-fledgling-fox-network" },
+    "us1990": { "title": "Wikipedia: 1990 in the United States", "url": "https://en.wikipedia.org/wiki/1990_in_the_United_States" }
+  }
+}

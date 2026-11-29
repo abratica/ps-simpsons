@@ -1,6 +1,6 @@
 {
   "current": { "id": "s01e02", "recording": "2026-12-02" },
-  "upNext": "s01e03",
+  "upNext": "s01e04",
   "seasons": [
     {
       "season": 1,
@@ -8,7 +8,7 @@
       "episodes": [
         { "id": "s01e01", "episode": 1, "title": "Simpsons Roasting on an Open Fire", "ready": true, "tmdbStill": "/zp5gxcPnxv6FsDh3l7yRZurlBRr.jpg" },
         { "id": "s01e02", "episode": 2, "title": "Bart the Genius", "ready": true, "tmdbStill": "/vaXc0rNWRhwcpUZc0ejK9E9fwsM.jpg" },
-        { "id": "s01e03", "episode": 3, "title": "Homer's Odyssey", "ready": false, "tmdbStill": "/tPxc5e1hk6eUP1apMbKVb6GohXX.jpg" },
+        { "id": "s01e03", "episode": 3, "title": "Homer's Odyssey", "ready": true, "tmdbStill": "/tPxc5e1hk6eUP1apMbKVb6GohXX.jpg" },
         { "id": "s01e04", "episode": 4, "title": "There's No Disgrace Like Home", "ready": false, "tmdbStill": "/tEgv8vl308F3uM3jYmfRZXZlhSL.jpg" },
         { "id": "s01e05", "episode": 5, "title": "Bart the General", "ready": false, "tmdbStill": "/zKi8d86pry4Qj2SiUrsGQdQZbYm.jpg" },
         { "id": "s01e06", "episode": 6, "title": "Moaning Lisa", "ready": false, "tmdbStill": "/zmu0zpREHn6RRxbvS3oxmIPeiDd.jpg" },
