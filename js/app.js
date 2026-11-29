@@ -469,6 +469,11 @@
       if (t) start = (+(t[1] || 0)) * 3600 + (+(t[2] || 0)) * 60 + (+(t[3] || 0));
       return { kind: "iframe", src: "https://www.youtube-nocookie.com/embed/" + id + "?rel=0&playsinline=1" + (start ? "&start=" + start : "") };
     }
+    // Google Drive files shared as "Anyone with the link" play through Drive's own preview player.
+    if (h === "drive.google.com") {
+      var did = (path.match(/^\/file\/d\/([\w-]{10,})/) || [])[1] || ((path === "/open" || path === "/uc") && x.searchParams.get("id"));
+      if (did && /^[\w-]{10,}$/.test(did)) return { kind: "iframe", src: "https://drive.google.com/file/d/" + did + "/preview" };
+    }
     var vm = h === "vimeo.com" && path.match(/^\/(\d+)/);
     if (vm) return { kind: "iframe", src: "https://player.vimeo.com/video/" + vm[1] };
     if (/\.(mp4|webm|m4v|mov)$/i.test(path)) return { kind: "video", src: x.href };
@@ -494,7 +499,7 @@
         '<button type="button" class="wdel" data-id="' + esc(l.id) + '" aria-label="Remove this link">Remove</button></div>';
     }).join("") : "";
     return html + '<button type="button" class="wadd">+ Add a video</button>' +
-      '<form class="wform" hidden><input type="url" name="url" placeholder="Paste a link (YouTube, Vimeo, an .mp4 or .mp3…)" required>' +
+      '<form class="wform" hidden><input type="url" name="url" placeholder="Paste a link (YouTube, Google Drive, Vimeo, .mp4…)" required>' +
       (savedPin() ? '' : '<input type="password" name="pin" inputmode="numeric" autocomplete="off" placeholder="PIN" required>') +
       '<div class="wfrow"><button type="submit" class="wsave">Save</button><button type="button" class="wcancel">Cancel</button>' +
       '<span class="wmsg" role="status"></span></div></form>';
