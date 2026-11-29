@@ -467,7 +467,7 @@
     var html = links.map(function (l, i) {
       var x = safeURL(l.url); if (!x) return "";
       var p = playerFor(l.url);
-      var label = l.label || (p && p.kind === "audio" ? "Listen" : "Watch");
+      var label = "Watch episode";
       var host = x.hostname.replace(/^www\./, "");
       var icon = '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>';
       var btn = p
@@ -479,7 +479,6 @@
     }).join("");
     return html + '<button type="button" class="wadd">+ Add a video</button>' +
       '<form class="wform" hidden><input type="url" name="url" placeholder="Paste a link (YouTube, Vimeo, an .mp4 or .mp3…)" required>' +
-      '<input type="text" name="label" placeholder="Button label (optional, e.g. Watch our episode)" maxlength="40">' +
       (savedPin() ? '' : '<input type="password" name="pin" inputmode="numeric" autocomplete="off" placeholder="PIN" required>') +
       '<div class="wfrow"><button type="submit" class="wsave">Save</button><button type="button" class="wcancel">Cancel</button>' +
       '<span class="wmsg" role="status"></span></div></form>';
@@ -504,7 +503,7 @@
       if (open) { pl.innerHTML = ""; pl.hidden = true; play.setAttribute("aria-expanded", "false"); return; }
       var p = l && playerFor(l.url); if (!p) return;
       pl.innerHTML = p.kind === "iframe"
-        ? '<iframe src="' + esc(p.src) + '" title="' + esc(l.label || "Video") + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>'
+        ? '<iframe src="' + esc(p.src) + '" title="Episode video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>'
         : p.kind === "video" ? '<video src="' + esc(p.src) + '" controls playsinline preload="metadata"></video>'
         : '<audio src="' + esc(p.src) + '" controls preload="metadata"></audio>';
       pl.className = "wplayer " + p.kind; pl.hidden = false; play.setAttribute("aria-expanded", "true");
@@ -535,7 +534,7 @@
     if (!x) { msg.textContent = PIN_ERR.url; return; }
     var pin = f.pin ? f.pin.value.trim() : savedPin();
     f.querySelector(".wsave").disabled = true; msg.textContent = "Saving…";
-    rpc("add_watch_link", { p_pin: pin, p_episode: epId, p_url: x.href, p_label: f.label.value.trim().slice(0, 40) || null })
+    rpc("add_watch_link", { p_pin: pin, p_episode: epId, p_url: x.href, p_label: null })
       .then(function () {
         try { localStorage.setItem(PIN_KEY, pin); } catch (err) {}
         return fillWatch(true);
