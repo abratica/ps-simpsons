@@ -424,6 +424,9 @@
   var SB_URL = "https://xkmxsuvcsmeqzxtpimog.supabase.co";
   var SB_KEY = "sb_publishable_Myz1rmN85YDnenTYOMkGXw_NsHkVIm8"; // publishable key: safe to be public
   var PIN_KEY = "ps-simpsons-pin";
+  // Google API key (project "PS Simpsons" in Google Cloud). It only works for the Drive API and only from
+  // abratica.github.io, so it's safe to be public.
+  var DRIVE_KEY = "AIzaSyBEkdnrTzIUJiObM93-4D41uO5gCoIr1gY";
   var watchCache = null;
   function savedPin() { try { return localStorage.getItem(PIN_KEY) || ""; } catch (e) { return ""; } }
   function sb(path, body) {
@@ -472,8 +475,12 @@
     // Google Drive files shared as "Anyone with the link" play through Drive's own preview player.
     if (h === "drive.google.com") {
       var did = (path.match(/^\/file\/d\/([\w-]{10,})/) || [])[1] || ((path === "/open" || path === "/uc") && x.searchParams.get("id"));
-      // Drive won't stream the file to other sites, so it always plays in Drive's own player.
-      if (did && /^[\w-]{10,}$/.test(did)) return { kind: "iframe", drive: true, src: "https://drive.google.com/file/d/" + did + "/preview" };
+      // Drive files play in a normal video player, streamed through the Google Drive API (the file must be shared as
+      // "Anyone with the link"). If that fails, they fall back to Drive's own player page.
+      if (did && /^[\w-]{10,}$/.test(did)) return {
+        kind: "video", src: "https://www.googleapis.com/drive/v3/files/" + did + "?alt=media&key=" + DRIVE_KEY,
+        fallback: "https://drive.google.com/file/d/" + did + "/preview", fallbackDrive: true
+      };
     }
     var vm = h === "vimeo.com" && path.match(/^\/(\d+)/);
     if (vm) return { kind: "iframe", src: "https://player.vimeo.com/video/" + vm[1] };
@@ -595,7 +602,9 @@
       if (p.fallback) v.addEventListener("error", function () {
         if (!fp || fp.el !== el) return;
         fp.kind = "iframe"; fp.ar = 16 / 9;
+        if (p.fallbackDrive) { fp.drive = true; el.classList.add("drive"); }
         var m = el.querySelector(".fpmedia"); m.className = "fpmedia iframe";
+        if (p.fallbackDrive) m.className += " drive";
         m.innerHTML = mediaHTML({ kind: "iframe", src: p.fallback });
         placeFloat();
       });
