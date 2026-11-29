@@ -1,0 +1,210 @@
+{
+  "id": "s01e02",
+  "season": 1,
+  "episode": 2,
+  "prodCode": "7G02",
+  "title": "Bart the Genius",
+  "airDate": "1990-01-14",
+  "writer": "Jon Vitti",
+  "director": "David Silverman",
+  "runtime": "23 min",
+  "still": null,
+  "tmdbStill": null,
+  "sections": [
+    {
+      "id": "walkthrough",
+      "title": "Episode Walkthrough",
+      "style": "walkthrough",
+      "items": [
+        { "act": "Act One" },
+        { "scene": "Scrabble night", "text": "The night before a big aptitude test, the family plays Scrabble to help Bart's vocabulary. It goes about as well as you'd expect: Bart makes up a word to win, and Homer ends up chasing him through the house. It sets up the whole episode: Bart doesn't think he's smart, and neither does anyone else.", "src": ["wiki", "fandom", "snpp"] },
+        { "scene": "The graffiti", "text": "The next morning Bart spray-paints an insult about Principal Skinner on the school wall. Martin Prince rats him out, Skinner catches him in the act, and Bart is told to report to the office after school. That gives him a reason to want revenge on Martin before the test even starts.", "src": ["wiki", "fandom", "snpp"] },
+        { "scene": "The test", "text": "Mrs. Krabappel hands out the intelligence test and tells the class not to worry about it. Bart freezes on a word problem about trains and drifts off into a daydream, while Martin finishes early and heads outside to gloat through the window.", "src": ["fandom", "snpp", "wsquotes"] },
+        { "scene": "The swap", "text": "While Krabappel is looking out the window, Bart grabs Martin's finished test, writes his own name on it and puts it back, then turns in his own scribbled test with Martin's name on top. It's revenge for the tattling, and it's the lie the rest of the episode runs on.", "src": ["fandom", "tvtropes"] },
+        { "scene": "Skinner's office", "text": "Homer and Marge come in expecting to hear about the graffiti, and Skinner is building toward expulsion. Then the school psychologist, Dr. Pryor, walks in with the test results: Bart's IQ is 216, and his bad behavior is just boredom. Skinner wants a retest; Pryor wants Bart moved to a school for gifted children, which suits Skinner even better.", "src": ["wiki", "fandom", "snpp"] },
+        { "act": "Act Two" },
+        { "scene": "Breakfast", "text": "The next morning Homer is suddenly the proudest dad in Springfield, crediting Bart's genius to his breakfast cereal and wondering if Lisa could be a backup genius. Bart is getting a whole new family reaction, and he's enjoying it.", "src": ["snpp", "wsquotes"] },
+        { "scene": "First day", "text": "Homer drives Bart to the Enriched Learning Center for Gifted Children and helps him with a tie. At his new school, Ms. Melon explains there's only one rule: you make your own rules. Bart's first impression is that this might be the easiest gig of his life.", "src": ["fandom", "tvtropes", "snpp"] },
+        { "scene": "The gifted class", "text": "Class opens with a discussion of free will and paradoxes that goes right over Bart's head. He fakes his way through it, and his new classmates start sizing him up.", "src": ["fandom", "snpp"] },
+        { "scene": "Lunch", "text": "At lunch the gifted kids offer Bart trades he can't follow and walk off with his food. He leaves to their laughter, and it's the first sign he doesn't belong here.", "src": ["fandom", "snpp"] },
+        { "act": "Act Three" },
+        { "scene": "Night at the opera", "text": "Marge decides Bart's big brain needs culture and gets tickets to the opera. Homer and Bart are bored out of their minds and goof off until they get shushed. It's a rare night where Homer and Bart are on the same team.", "src": ["fandom", "snpp", "wiki"] },
+        { "scene": "Calculus", "text": "Back at school, Ms. Melon makes a calculus joke that cracks up the whole class except Bart, who has to fake a laugh. Then a math problem turns into a nightmare where the numbers pile up around him. He's in way over his head and knows it.", "src": ["snpp", "fandom", "wiki"] },
+        { "scene": "Old friends", "text": "Walking home, Bart runs into Milhouse, Lewis and Richard, who call him a nerd and tell him to get lost. He's lost his old life and doesn't fit in the new one.", "src": ["fandom", "snpp"] },
+        { "scene": "Playing catch", "text": "With Marge and Lisa off at a film festival, Homer asks Bart to play catch, and for once they're just a dad and a kid having fun. Bart starts to confess and decides not to, because this is the closest he's ever been to his father.", "src": ["fandom", "snpp"] },
+        { "scene": "The green goo", "text": "In chemistry, Bart mixes chemicals he doesn't understand and sets off an eruption of green goo that coats the school's top floor and Bart along with it. The genius act is officially over.", "src": ["wiki", "fandom", "snpp"] },
+        { "scene": "Back to Dr. Pryor", "text": "Bart tells Dr. Pryor he wants to go back to Springfield Elementary to study regular kids up close. Pryor asks him to put it in writing, and Bart writes a confession instead, spelling \"confession\" wrong. Pryor sends him back to his old school.", "src": ["wiki", "fandom", "snpp"] },
+        { "scene": "The confession", "text": "At home, Homer scrubs the goo off Bart with turpentine, and Bart finally tells him the truth, adding that he loves him and that anything that brought them this close can't be all bad. Homer doesn't see it that way. The chase ends with Bart locked in his room, Homer pounding on the door, and everything back to normal.", "src": ["wiki", "fandom", "snpp"] }
+      ]
+    },
+    {
+      "id": "opening",
+      "title": "Opening",
+      "style": "opening",
+      "items": [
+        { "tag": "Chalkboard", "text": "I will not waste chalk", "src": ["wiki", "snpp", "wikisimpsons"], "confirmed": true },
+        { "tag": "Couch gag", "text": "The family squeezes onto the couch and Bart gets launched into the air. He drops back down into the shot of the TV as the credits end, the only couch gag that carries over into the TV shot.", "src": ["wiki", "wikisimpsons", "wsrefs"], "confirmed": true },
+        { "tag": "Intro", "text": "This is the first time the full opening runs. Groening made it long on purpose so each episode needed less new animation, and added the chalkboard and couch gags so the repeated part would still change every week. It's the Season 1 version: at the plant a bald man eats a sandwich with tongs instead of Burns and Smithers, and on his skateboard ride home Bart swipes a bus-stop sign, so the people waiting have to chase the bus.", "src": ["wiki", "fandom"], "confirmed": true },
+        { "tag": "Sax solo", "text": "Lisa's solo is the Season 1 version: higher-pitched, on a purple-and-blue saxophone.", "src": ["fandom"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "plot",
+      "title": "Plot",
+      "style": "prose",
+      "items": [
+        { "text": "The night before an aptitude test, the Simpsons play Scrabble to help Bart's vocabulary, and he wins by inventing the word \"kwyjibo.\" The next day he's caught spray-painting an insult about Principal Skinner after Martin Prince tattles on him. During the test, Bart gets his revenge: he swaps names with Martin, so Martin's test goes in under Bart's name.", "src": ["wiki", "fandom"] },
+        { "text": "When Homer and Marge meet with Skinner about the graffiti, school psychologist Dr. J. Loren Pryor announces that Bart has an IQ of 216 and is only acting out because he's bored. Instead of being expelled, Bart is moved to the Enriched Learning Center for Gifted Children, and Homer suddenly can't stop bragging about his genius son.", "src": ["wiki", "fandom", "snpp"] },
+        { "text": "The new school is a disaster for Bart. He can't follow the lessons, the other kids con him out of his lunch, and his old friends now call him a nerd. But at home, Homer treats him better than ever, taking him to the opera and playing catch with him, and Bart can't bring himself to give that up.", "src": ["wiki", "fandom"] },
+        { "text": "A chemistry experiment gone wrong buries the school's top floor in green goo, and Bart finally confesses to Dr. Pryor, who sends him back to Springfield Elementary. While scrubbing the goo off him, Homer hears the truth too and chases him through the house until Bart locks himself in his room. Everything is back to normal.", "src": ["wiki", "fandom", "snpp"] }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes",
+      "style": "quotes",
+      "items": [
+        { "beat": 1, "context": "Homer demands to know what kwyjibo means", "lines": [{ "who": "Bart", "text": "Uh... a big, dumb, balding North American ape. With no chin." }, { "who": "Marge", "text": "And a short temper." }], "src": ["wsquotes", "snpp", "kwyjibo"], "confirmed": true },
+        { "beat": 2, "context": "Martin, looking over Bart's graffiti", "lines": [{ "who": "Martin", "text": "The preferred spelling of wiener is W-I-E-N-E-R, although E-I is an acceptable ethnic variant." }, { "who": "Skinner", "text": "Good point." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 3, "context": "Martin asks Bart not to hold a grudge over the tattling", "lines": [{ "who": "Bart", "text": "Eat my shorts." }, { "who": "Martin", "text": "Pardon?" }], "src": ["wsquotes", "snpp"], "confirmed": true },
+        { "beat": 3, "context": "Mrs. Krabappel hands out the test", "lines": [{ "who": "Mrs. Krabappel", "text": "Now I don't want you to worry, class. These tests will have no effect on your grades." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 5, "context": "Homer asks how his son could be a genius", "lines": [{ "who": "Dr. Pryor", "text": "Well, genius-level intelligence is usually the result of hereditary and environment... although in some cases it's a total mystery." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 5, "context": "Homer reads Bart's IQ as 912", "lines": [{ "who": "Dr. Pryor", "text": "Uh, no. You have it upside-down. It's two hundred and sixteen." }, { "who": "Skinner", "text": "I think we should re-test him." }, { "who": "Dr. Pryor", "text": "No, I think we should move him to another school." }, { "who": "Skinner", "text": "Even better!" }], "src": ["snpp", "tvtropes"], "confirmed": true },
+        { "beat": 6, "context": "Marge wants Bart to eat something healthier on his big day", "lines": [{ "who": "Homer", "text": "Nonsense, Marge! Frosted Krusty Flakes are what got him where he is today." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 8, "context": "Ms. Melon asks the class for a paradox", "lines": [{ "who": "Bart", "text": "Well, you're damned if you do, and you're damned if you don't." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 10, "context": "The opera drags on", "lines": [{ "who": "Bart", "text": "It ain't over 'til the fat lady sings." }, { "who": "Homer", "text": "Is that one fat enough for you, son?" }], "src": ["snpp", "wsquotes"], "confirmed": true },
+        { "beat": 11, "context": "Ms. Melon explains her calculus joke", "lines": [{ "who": "Ms. Melon", "text": "Don't you get it, Bart? Derivative dy = 3r²/3, or r² dr, or r dr r. Har-de-har-har, get it?" }, { "who": "Bart", "text": "Oh, yeah." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 15, "context": "Bart pitches Dr. Pryor on going back", "lines": [{ "who": "Bart", "text": "I could pretend to be a regular, dumb kid." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 16, "context": "Bart confesses during the turpentine scrub", "lines": [{ "who": "Bart", "text": "I love you, Dad. And I think if something can bring us that close, it can't possibly be bad." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 16, "context": "Homer chases Bart through the house", "lines": [{ "who": "Lisa", "text": "I think Bart's stupid again, Mom." }], "src": ["wsquotes", "fandomquotes"], "confirmed": true },
+        { "beat": 16, "context": "Homer tries to sweet-talk Bart out of his room", "lines": [{ "who": "Bart", "text": "You think I'm dumb enough to fall for that? I'm insulted." }], "src": ["snpp", "wsquotes"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "jokes",
+      "title": "Best Jokes",
+      "style": "jokes",
+      "items": [
+        { "beat": 1, "title": "Kwyjibo", "text": "The family struggles through Scrabble. Lisa plays \"id,\" Homer, holding the letters for \"oxidize,\" plays \"do,\" and then Bart drops all seven tiles for \"kwyjibo\" and claims a triple word score. Homer demands a definition and Bart obliges: a big, dumb, balding North American ape with no chin. Marge adds \"and a short temper,\" and the chase is on, with Bart yelling \"Kwyjibo on the loose!\"", "src": ["wiki", "wsrefs", "kwyjibo", "snpp", "wsquotes"], "confirmed": true },
+        { "beat": 2, "title": "\"Skinner is a Weiner\"", "text": "Bart's graffiti calls Principal Skinner a weiner, spelled wrong. Martin tattles, then can't resist correcting the spelling, with a note that \"E-I is an acceptable ethnic variant.\" Skinner: \"Good point.\"", "src": ["denofgeek", "wsquotes", "fandom"], "confirmed": true },
+        { "beat": 3, "title": "The train problem", "text": "A word problem about trains sends Bart into a full daydream, with Martin Prince as the train conductor. Meanwhile Martin finishes early, heads outside, and sticks his tongue out at Bart through the classroom window.", "src": ["wsrefs", "fandom", "snpp"], "confirmed": true },
+        { "beat": 5, "title": "IQ 216", "text": "Homer reads Bart's score as 912 until Dr. Pryor points out he's holding it upside down. Pryor blames Bart's vandalism on boredom, measures his head with calipers, and compares studying him to Jane Goodall's work with chimpanzees. Skinner wants a retest, Pryor suggests moving Bart to another school instead, and Skinner lights up: \"Even better!\"", "src": ["snpp", "wsrefs", "wiki"], "confirmed": true },
+        { "beat": 6, "title": "A spare genius", "text": "At breakfast Homer credits Frosted Krusty Flakes for Bart's brains and suggests Lisa try some too, so the family has a spare genius in case Bart's brain blows out. Marge: \"Homer!\"", "src": ["wsquotes", "snpp"], "confirmed": true },
+        { "beat": 7, "title": "The tie lesson", "text": "All the boys at the gifted school wear ties, so Homer shows Bart how to tie one, using his own clip-on.", "src": ["tvtropes", "snpp", "fandom"], "confirmed": true },
+        { "beat": 9, "title": "The lunch swindle", "text": "Bart's new classmates offer him trades like 1,000 picoliters of milk for four gills, and he has no idea whether he's getting ripped off. He is. He walks away empty-handed while they laugh.", "src": ["fandom", "snpp"], "confirmed": true },
+        { "beat": 10, "title": "Carmen, in Russian", "text": "Marge's culture night is Bizet's Carmen, performed in Russian. Homer complains there's no beer and Bart and Homer sing their own version of the Toreador Song until they get shushed. When Bart says it ain't over 'til the fat lady sings, Homer points at the stage: \"Is that one fat enough for you, son?\"", "src": ["wiki", "snpp", "wsquotes"], "confirmed": true },
+        { "beat": 11, "title": "r dr r", "text": "Ms. Melon puts y = r³/3 on the board and asks for the derivative. The answer is r² dr, which you can say as \"r dr r.\" The gifted kids crack up, Bart has to have it explained, and he forces out a laugh. Then a word problem becomes a nightmare where the numbers pile up around him.", "src": ["snpp", "tvtropes", "wiki"], "confirmed": true },
+        { "beat": 13, "title": "The film festival", "text": "Marge and Lisa head off to a film festival, leaving Homer and Bart home alone. Homer wants to play catch, and when Bart starts to confess, Homer asks what he wanted to tell him. Bart: \"Uh, nuthin', Pop.\"", "src": ["fandom", "snpp"], "confirmed": true },
+        { "beat": 15, "title": "The confession note", "text": "Bart tells Dr. Pryor he'd like to go back to Springfield Elementary to study regular kids up close, since he could pretend to be a regular, dumb kid. Asked to write up the proposal, he writes a confession instead, and misspells \"confession.\"", "src": ["fandom", "snpp", "wiki"], "confirmed": true },
+        { "beat": 16, "title": "Turpentine and a locked door", "text": "Homer scrubs the green off Bart with turpentine, Bart confesses and tells his dad he loves him, and Homer chases him, naked, through the house as Lisa reports that Bart is stupid again. Bart locks himself in his room, Homer tries hugs and kisses through the door, and Bart isn't falling for it: \"I'm insulted.\"", "src": ["wiki", "fandom", "snpp", "wsquotes"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "eggs",
+      "title": "Easter Eggs",
+      "style": "items",
+      "note": "Times marked ~ are approximate.",
+      "items": [
+        { "title": "Maggie's E=mc²", "beat": 1, "tag": "Reference", "time": null, "text": "During Scrabble, Maggie's blocks spell \"EMCSQU,\" Einstein's E=mc². It's a quiet hint that the baby might be the real genius in the family, while Bart gets labeled one by accident.", "src": ["wiki", "wsrefs", "snpp"], "confirmed": true },
+        { "title": "Homer's \"oxidize\"", "beat": 1, "tag": "Sight gag", "time": null, "text": "Freeze on Homer's Scrabble rack and his letters spell OXIDIZE, one of the best seven-letter words in the game. He plays \"do\" instead. (Whether it could even be played on that board is another question.)", "src": ["wsrefs", "snpp"], "confirmed": true },
+        { "title": "Inspired by The Big Snit", "beat": 1, "tag": "Reference", "time": null, "text": "The family Scrabble game was inspired by The Big Snit, a 1985 Canadian short that also centers on a game of Scrabble at home.", "src": ["wiki"], "confirmed": true },
+        { "title": "Phrenology calipers", "beat": 5, "tag": "Reference", "time": null, "text": "Dr. Pryor measures Bart's head with calipers, a nod to phrenology, the old idea that skull shape reveals intelligence, which was discredited back in the 1840s.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "Jane Goodall", "beat": 5, "tag": "Reference", "time": null, "text": "Pryor compares studying Bart to Jane Goodall's work with chimpanzees. Al Jean came up with the line, and Goodall herself wrote to the show. Jon Vitti got a signed copy of her book and later said Jean should have gotten it.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "Skinner's Bart drawer", "beat": 5, "tag": "Sight gag", "time": null, "text": "Skinner's file cabinet is labeled in alphabetical ranges like Cr–Dl and Em–Kl, except for one drawer that's entirely \"Simpson, Bart.\"", "src": ["snpp", "wsrefs"], "confirmed": true },
+        { "title": "Einstein and Bart", "beat": 5, "tag": "Sight gag", "time": null, "text": "Dr. Pryor's office has a picture of Einstein on one wall and a picture of Bart across from it. Homer, for the record, thinks Einstein invented the light bulb.", "src": ["snpp", "wsrefs"], "confirmed": true },
+        { "title": "The gifted bookshelf", "beat": 8, "tag": "Sight gag", "time": null, "text": "The gifted school's shelf is all heavyweights, like Plato, Dante's Inferno, Moby Dick, Paradise Lost, Candide and the Iliad, plus a misspelled \"Oddesy\" and \"Puskin.\" Tucked in among them is a Radioactive Man comic, with the hero looking very different from his later design.", "src": ["snpp", "wsrefs", "wiki"], "confirmed": true },
+        { "title": "The lunchboxes", "beat": 9, "tag": "Sight gag", "time": null, "text": "The gifted kids carry lunchboxes for Brideshead Revisited and chess champion Anatoly Karpov. Bart's is Krusty. There's also a girl who looks like a young Marge eating sushi with chopsticks.", "src": ["wiki", "snpp", "wsappear"], "confirmed": true },
+        { "title": "Boris Csupowski", "beat": 10, "tag": "In-joke", "time": null, "text": "The opera poster says \"Tonight Only, in Russian,\" and the conductor is Boris Csupowski, a nod to animator Gábor Csupó. Martin and his parents are in the audience too.", "src": ["wiki", "wsrefs", "snpp"], "confirmed": true },
+        { "title": "The math nightmare's look", "beat": 11, "tag": "In-joke", "time": null, "text": "Bart's number nightmare borrows from cartoonist Saul Steinberg, and the way the numbers keep crowding in came from director David Silverman's earlier set design for the play The Adding Machine. Each shot in the sequence is one frame shorter than the one before, so it speeds up as Bart panics.", "src": ["wiki"], "confirmed": true },
+        { "title": "An early Martin", "beat": 8, "tag": "In-joke", "time": null, "text": "One of the kids in the gifted class, chubby with glasses, was an early design for Martin Prince.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "The one-take confession", "beat": 16, "tag": "In-joke", "time": null, "text": "Bart's confession to Homer is one long, unbroken shot, a deliberate change of pace from the quick cuts everywhere else. It was animated in the US by Dan Haskett rather than overseas.", "src": ["wiki"], "confirmed": true },
+        { "title": "Staphylococcus isn't a virus", "tag": "Goof", "time": null, "text": "Staphylococcus gets called a virus, but it's a bacteria.", "src": ["snpp"], "confirmed": false },
+        { "title": "The missing r", "beat": 11, "tag": "Goof", "time": null, "text": "One step of Ms. Melon's derivative on the board drops an r.", "src": ["snpp"], "confirmed": false },
+        { "title": "The shifting Scrabble board", "beat": 1, "tag": "Goof", "time": null, "text": "The letters on the Scrabble board change between shots.", "src": ["snpp"], "confirmed": false },
+        { "title": "Swapped voices", "beat": 9, "tag": "Goof", "time": null, "text": "When the gifted kids talk among themselves after taking Bart's lunch, their voices are briefly swapped.", "src": ["snpp", "wsrefs"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "moment",
+      "title": "At the Time",
+      "style": "items",
+      "items": [
+        { "tag": "TV in 1990", "text": "This was the first regular weekly episode: after the December Christmas special, the series proper started on Jan. 14, 1990. Fox had grown to three nights of programming but still reached only about four-fifths of the country.", "src": ["wiki", "ebsco"], "confirmed": true },
+        { "tag": "Ratings", "text": "It drew a 12.7 Nielsen rating and finished 47th for the week of Jan. 8–14, about 24.5 million viewers, down from the special's 26.7 million. It was still Fox's second-highest-rated show that week, and within two months the series cracked Nielsen's top 15.", "src": ["wiki", "season1", "ebsco"], "confirmed": true },
+        { "tag": "The world", "text": "The month was busy. Manuel Noriega had surrendered to U.S. forces in Panama on Jan. 3, Time Warner was formed on Jan. 10, and the day before this aired, Douglas Wilder was sworn in as Virginia's governor, the first elected Black governor in the country. Four days after it aired, D.C. Mayor Marion Barry was arrested in an FBI drug sting.", "src": ["us1990"], "confirmed": true },
+        { "tag": "The world", "text": "At the end of the month, the first McDonald's in Moscow opened, and President Bush gave his first State of the Union.", "src": ["us1990"], "confirmed": true },
+        { "tag": "What came next", "text": "Bart-mania was right around the corner: T-shirts, posters, talking dolls. Some schools banned Bart shirts, especially the one that said \"Underachiever and Proud of It,\" and some parents called him a bad role model.", "src": ["ebsco", "season1"], "confirmed": true },
+        { "tag": "Worth discussing", "text": "Our own connection, not a sourced claim: the first regular episode is about Bart faking his way into being called a genius, and within months schools were banning shirts of him bragging about being an underachiever.", "src": ["ebsco", "wiki"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "writers",
+      "title": "Writers' Room",
+      "style": "items",
+      "items": [
+        { "tag": "The writer", "text": "Jon Vitti had written for Saturday Night Live's 1985–86 season, and this was his first script for a half-hour show. His first draft ran 71 pages; the target was about 45.", "src": ["wiki"], "confirmed": true },
+        { "tag": "The writer", "text": "Vitti says he started by listing every bad thing Bart could do and what would happen if he did it. Cheating on an IQ test was the one that turned into a real story.", "src": ["wiki", "vitti91"], "confirmed": true },
+        { "tag": "The writer", "text": "The idea came from his own childhood: he remembers classmates who didn't take a sixth-grade intelligence test seriously and paid for it for years. Since Bart was already the dumb kid, Vitti flipped it around.", "src": ["wiki", "vitti91"], "confirmed": true },
+        { "tag": "The writer", "text": "In a 1991 interview, Vitti called this his favorite episode he'd written.", "src": ["vitti91", "wiki"], "confirmed": true },
+        { "tag": "Eat my shorts", "text": "The producers told Vitti not to invent catchphrases for Bart. \"Eat my shorts\" was meant to show Bart parroting a line he'd picked up from TV, and it became one of his signature lines anyway.", "src": ["wiki"], "confirmed": true },
+        { "tag": "The opening", "text": "Groening made the opening sequence long on purpose, so each episode needed less new animation, and invented the chalkboard and couch gags to keep the repeated part fresh. He hadn't watched much TV since he was a kid and didn't realize long openings had gone out of style. As episodes ran longer, shorter versions were made.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Make or break", "text": "This was the second episode produced. James L. Brooks had been unhappy with how the animation came back on \"Some Enchanted Evening,\" and this one was good enough to keep production going. Brooks later named it one of his favorites and said the animation work here \"opened doors\" for the show.", "src": ["wiki", "fandom"], "confirmed": true },
+        { "tag": "Cut scene", "text": "The original script had a scene where Dr. Pryor tells Martin's parents about Martin's \"failed\" test and suggests a school for kids with intellectual disabilities. It was cut.", "src": ["tvtropes"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "commentary",
+      "title": "Commentary Notes",
+      "style": "items",
+      "note": "Stories from the DVD commentary, as retold in interviews and articles.",
+      "items": [
+        { "tag": "On the track", "text": "Matt Groening, James L. Brooks, David Silverman and Jon Vitti. It's on The Complete First Season DVD (2001), which also includes the table draft script dated May 15, 1989.", "src": ["wsdvd", "wiki"], "confirmed": true },
+        { "tag": "Silverman", "text": "The bathtub scene gave the team trouble, including the lip sync. What aired was the best of several attempts.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Groening", "text": "The banana in the opening came back the wrong color because the overseas animators weren't familiar with the fruit.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Groening", "text": "Viewers wrote in to complain that Bart tossing the Radioactive Man comic was censorship.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Silverman", "text": "Designing the Scrabble board was harder than it looks: it had to be readable on a TV screen while still making clear the family could only manage tiny words.", "src": ["wiki"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "firsts",
+      "title": "Firsts & Guest Voices",
+      "style": "items",
+      "items": [
+        { "tag": "Firsts", "text": "First regular episode of the series, and the first with the full opening sequence, the first chalkboard gag and the first couch gag.", "src": ["wiki", "fandom"], "confirmed": true },
+        { "tag": "Firsts", "text": "First \"Eat my shorts,\" and the first episode with Bart's name in the title.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "tag": "Debuts", "text": "Martin Prince and his parents, Mrs. Krabappel and Dr. J. Loren Pryor all first appear here.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Guest voices", "text": "Marcia Wallace, as both Mrs. Krabappel and Ms. Melon (credited as \"Marsha Wallace\"). Among the regulars, Harry Shearer voices Skinner, Dr. Pryor and Martin's dad, and Russi Taylor voices Martin.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Early versions", "text": "Milhouse has black hair. The opening is the Season 1 version, replaced in Season 2 starting with \"Bart Gets an 'F'.\"", "src": ["wsrefs", "fandom"], "confirmed": true },
+        { "tag": "Payoffs later", "text": "Homer tells Bart he might achieve the Simpson family dream of outsmarting somebody; Homer finally does it to Cooder in \"Bart Carny.\" Ms. Melon turns up dancing in the \"Do the Bartman\" video, and some of the gifted kids land at Springfield Elementary in \"Bart Gets an 'F',\" since Bart's goo closed their school.", "src": ["wsrefs"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "reception",
+      "title": "Reception & Legacy",
+      "style": "items",
+      "items": [
+        { "tag": "Critics", "text": "The authors of an early unofficial guide called it a classic, superbly written and directed, and said teachers should watch the math sequence. DVD-era reviews were cooler: one gave it 2.5 out of 5, and another called it decent but unspectacular, with awkward early animation.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Legacy", "text": "\"Kwyjibo\" took on a life of its own: it inspired the creator of the Melissa computer virus, and a mineral deposit in Quebec is named after it. TV Tropes originally named its trope for made-up Scrabble words after it.", "src": ["wiki", "kwyjibo", "tvtropes"], "confirmed": true },
+        { "tag": "Home video", "text": "In the UK it first came out on VHS paired with \"The Call of the Simpsons.\" In the US it's on The Complete First Season DVD, released Sept. 25, 2001.", "src": ["wiki"], "confirmed": true }
+      ]
+    }
+  ],
+  "sources": {
+    "wiki": { "title": "Wikipedia: Bart the Genius", "url": "https://en.wikipedia.org/wiki/Bart_the_Genius" },
+    "season1": { "title": "Wikipedia: The Simpsons season 1", "url": "https://en.wikipedia.org/wiki/The_Simpsons_season_1" },
+    "snpp": { "title": "The Simpsons Archive (SNPP): 7G02 episode capsule", "url": "https://simpsonsarchive.com/episodes/7G02.txt" },
+    "wikisimpsons": { "title": "Wikisimpsons: Bart the Genius", "url": "https://simpsonswiki.com/wiki/7G02" },
+    "wsquotes": { "title": "Wikisimpsons: Bart the Genius/Quotes", "url": "https://simpsonswiki.com/wiki/Bart_the_Genius/Quotes" },
+    "fandomquotes": { "title": "Simpsons Wiki (Fandom): Bart the Genius/Quotes", "url": "https://simpsons.fandom.com/wiki/Bart_the_Genius/Quotes" },
+    "fandom": { "title": "Simpsons Wiki (Fandom): Bart the Genius", "url": "https://simpsons.fandom.com/wiki/Bart_the_Genius" },
+    "wsrefs": { "title": "Wikisimpsons: References", "url": "https://simpsonswiki.com/wiki/Bart_the_Genius/References" },
+    "wsappear": { "title": "Wikisimpsons: Appearances", "url": "https://simpsonswiki.com/wiki/Bart_the_Genius/Appearances" },
+    "wsdvd": { "title": "Wikisimpsons: DVD features", "url": "https://simpsonswiki.com/wiki/Bart_the_Genius/DVD_features" },
+    "tvtropes": { "title": "TV Tropes: episode recap", "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheSimpsonsS1E2BartTheGenius" },
+    "kwyjibo": { "title": "Wikisimpsons: Kwyjibo", "url": "https://simpsonswiki.com/wiki/Kwyjibo" },
+    "vitti91": { "title": "Comic Scene (1991): Jon Vitti interview, via The Simpsons Archive", "url": "https://simpsonsarchive.com/other/interviews/vitti91.html" },
+    "denofgeek": { "title": "Den of Geek: How \"Bart the Genius\" changed the TV landscape", "url": "https://www.denofgeek.com/tv/the-simpsons-how-bart-the-genius-changed-the-tv-landscape" },
+    "ebsco": { "title": "EBSCO Research Starters: The Simpsons debuts, anchoring Fox", "url": "https://www.ebsco.com/research-starters/arts-and-entertainment/simpsons-debuts-anchoring-fledgling-fox-network" },
+    "us1990": { "title": "Wikipedia: 1990 in the United States", "url": "https://en.wikipedia.org/wiki/1990_in_the_United_States" }
+  }
+}
