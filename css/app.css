@@ -251,6 +251,9 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .items li { padding: 12px 0; border-top: 1px solid var(--rule); }
 .items li:first-child { border-top: 0; }
 .items p { margin: 0; font-size: 15.5px; line-height: 1.5; }
+.items .ilead { font-weight: 800; }
+/* one-off items after a subheaded group: start with a line so they don't read as part of that group */
+.items + .items > li:first-child { border-top: 1px solid var(--rule); }
 .itag { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
 .tag { background: color-mix(in srgb, var(--t) 14%, var(--card)); color: var(--t); font-size: 11.5px; font-weight: 800; letter-spacing: .02em; padding: 3px 9px; border-radius: 999px; }
 :root[data-theme="dark"] .tag { color: color-mix(in srgb, var(--t) 55%, #fff); background: color-mix(in srgb, var(--t) 28%, var(--card)); }

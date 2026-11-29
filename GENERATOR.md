@@ -43,6 +43,8 @@ Sections, in this order, with these exact ids and titles:
 
 Copy `note` text for `eggs` and `commentary` from the reference file. `quotes` has no note.
 
+In `moment`, `writers`, `commentary`, `firsts` and `reception`, give each item a short `tag` (a few words, e.g. "The writer", "Censors"), and put items that share a tag next to each other. A tag used by two or more items in a row becomes a small subheading; a one-off tag shows as a bold lead-in at the start of its item.
+
 ## Sources, in the order to check them
 
 Use WebSearch to find each page (search results' URLs fetch cleanly), then WebFetch it with a prompt asking for every specific detail copied faithfully.
@@ -63,11 +65,11 @@ If a site is blocked or a page is missing, move to the next source. Never route 
 ## Accuracy rules
 
 - **Only state what a source you actually read says.** Every item has at least one `src`.
-- `confirmed: true` only when two independent sources agree, or one authoritative source does (Wikipedia citing the DVD commentary or an interview, or a named person's own account in a published interview). An item backed only by one fan source (SNPP, a wiki, TV Tropes, MovieMistakes, Reddit) gets `confirmed: false`, which shows an "Unconfirmed" flag.
+- `confirmed: true` only when two independent sources agree, or one authoritative source does (Wikipedia citing the DVD commentary or an interview, or a named person's own account in a published interview). An item backed only by one fan source (SNPP, a wiki, TV Tropes, MovieMistakes, Reddit) gets `confirmed: false`. This is for our own records; the app doesn't show it.
 - Claims that are one person's account (e.g. a writer describing how they were treated) say so in the text.
 - When sources disagree on a number or date, use the better-sourced one and don't present the other as fact.
 - No guesses: no timestamps, sign text or character names unless a source gives them.
-- Quotes: still set `confirmed` (`true` when two sources have the line with matching wording) for our own records, but the app doesn't show an Unconfirmed flag on quotes. If sources word a line differently, use the version two of them share.
+- Quotes: `confirmed` is `true` when two sources have the line with matching wording. If sources word a line differently, use the version two of them share.
 
 ## Writing rules
 

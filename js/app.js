@@ -92,17 +92,18 @@
         return '<a href="' + esc(ep.sources[k].url) + '" target="_blank" rel="noopener" aria-label="Source ' + num[k] + ': ' + esc(ep.sources[k].title) + '">' + num[k] + '</a>';
       }).join("") + '</span>';
     }
-    function itemsHTML(items, showTag) {
+    // lead_: show a one-off label as a bold lead-in instead of its own subheading.
+    function itemsHTML(items, showTag, lead_) {
       return '<ul class="items">' + items.map(function (it) {
         var meta = "";
         var tag = showTag && it.tag;
-        if (tag || it.time || it.confirmed === false) {
+        if (tag || it.time) {
           meta = '<div class="itag">' +
             (tag ? '<span class="tag" style="--t:' + (TAG_COLORS[it.tag] || "#5B6B85") + '">' + esc(it.tag) + '</span>' : '') +
-            (it.time ? '<span class="time">' + esc(it.time) + '</span>' : '') +
-            (it.confirmed === false ? '<span class="flag">Unconfirmed</span>' : '') + '</div>';
+            (it.time ? '<span class="time">' + esc(it.time) + '</span>' : '') + '</div>';
         }
-        return '<li>' + meta + (it.title ? '<p class="ititle">' + esc(it.title) + '</p>' : '') + '<p>' + esc(it.text) + cites(it.src) + '</p></li>';
+        var lead = lead_ && it.tag ? '<b class="ilead">' + esc(it.tag) + '.</b> ' : '';
+        return '<li>' + meta + (it.title ? '<p class="ititle">' + esc(it.title) + '</p>' : '') + '<p>' + lead + esc(it.text) + cites(it.src) + '</p></li>';
       }).join("") + '</ul>';
     }
     // Quote layout: the line(s) first, then who said it and the moment underneath.
@@ -156,7 +157,7 @@
     var rowsFor = {
       jokes: function (it) {
         return wrow("Joke", JOKE_COLOR, esc(it.title),
-          (it.confirmed === false ? '<p><span class="flag">Unconfirmed</span></p>' : '') + '<p>' + esc(it.text) + cites(it.src) + '</p>');
+          '<p>' + esc(it.text) + cites(it.src) + '</p>');
       },
       quotes: function (it) {
         var first = (it.lines || [])[0] || { who: "", text: "" };
@@ -164,8 +165,7 @@
       },
       eggs: function (it) {
         return wrow(it.tag || "Easter egg", TAG_COLORS[it.tag] || "#5B6B85", esc(it.title || it.text),
-          ((it.time || it.confirmed === false) ? '<p>' + (it.time ? '<span class="time">' + esc(it.time) + '</span> ' : '') +
-            (it.confirmed === false ? '<span class="flag">Unconfirmed</span>' : '') + '</p>' : '') +
+          (it.time ? '<p><span class="time">' + esc(it.time) + '</span></p>' : '') +
           '<p>' + esc(it.text) + cites(it.src) + '</p>', !it.title);
       }
     };
@@ -228,7 +228,7 @@
       var body = sec.note ? '<p class="note">' + esc(sec.note) + '</p>' : "";
       if (sec.style === "jokes") {
         body += '<ol class="jokes">' + sec.items.map(function (it) {
-          return '<li data-joke="' + jokeNum[it.title] + '"><h4>' + esc(it.title) + (it.confirmed === false ? ' <span class="flag">Unconfirmed</span>' : '') + '</h4>' +
+          return '<li data-joke="' + jokeNum[it.title] + '"><h4>' + esc(it.title) + '</h4>' +
             '<p>' + esc(it.text) + cites(it.src) + '</p></li>';
         }).join("") + '</ol>';
       } else if (sec.style === "quotes") {
@@ -260,9 +260,16 @@
           var last = runs[runs.length - 1];
           if (last && last.tag === (it.tag || "")) last.items.push(it); else runs.push({ tag: it.tag || "", items: [it] });
         });
-        body += runs.map(function (r) {
-          return (r.tag ? '<h4 class="ghead">' + esc(r.tag) + '</h4>' : '') + itemsHTML(r.items, false);
-        }).join("");
+        // A label that covers two or more items becomes a subheading; a one-off label leads into its item.
+        // Consecutive one-offs share one list so they read as a single run.
+        var out = [], singles = [];
+        function flush() { if (singles.length) { out.push(itemsHTML(singles, false, true)); singles = []; } }
+        runs.forEach(function (r) {
+          if (r.tag && r.items.length > 1) { flush(); out.push('<h4 class="ghead">' + esc(r.tag) + '</h4>' + itemsHTML(r.items, false)); }
+          else singles = singles.concat(r.items);
+        });
+        flush();
+        body += out.join("");
       }
       var count = sec.style === "prose" ? null
         : sec.style === "walkthrough" ? sec.items.filter(function (b) { return b.text; }).length
@@ -281,7 +288,7 @@
       }).join("") + '</ol>', " small", "sources");
       indexCount += 1;
     }
-    if (indexCount) html += card("Deep Dive", indexCount, indexHTML, " index", "index");
+    if (indexCount) html += card("Deep Dive", null, indexHTML, " index", "index");
     return html;
   }
 
@@ -337,6 +344,16 @@
       window.scrollTo(0, 0);
     });
   }
+
+  /* ---------- Stills that can't load (e.g. no signal) fall back to the cloud picture ---------- */
+  document.addEventListener("error", function (e) {
+    var img = e.target;
+    if (!img || img.tagName !== "IMG" || !img.parentNode || img.classList.contains("wordmark")) return;
+    var box = img.parentNode;
+    if (!/\b(still|tstill)\b/.test(box.className)) return;
+    box.classList.add("nostill");
+    box.removeChild(img);
+  }, true);
 
   /* ---------- Light/dark toggle (same pattern as PS Sports) ----------
      Follows the phone's setting until tapped; the choice is then remembered on this device. */
