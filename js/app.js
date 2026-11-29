@@ -63,6 +63,8 @@
     "Setup": "Setups", "Callback": "Callbacks", "Goof": "Goofs" };
 
   var JOKE_COLOR = "#C27C0E", QUOTE_COLOR = "#2E9E5B";
+  // The episode's opening: chalkboard line, couch gag, anything else notable about the intro.
+  var OPEN_COLORS = { "Chalkboard": "#2F7D5B", "Couch gag": "#B5532A", "Sax solo": "#7B4FD6" };
 
   var TAG_COLORS = { "Sight gag": "#E58A00", "Reference": "#0A84D6", "In-joke": "#7B4FD6", "Running gag": "#D6338A",
     "Setup": "#2E9E5B", "Callback": "#0F9AA0", "Goof": "#E0453A", "Worth discussing": "#5B6B85" };
@@ -124,6 +126,14 @@
         (ctx ? '<span class="qctx">' + esc(ctx) + '</span>' : '') + cites(it.src) +
         '</figcaption></figure>';
     }
+    function openingHTML(items) {
+      return '<div class="opening">' + items.map(function (it) {
+        // The chalkboard line is the show's exact text, so it goes in quotation marks.
+        var line = it.tag === "Chalkboard" ? '<p class="chalkp"><span class="chalk">' + esc(it.text) + '</span>' + cites(it.src) + '</p>' : '<p>' + esc(it.text) + cites(it.src) + '</p>';
+        return '<div class="orow">' + (it.tag ? '<span class="tag" style="--t:' + (OPEN_COLORS[it.tag] || "#5B6B85") + '">' + esc(it.tag) + '</span>' : '') + line + '</div>';
+      }).join("") + '</div>';
+    }
+    var openingSec = ep.sections.filter(function (s) { return s.style === "opening" && s.items && s.items.length; })[0];
     function card(title, count, body, extra, secId) {
       return '<details class="card' + (extra || "") + '"' + (secId ? ' data-sec="' + esc(secId) + '"' : '') + '><summary><h3>' + esc(title) + '</h3>' +
         (count == null ? '' : '<span class="n">' + count + '</span>') +
@@ -188,7 +198,10 @@
     function walkthroughHTML(sec) {
       var n = 0;
       var html = '<div class="wtools"><button type="button" class="openall" aria-pressed="false">Open all</button></div>' +
-        '<ol class="beatlist">' + sec.items.map(function (b) {
+        '<ol class="beatlist">' +
+        // The opening comes before Act One.
+        (openingSec ? '<li class="act">' + esc(openingSec.title || "Opening") + '</li><li class="beat obeat">' + openingHTML(openingSec.items) + '</li>' : '') +
+        sec.items.map(function (b) {
         if (b.act) return '<li class="act">' + esc(b.act) + '</li>';
         n += 1;
         var rows = byBeat[n] || [];
@@ -222,6 +235,9 @@
         body += '<ul class="quotes">' + sec.items.map(function (it) { return '<li>' + quoteHTML(it) + '</li>'; }).join("") + '</ul>';
       } else if (sec.style === "walkthrough") {
         body += walkthroughHTML(sec);
+      } else if (sec.style === "opening") {
+        if (!sec.items.length) return;
+        body += openingHTML(sec.items);
       } else if (sec.style === "prose") {
         body += '<div class="prose">' + sec.items.map(function (it) { return '<p>' + esc(it.text) + cites(it.src) + '</p>'; }).join("") + '</div>';
       } else if (sec.style === "steps") {

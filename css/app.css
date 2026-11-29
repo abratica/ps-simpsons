@@ -170,6 +170,16 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .beatlist .act { padding: 18px 0 6px; font: 400 20px/1.2 var(--display); letter-spacing: .01em; }
 .beatlist .act:first-child { padding-top: 2px; }
 .beatlist .act + .beat { border-top: 0; }
+/* Opening (chalkboard, couch gag): before Act One, not numbered as a scene */
+.beatlist .obeat { counter-increment: none; padding-left: 30px; }
+.beatlist .obeat::before { content: none; }
+.opening { display: grid; gap: 10px; padding-top: 2px; }
+.orow { display: grid; gap: 4px; justify-items: start; }
+.orow p { margin: 0; font-size: 15.5px; line-height: 1.5; }
+.orow .chalkp { font-size: 17px; font-weight: 500; }
+.orow .chalk::before { content: "\201C"; }
+.orow .chalk::after { content: "\201D"; }
+.orow .chalkp .cites { margin-left: 2px; }
 .scene { margin: 0 0 2px; font-size: 13px; font-weight: 800; letter-spacing: .02em; }
 .wrows { margin-top: 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .beatmore { margin-top: 6px; }
