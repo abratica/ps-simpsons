@@ -13,7 +13,7 @@
   "sections": [
     {
       "id": "walkthrough",
-      "title": "Podcast Walkthrough",
+      "title": "Episode Walkthrough",
       "style": "walkthrough",
       "items": [
         { "act": "Act One" },

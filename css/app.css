@@ -160,7 +160,7 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .sub[open] > summary .chev { transform: rotate(90deg); }
 .sub .items { padding: 0 12px 6px; }
 .sub .items li:first-child { border-top: 1px solid var(--rule); }
-/* Podcast Walkthrough */
+/* Episode Walkthrough */
 .beatlist { list-style: none; margin: 0; padding: 0; counter-reset: beat; }
 .beatlist .beat { counter-increment: beat; position: relative; padding: 10px 0 10px 30px; border-top: 1px solid var(--rule); }
 .beatlist .beat:first-child { border-top: 0; padding-top: 4px; }

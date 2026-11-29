@@ -117,7 +117,7 @@
       if (sec.style === "jokes") sec.items.forEach(function (it, i) { jokeNum[it.title] = i + 1; });
     });
 
-    // Podcast Walkthrough: every joke, quote and Easter egg tagged with a beat shows up under that beat.
+    // Episode Walkthrough: every joke, quote and Easter egg tagged with a beat shows up under that beat.
     var byBeat = {}, kinds = {}, loose = [];
     function wrow(label, color, summary, body, repeats) {
       // repeats: the summary text is shown again in full when opened, so hide it then.
@@ -340,7 +340,7 @@
   if (darkMQ && darkMQ.addEventListener) darkMQ.addEventListener("change", applyTheme);
   applyTheme();
 
-  // "Open all" in the Podcast Walkthrough expands or collapses every row at once.
+  // "Open all" in the Episode Walkthrough expands or collapses every row at once.
   document.addEventListener("click", function (e) {
     var btn = e.target.closest(".openall");
     if (!btn) return;
