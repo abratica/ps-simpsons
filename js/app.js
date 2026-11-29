@@ -314,7 +314,7 @@
             // Watch episode (when there's a video) sits next to the guide button; its player opens right here.
             '<div class="watchtop" data-ep="' + esc(ep.id) + '"><div class="hbtns"><span class="wtbtns"></span>' +
             '<button type="button" class="btn gtoggle" aria-expanded="false"><span class="t-closed"><span class="t-long">See episode guide</span><span class="t-short">Episode guide</span></span><span class="t-open"><span class="t-long">Hide episode guide</span><span class="t-short">Hide guide</span></span>' + CHEV_DOWN + '</button>' +
-            '</div><div class="wplayer" hidden></div></div>' +
+            '</div></div>' +
             '</div><div class="guide" hidden>' + guideHTML(ep) + '</div></div>';
         }
         (idx.seasons || []).forEach(function (s) {
@@ -345,7 +345,7 @@
       app.innerHTML = '<div class="ehero">' + stillBox(ep, "still", "(max-width: 640px) 100vw, 640px", true) +
         '<div class="eh"><p class="code">' + esc(epCode(ep.season, ep.episode)) + '</p><h2 class="eptitle">' + esc(ep.title) + '</h2>' +
         '<p class="date">Aired ' + esc(fmtDate(ep.airDate, SHORT)) + '</p></div></div>' +
-        '<div class="epbody"><div class="watchtop" data-ep="' + esc(ep.id) + '"><div class="hbtns"><span class="wtbtns"></span></div><div class="wplayer" hidden></div></div>' +
+        '<div class="epbody"><div class="watchtop" data-ep="' + esc(ep.id) + '"><div class="hbtns"><span class="wtbtns"></span></div></div>' +
         guideHTML(ep) + '</div>';
       document.title = ep.title + " · PS Simpsons";
       window.scrollTo(0, 0);
@@ -511,7 +511,6 @@
         var links = w[top.getAttribute("data-ep")] || [];
         top.querySelector(".wtbtns").innerHTML = topHTML(links);
         top.classList.toggle("has", links.length > 0);
-        var pl = top.querySelector(".wplayer"); pl.innerHTML = ""; pl.hidden = true;
       });
       document.querySelectorAll(".watch[data-ep]").forEach(function (box) {
         box.innerHTML = watchHTML(w[box.getAttribute("data-ep")] || [], canRemove);
@@ -519,22 +518,84 @@
     });
   }
 
-  // Watch episode: play in the card (YouTube, Vimeo, video/audio files); tap again to close.
+  // Watch episode opens a floating player: big in the middle first, then it shrinks to a mini player in the
+  // corner as soon as you scroll (or tap outside / the shrink button), and keeps playing while you read the guide,
+  // even on other pages. The video element is never moved, only resized, so playback doesn't restart.
+  var fp = null;
+  var ICON_DOWN = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ICON_UP = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ICON_X = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+  function placeFloat() {
+    if (!fp) return;
+    var vw = document.documentElement.clientWidth, vh = window.innerHeight, mini = fp.mini;
+    var w = mini ? Math.min(260, Math.round(vw * 0.62)) : Math.min(Math.round(vw * 0.94), 760);
+    var bar = mini ? 34 : 46, h = (fp.kind === "audio" ? 54 : Math.round(w * 9 / 16)) + bar;
+    var left = mini ? vw - w - 12 : Math.round((vw - w) / 2);
+    var top = mini ? vh - h - 14 - safeBottom() : Math.max(12, Math.round((vh - h) / 2));
+    var st = fp.el.style;
+    st.width = w + "px"; st.left = left + "px"; st.top = top + "px";
+    fp.el.classList.toggle("mini", mini);
+    // Leave room at the bottom of the page so the mini player never hides the last bit of the guide.
+    document.body.style.paddingBottom = mini ? (h + 28 + safeBottom()) + "px" : "";
+    fp.back.classList.toggle("show", !mini);
+    var b = fp.el.querySelector(".fpsize");
+    b.innerHTML = mini ? ICON_UP : ICON_DOWN;
+    b.setAttribute("aria-label", mini ? "Make the video bigger" : "Shrink the video to the corner");
+  }
+  // The phone's home-bar area at the bottom (an installed app draws under it), so the mini player sits above it.
+  function safeBottom() {
+    var pr = document.getElementById("sabprobe");
+    if (!pr) { pr = document.createElement("div"); pr.id = "sabprobe"; pr.style.cssText = "position:fixed;visibility:hidden;pointer-events:none;padding-bottom:env(safe-area-inset-bottom)"; document.body.appendChild(pr); }
+    return parseFloat(getComputedStyle(pr).paddingBottom) || 0;
+  }
+  function setMini(on) { if (fp && fp.mini !== on) { fp.mini = on; placeFloat(); } }
+  function closeFloat() {
+    if (!fp) return;
+    fp.el.remove(); fp.back.remove(); fp = null;
+    document.body.style.paddingBottom = "";
+    document.querySelectorAll(".watchtop button.wbtn").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+  }
+  function openFloat(p, title) {
+    closeFloat();
+    var media = p.kind === "iframe"
+      ? '<iframe src="' + esc(p.src) + '" title="Episode video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'
+      : p.kind === "video" ? '<video src="' + esc(p.src) + '" controls playsinline autoplay preload="metadata"></video>'
+      : '<audio src="' + esc(p.src) + '" controls autoplay preload="metadata"></audio>';
+    var back = document.createElement("div"); back.className = "fpback";
+    var el = document.createElement("div"); el.className = "fp"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", "Episode video");
+    el.innerHTML = '<div class="fpbar"><button type="button" class="fptitle">' + esc(title) + '</button>' +
+      '<button type="button" class="fpsize"></button><button type="button" class="fpx" aria-label="Close the video">' + ICON_X + '</button></div>' +
+      '<div class="fpmedia ' + p.kind + '">' + media + '</div>';
+    document.body.appendChild(back); document.body.appendChild(el);
+    fp = { el: el, back: back, mini: false, opened: Date.now(), kind: p.kind };
+    placeFloat();
+    requestAnimationFrame(function () { el.classList.add("in"); back.classList.add("in"); });
+  }
   document.addEventListener("click", function (e) {
-    var play = e.target.closest && e.target.closest(".watchtop button.wbtn");
-    if (!play) return;
-    var top = play.closest(".watchtop"), epId = top.getAttribute("data-ep");
-    var l = ((watchCache || {})[epId] || [])[+play.getAttribute("data-i")];
-    var pl = top.querySelector(".wplayer"), open = play.getAttribute("aria-expanded") === "true";
-    top.querySelectorAll("button.wbtn").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
-    if (open) { pl.innerHTML = ""; pl.hidden = true; return; }
-    var p = l && playerFor(l.url); if (!p) return;
-    pl.innerHTML = p.kind === "iframe"
-      ? '<iframe src="' + esc(p.src) + '" title="Episode video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>'
-      : p.kind === "video" ? '<video src="' + esc(p.src) + '" controls playsinline preload="metadata"></video>'
-      : '<audio src="' + esc(p.src) + '" controls preload="metadata"></audio>';
-    pl.className = "wplayer " + p.kind; pl.hidden = false; play.setAttribute("aria-expanded", "true");
+    var t = e.target;
+    var play = t.closest && t.closest(".watchtop button.wbtn");
+    if (play) {
+      var top = play.closest(".watchtop"), epId = top.getAttribute("data-ep");
+      var l = ((watchCache || {})[epId] || [])[+play.getAttribute("data-i")];
+      var p = l && playerFor(l.url); if (!p) return;
+      var ep = epCache[epId];
+      openFloat(p, ep ? ep.title : "Episode video");
+      play.setAttribute("aria-expanded", "true");
+      return;
+    }
+    if (!fp) return;
+    if (t.closest(".fpx")) { closeFloat(); return; }
+    if (t.closest(".fpsize") || t.closest(".fptitle")) { setMini(!fp.mini); return; }
+    if (t.closest(".fpback")) setMini(true);
   });
+  // Scrolling the page while it's big tucks it into the corner.
+  window.addEventListener("scroll", function () { if (fp && !fp.mini && Date.now() - fp.opened > 400) setMini(true); }, { passive: true });
+  // A swipe or wheel over the dimmed page also tucks it away, even when the page is too short to scroll.
+  ["touchmove", "wheel"].forEach(function (ev) {
+    document.addEventListener(ev, function (e) { if (fp && !fp.mini && e.target.closest && e.target.closest(".fpback")) setMini(true); }, { passive: true });
+  });
+  window.addEventListener("resize", placeFloat);
+  document.addEventListener("keydown", function (e) { if (fp && e.key === "Escape") { if (fp.mini) closeFloat(); else setMini(true); } });
 
   document.addEventListener("click", function (e) {
     var t = e.target, box = t.closest && t.closest(".watch[data-ep]");
