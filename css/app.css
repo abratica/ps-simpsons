@@ -92,13 +92,30 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .season { overflow: hidden; }
 .hero + .season { margin-top: 24px; }
 /* Newest episode: the card's button opens the full guide inline */
-.feat > summary { list-style: none; cursor: pointer; display: block; }
-.feat > summary::-webkit-details-marker { display: none; }
-.btn { gap: 8px; }
-.btn .t-open, .feat[open] .btn .t-closed { display: none; }
-.feat[open] .btn .t-open { display: inline; }
+.feat .gtap { cursor: pointer; }
+.btn { gap: 8px; border: 0; font-family: var(--sans); cursor: pointer; }
+.btn .t-open, .feat.open .btn .t-closed { display: none; }
+.feat.open .btn .t-open { display: inline; }
 .btn .toggle { color: inherit; }
-.feat[open] .btn .toggle { transform: rotate(180deg); }
+.feat.open .btn .toggle { transform: rotate(180deg); }
+.guide[hidden] { display: none; }
+/* Watch episode sits beside See episode guide; its player opens under the buttons */
+.hbtns { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+.hbtns .btn { margin-top: 0; }
+.wtbtns { display: contents; }
+.watchtop .wbtn { min-height: 44px; padding: 0 20px; box-sizing: border-box; }
+.watchtop .wbtn[aria-expanded="true"] { background: var(--brand); color: var(--brand-ink); }
+/* With a video, the two buttons share the row in equal halves */
+.watchtop.has .hbtns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.watchtop.has .hbtns .wbtn, .watchtop.has .hbtns .btn { justify-content: center; padding: 0 10px; font-size: 14.5px; white-space: nowrap; }
+.watchtop.has .btn .t-long { display: none; }
+.btn .t-short { display: none; }
+.watchtop.has .btn .t-short { display: inline; }
+.watchtop .wbtn small { font-weight: 600; font-size: 12px; opacity: .7; }
+.watchtop .wplayer { margin-top: 12px; }
+.epbody > .watchtop:not(.has) { display: none; }
+.epbody > .watchtop .hbtns { margin: 0 2px 14px; }
+.epbody > .watchtop .wplayer { margin: -4px 0 14px; }
 .guide { padding: 4px 14px 14px; border-top: 1px solid var(--rule); }
 .guide .credits { margin-top: 12px; }
 .guide .card { background: var(--page); box-shadow: none; }
@@ -300,6 +317,7 @@ body:has(.install-bar) { padding-bottom: 84px; }
 .watch { margin: 0 2px 14px; display: grid; gap: 8px; }
 .watch:empty, .watch[hidden] { display: none; }
 .wlink { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.watch .wlink { padding: 2px 0; }
 .wbtn {
   display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px; border: 0; border-radius: 999px; cursor: pointer;
   background: var(--brand); color: var(--brand-ink); font: 700 15px var(--sans); text-decoration: none;
@@ -323,3 +341,8 @@ body:has(.install-bar) { padding-bottom: 84px; }
 .wsave:disabled { opacity: .5; }
 .wcancel { background: none; border: 0; padding: 8px 2px; font: 600 14px var(--sans); color: var(--muted); cursor: pointer; }
 .wmsg, .werr { font-size: 13px; color: var(--muted); margin: 0; }
+/* Small phones: keep both buttons on one row */
+@media (max-width: 370px) {
+  .watchtop.has .hbtns .wbtn, .watchtop.has .hbtns .btn { font-size: 13.5px; padding: 0 6px; gap: 5px; }
+  .watchtop.has .hbtns .btn .toggle { width: 14px; height: 14px; }
+}

@@ -307,12 +307,15 @@
         if (ep) {
           // Newest episode card; its button opens the whole guide right here, with each section as its own drop-down.
           html += '<p class="kicker">Newest episode</p>' +
-            '<details class="hero feat"><summary>' + stillBox(ep, "still", "(max-width: 640px) 100vw, 608px", true) +
-            '<div class="hb"><p class="code">' + esc(epCode(ep.season, ep.episode)) + '</p>' +
+            '<div class="hero feat"><div class="gtap">' + stillBox(ep, "still", "(max-width: 640px) 100vw, 608px", true) + '</div>' +
+            '<div class="hb"><div class="gtap"><p class="code">' + esc(epCode(ep.season, ep.episode)) + '</p>' +
             '<h2 class="eptitle">' + esc(ep.title) + '</h2>' +
-            '<p class="date">Aired ' + esc(fmtDate(ep.airDate, SHORT)) + '</p>' +
-            '<span class="btn"><span class="t-closed">See episode guide</span><span class="t-open">Hide episode guide</span>' + CHEV_DOWN + '</span>' +
-            '</div></summary><div class="guide">' + guideHTML(ep) + '</div></details>';
+            '<p class="date">Aired ' + esc(fmtDate(ep.airDate, SHORT)) + '</p></div>' +
+            // Watch episode (when there's a video) sits next to the guide button; its player opens right here.
+            '<div class="watchtop" data-ep="' + esc(ep.id) + '"><div class="hbtns"><span class="wtbtns"></span>' +
+            '<button type="button" class="btn gtoggle" aria-expanded="false"><span class="t-closed"><span class="t-long">See episode guide</span><span class="t-short">Episode guide</span></span><span class="t-open"><span class="t-long">Hide episode guide</span><span class="t-short">Hide guide</span></span>' + CHEV_DOWN + '</button>' +
+            '</div><div class="wplayer" hidden></div></div>' +
+            '</div><div class="guide" hidden>' + guideHTML(ep) + '</div></div>';
         }
         (idx.seasons || []).forEach(function (s) {
           // Each season is a drop-down (same pattern as PS Sports); new seasons in index.json show up automatically.
@@ -342,12 +345,21 @@
       app.innerHTML = '<div class="ehero">' + stillBox(ep, "still", "(max-width: 640px) 100vw, 640px", true) +
         '<div class="eh"><p class="code">' + esc(epCode(ep.season, ep.episode)) + '</p><h2 class="eptitle">' + esc(ep.title) + '</h2>' +
         '<p class="date">Aired ' + esc(fmtDate(ep.airDate, SHORT)) + '</p></div></div>' +
-        '<div class="epbody">' + guideHTML(ep) + '</div>';
+        '<div class="epbody"><div class="watchtop" data-ep="' + esc(ep.id) + '"><div class="hbtns"><span class="wtbtns"></span></div><div class="wplayer" hidden></div></div>' +
+        guideHTML(ep) + '</div>';
       document.title = ep.title + " · PS Simpsons";
       window.scrollTo(0, 0);
       fillWatch();
     });
   }
+
+  // Newest-episode card: the button (or tapping the picture or title) opens and closes the guide.
+  document.addEventListener("click", function (e) {
+    var card = e.target.closest && e.target.closest(".feat");
+    if (!card || !(e.target.closest(".gtoggle") || e.target.closest(".gtap"))) return;
+    var g = card.querySelector(".guide"), btn = card.querySelector(".gtoggle"), open = g.hidden;
+    g.hidden = !open; card.classList.toggle("open", open); btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
 
   /* ---------- Stills that can't load (e.g. no signal) fall back to the cloud picture ---------- */
   document.addEventListener("error", function (e) {
@@ -463,20 +475,24 @@
     if (/\.(mp3|m4a|aac|wav|ogg)$/i.test(path)) return { kind: "audio", src: x.href };
     return null;
   }
-  function watchHTML(links, canRemove) {
-    var html = links.map(function (l, i) {
+  var PLAY_ICON = '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>';
+  // Top of the card: one "Watch episode" button per link (the site name shows only when there's more than one).
+  function topHTML(links) {
+    return links.map(function (l, i) {
       var x = safeURL(l.url); if (!x) return "";
-      var p = playerFor(l.url);
-      var label = "Watch episode";
-      var host = x.hostname.replace(/^www\./, "");
-      var icon = '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>';
-      var btn = p
-        ? '<button type="button" class="wbtn" data-i="' + i + '" aria-expanded="false">' + icon + '<span>' + esc(label) + '</span></button>'
-        : '<a class="wbtn" href="' + esc(x.href) + '" target="_blank" rel="noopener">' + icon + '<span>' + esc(label) + '</span></a>';
-      return '<div class="wlink">' + btn + '<span class="whost">' + esc(host) + '</span>' +
-        (canRemove ? '<button type="button" class="wdel" data-id="' + esc(l.id) + '" aria-label="Remove this link">Remove</button>' : '') +
-        '<div class="wplayer" hidden></div></div>';
+      var inner = PLAY_ICON + '<span>Watch episode</span>' + (links.length > 1 ? '<small>' + esc(x.hostname.replace(/^www\./, "")) + '</small>' : '');
+      return playerFor(l.url)
+        ? '<button type="button" class="wbtn" data-i="' + i + '" aria-expanded="false">' + inner + '</button>'
+        : '<a class="wbtn" href="' + esc(x.href) + '" target="_blank" rel="noopener">' + inner + '</a>';
     }).join("");
+  }
+  // Inside the guide: the saved links (Remove on a device that has the PIN) and + Add a video.
+  function watchHTML(links, canRemove) {
+    var html = canRemove ? links.map(function (l) {
+      var x = safeURL(l.url); if (!x) return "";
+      return '<div class="wlink"><span class="whost">Video: ' + esc(x.hostname.replace(/^www\./, "")) + '</span>' +
+        '<button type="button" class="wdel" data-id="' + esc(l.id) + '" aria-label="Remove this link">Remove</button></div>';
+    }).join("") : "";
     return html + '<button type="button" class="wadd">+ Add a video</button>' +
       '<form class="wform" hidden><input type="url" name="url" placeholder="Paste a link (YouTube, Vimeo, an .mp4 or .mp3…)" required>' +
       (savedPin() ? '' : '<input type="password" name="pin" inputmode="numeric" autocomplete="off" placeholder="PIN" required>') +
@@ -484,31 +500,41 @@
       '<span class="wmsg" role="status"></span></div></form>';
   }
   function fillWatch(force) {
-    var boxes = document.querySelectorAll(".watch[data-ep]");
-    if (!boxes.length) return Promise.resolve();
     var canRemove = !!savedPin();
     return loadWatch(force).then(function (w) {
-      boxes.forEach(function (box) { box.innerHTML = watchHTML(w[box.getAttribute("data-ep")] || [], canRemove); });
+      document.querySelectorAll(".watchtop[data-ep]").forEach(function (top) {
+        var links = w[top.getAttribute("data-ep")] || [];
+        top.querySelector(".wtbtns").innerHTML = topHTML(links);
+        top.classList.toggle("has", links.length > 0);
+        var pl = top.querySelector(".wplayer"); pl.innerHTML = ""; pl.hidden = true;
+      });
+      document.querySelectorAll(".watch[data-ep]").forEach(function (box) {
+        box.innerHTML = watchHTML(w[box.getAttribute("data-ep")] || [], canRemove);
+      });
     });
   }
+
+  // Watch episode: play in the card (YouTube, Vimeo, video/audio files); tap again to close.
+  document.addEventListener("click", function (e) {
+    var play = e.target.closest && e.target.closest(".watchtop button.wbtn");
+    if (!play) return;
+    var top = play.closest(".watchtop"), epId = top.getAttribute("data-ep");
+    var l = ((watchCache || {})[epId] || [])[+play.getAttribute("data-i")];
+    var pl = top.querySelector(".wplayer"), open = play.getAttribute("aria-expanded") === "true";
+    top.querySelectorAll("button.wbtn").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+    if (open) { pl.innerHTML = ""; pl.hidden = true; return; }
+    var p = l && playerFor(l.url); if (!p) return;
+    pl.innerHTML = p.kind === "iframe"
+      ? '<iframe src="' + esc(p.src) + '" title="Episode video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>'
+      : p.kind === "video" ? '<video src="' + esc(p.src) + '" controls playsinline preload="metadata"></video>'
+      : '<audio src="' + esc(p.src) + '" controls preload="metadata"></audio>';
+    pl.className = "wplayer " + p.kind; pl.hidden = false; play.setAttribute("aria-expanded", "true");
+  });
 
   document.addEventListener("click", function (e) {
     var t = e.target, box = t.closest && t.closest(".watch[data-ep]");
     if (!box) return;
     var epId = box.getAttribute("data-ep");
-    var play = t.closest("button.wbtn");
-    if (play) {
-      var links = (watchCache || {})[epId] || [], l = links[+play.getAttribute("data-i")];
-      var pl = play.parentNode.querySelector(".wplayer"), open = play.getAttribute("aria-expanded") === "true";
-      if (open) { pl.innerHTML = ""; pl.hidden = true; play.setAttribute("aria-expanded", "false"); return; }
-      var p = l && playerFor(l.url); if (!p) return;
-      pl.innerHTML = p.kind === "iframe"
-        ? '<iframe src="' + esc(p.src) + '" title="Episode video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>'
-        : p.kind === "video" ? '<video src="' + esc(p.src) + '" controls playsinline preload="metadata"></video>'
-        : '<audio src="' + esc(p.src) + '" controls preload="metadata"></audio>';
-      pl.className = "wplayer " + p.kind; pl.hidden = false; play.setAttribute("aria-expanded", "true");
-      return;
-    }
     if (t.closest(".wadd")) {
       var f = box.querySelector(".wform"); f.hidden = false; t.closest(".wadd").hidden = true; f.url.focus(); return;
     }
