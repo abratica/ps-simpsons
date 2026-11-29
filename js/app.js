@@ -36,9 +36,6 @@
 
   function epCode(season, episode) { return "Season " + season + " · Episode " + episode; }
 
-  // The Simpsons on TMDB is series 456; episode pages follow /season/N/episode/N.
-  function tmdbURL(ep) { return "https://www.themoviedb.org/tv/456/season/" + ep.season + "/episode/" + ep.episode; }
-
   // TMDB still sizes: w92, w185, w300, original. tmdbStill holds the API's still_path, e.g. "/abc123.jpg".
   var TMDB_IMG = "https://image.tmdb.org/t/p/";
   function stillImg(o, sizes, eager) {
@@ -258,8 +255,7 @@
       indexCount += 1;
     }
     if (indexCount) html += card("Deep Dive", indexCount, indexHTML, " index", "index");
-    return html +
-      '<a class="tmdb" href="' + tmdbURL(ep) + '" target="_blank" rel="noopener">View on TMDB <span aria-hidden="true">↗</span></a>';
+    return html;
   }
 
   /* ---------- Home ---------- */

@@ -250,7 +250,6 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .cites a:hover, .cites a:focus-visible { color: var(--ink); text-decoration: underline; }
 .srclist { margin: 0; padding-left: 22px; font-size: 14px; }
 .srclist li { padding: 4px 0; }
-.tmdb { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 6px 2px 0; font-size: 14px; font-weight: 700; text-decoration: none; }
 
 .credit { max-width: 640px; margin: 0 auto; padding: 0 18px 28px; font-size: 12px; line-height: 1.5; color: var(--muted); }
 .credit a { color: inherit; }
