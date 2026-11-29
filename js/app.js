@@ -210,10 +210,7 @@
           (rows.length ? '<details class="beatmore"><summary><span class="chev" aria-hidden="true">›</span><span class="bmlabel">' +
             esc(kindLabel(kinds[n])) + '</span></summary><div class="wrows">' + rows.join("") + '</div></details>' : '') + '</li>';
       }).join("") + '</ol>';
-      if (loose.length) {
-        html += '<details class="sub"><summary><h4>Not tied to a scene</h4><span class="n">' + loose.length +
-          '</span><span class="chev" aria-hidden="true">›</span></summary><div class="wrows loose">' + loose.join("") + '</div></details>';
-      }
+      // Items without a scene (episode-wide notes) stay in Deep Dive only, so the walkthrough is purely scene by scene.
       return html;
     }
 
