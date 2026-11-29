@@ -322,7 +322,9 @@
           html += '<details class="season"><summary><span class="shead"><h2>Season ' + s.season + '</h2><span>' +
             esc(s.years) + ' · ' + s.episodes.length + ' episodes</span></span>' + CHEV_DOWN + '</summary><div class="grid">';
           s.episodes.forEach(function (e) {
-            var inner = stillBox(e, "tstill", "(max-width: 640px) 50vw, 300px") +
+            // Episodes that aren't out yet get the opening's sky instead of their picture.
+            var inner = (e.ready ? stillBox(e, "tstill", "(max-width: 640px) 50vw, 300px")
+              : '<div class="tstill soonsky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="soonword">Coming<br>soon!</span></div>') +
               '<p class="tn">E' + e.episode + '</p><p class="tt">' + esc(e.title) + '</p>';
             html += e.ready
               ? '<a class="tile" href="#/ep/' + esc(e.id) + '">' + inner + '</a>'
