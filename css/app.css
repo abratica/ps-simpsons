@@ -185,13 +185,12 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .wrow > summary::-webkit-details-marker { display: none; }
 .wrow .tag { flex: none; align-self: flex-start; margin-top: 9px; font-size: 10.5px; padding: 2px 8px; }
 .wsum { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; font-size: 14px; line-height: 1.35; padding: 8px 0; }
-.wrow.rep[open] > summary .wsum { visibility: hidden; }
+.wrow.rep[open] > summary .wsum { display: none; }
+.wrow > summary .chev { margin-left: auto; }
 .wrow[open] > summary .chev { transform: rotate(90deg); }
 .wbody { padding: 0 12px 10px; }
 .wbody p { margin: 0 0 6px; font-size: 15px; line-height: 1.5; }
 .wbody p:last-child { margin-bottom: 0; }
-.wbody .qctx { margin-bottom: 4px; }
-.wbody .who { font: 400 15px var(--display); letter-spacing: .02em; }
 .wtools { display: flex; justify-content: flex-end; margin: -2px 0 4px; }
 .openall {
   min-height: 34px; padding: 0 14px; border: 1px solid var(--rule); border-radius: 999px; background: transparent;
@@ -216,19 +215,27 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .jokes h4 { margin: 0 0 4px; font: 400 18px/1.2 var(--display); letter-spacing: .01em; }
 .jokes h4 .flag { font-family: var(--sans); vertical-align: 2px; margin-left: 4px; }
 .jokes p { margin: 0; font-size: 15.5px; line-height: 1.55; }
-/* Quotes */
+/* Quotes: the line first, then who said it and the moment */
 .quotes { list-style: none; margin: 0; padding: 4px 0 0; display: grid; gap: 10px; }
-.quotes figure { position: relative; margin: 0; padding: 12px 14px 12px 40px; background: var(--soft); border-radius: 12px; }
-.quotes figure::before {
-  content: "\201C"; position: absolute; left: 10px; top: 2px; font: 400 44px/1 var(--display); color: var(--brand);
+.qcard { position: relative; margin: 0; padding: 14px 16px 12px 46px; background: var(--soft); border-radius: 12px; }
+.qcard::before {
+  content: "\201C"; position: absolute; left: 12px; top: 6px; font: 400 44px/1 var(--display); color: var(--brand);
   -webkit-text-stroke: 1.5px #111; paint-order: stroke fill;
 }
-.quotes figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; }
-.qctx { font-size: 12.5px; font-weight: 600; color: var(--muted); }
-.quotes blockquote { margin: 0; }
-.quotes blockquote p { margin: 0 0 4px; font-size: 16px; line-height: 1.45; }
-.quotes .who { font: 400 16px var(--display); letter-spacing: .02em; margin-right: 2px; }
-.quotes .cites { margin-left: 0; }
+.qcard blockquote { margin: 0; }
+.qcard .solo p { margin: 0 0 4px; font-size: 17px; line-height: 1.45; font-weight: 500; }
+.qcard .script { display: grid; gap: 6px; }
+.qcard .sl { display: grid; grid-template-columns: max-content 1fr; gap: 10px; align-items: baseline; }
+.qcard .sl p { margin: 0; font-size: 16px; line-height: 1.45; }
+.qcard .who { font: 400 15px var(--display); letter-spacing: .02em; }
+.qcard figcaption { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--rule); line-height: 1.45; }
+.qcard figcaption .dot { color: var(--label); }
+.qcard figcaption .who { font-size: 15px; }
+.qcard .qctx { font-size: 13px; font-weight: 500; color: var(--muted); }
+.qcard figcaption .cites { margin-left: 2px; }
+/* inside a walkthrough row the row already says "Quote" */
+.wbody .qcard { padding: 0; background: none; }
+.wbody .qcard::before { display: none; }
 /* Repeated labels shown once as a small subheading */
 .ghead { margin: 14px 0 2px; font-size: 11px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--label); }
 .ghead:first-child { margin-top: 2px; }

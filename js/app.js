@@ -103,6 +103,27 @@
         return '<li>' + meta + (it.title ? '<p class="ititle">' + esc(it.title) + '</p>' : '') + '<p>' + esc(it.text) + cites(it.src) + '</p></li>';
       }).join("") + '</ul>';
     }
+    // Quote layout: the line(s) first, then who said it and the moment underneath.
+    // One speaker reads as a pull quote; a back-and-forth reads like a script.
+    function quoteHTML(it) {
+      var lines = it.lines || [];
+      var speakers = lines.map(function (l) { return l.who; }).filter(function (w, i, a) { return a.indexOf(w) === i; });
+      var solo = speakers.length === 1;
+      var quote = solo
+        ? '<blockquote class="solo">' + lines.map(function (l) { return '<p>' + esc(l.text) + '</p>'; }).join("") + '</blockquote>'
+        : '<blockquote class="script">' + lines.map(function (l) {
+            return '<div class="sl"><b class="who">' + esc(l.who) + '</b><p>' + esc(l.text) + '</p></div>';
+          }).join("") + '</blockquote>';
+      // Caption reads as one line: "Bart · When Marge collects the kids' letters". Drop a repeated name ("Mr. Burns, over the PA").
+      var ctx = it.context || "";
+      if (solo && (ctx.indexOf(speakers[0] + ", ") === 0 || ctx.indexOf(speakers[0] + " ") === 0)) {
+        ctx = ctx.slice(speakers[0].length).replace(/^,?\s+/, "");
+      }
+      return '<figure class="qcard">' + quote + '<figcaption>' +
+        (solo ? '<b class="who">' + esc(speakers[0]) + '</b>' + (ctx ? '<span class="dot" aria-hidden="true"> · </span>' : '') : '') +
+        (ctx ? '<span class="qctx">' + esc(ctx) + '</span>' : '') + cites(it.src) +
+        '</figcaption></figure>';
+    }
     function card(title, count, body, extra, secId) {
       return '<details class="card' + (extra || "") + '"' + (secId ? ' data-sec="' + esc(secId) + '"' : '') + '><summary><h3>' + esc(title) + '</h3>' +
         (count == null ? '' : '<span class="n">' + count + '</span>') +
@@ -129,11 +150,7 @@
       },
       quotes: function (it) {
         var first = (it.lines || [])[0] || { who: "", text: "" };
-        return wrow("Quote", QUOTE_COLOR, '<b>' + esc(first.who) + '</b> ' + esc(first.text),
-          (it.context ? '<p class="qctx">' + esc(it.context) + '</p>' : '') +
-          (it.lines || []).map(function (l, i, all) {
-            return '<p><b class="who">' + esc(l.who) + '</b> ' + esc(l.text) + (i === all.length - 1 ? cites(it.src) : '') + '</p>';
-          }).join(""), true);
+        return wrow("Quote", QUOTE_COLOR, '<b>' + esc(first.who) + '</b> ' + esc(first.text), quoteHTML(it), true);
       },
       eggs: function (it) {
         return wrow(it.tag || "Easter egg", TAG_COLORS[it.tag] || "#5B6B85", esc(it.title || it.text),
@@ -202,13 +219,7 @@
             '<p>' + esc(it.text) + cites(it.src) + '</p></li>';
         }).join("") + '</ol>';
       } else if (sec.style === "quotes") {
-        body += '<ul class="quotes">' + sec.items.map(function (it) {
-          return '<li><figure>' +
-            (it.context ? '<figcaption><span class="qctx">' + esc(it.context) + '</span></figcaption>' : '') +
-            '<blockquote>' + (it.lines || []).map(function (l) {
-              return '<p><b class="who">' + esc(l.who) + '</b> ' + esc(l.text) + '</p>';
-            }).join("") + '</blockquote>' + cites(it.src) + '</figure></li>';
-        }).join("") + '</ul>';
+        body += '<ul class="quotes">' + sec.items.map(function (it) { return '<li>' + quoteHTML(it) + '</li>'; }).join("") + '</ul>';
       } else if (sec.style === "walkthrough") {
         body += walkthroughHTML(sec);
       } else if (sec.style === "prose") {
