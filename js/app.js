@@ -472,10 +472,8 @@
     // Google Drive files shared as "Anyone with the link" play through Drive's own preview player.
     if (h === "drive.google.com") {
       var did = (path.match(/^\/file\/d\/([\w-]{10,})/) || [])[1] || ((path === "/open" || path === "/uc") && x.searchParams.get("id"));
-      if (did && /^[\w-]{10,}$/.test(did)) return {
-        kind: "video", src: "https://drive.google.com/uc?export=download&id=" + did,
-        fallback: "https://drive.google.com/file/d/" + did + "/preview"
-      };
+      // Drive won't stream the file to other sites, so it always plays in Drive's own player.
+      if (did && /^[\w-]{10,}$/.test(did)) return { kind: "iframe", drive: true, src: "https://drive.google.com/file/d/" + did + "/preview" };
     }
     var vm = h === "vimeo.com" && path.match(/^\/(\d+)/);
     if (vm) return { kind: "iframe", src: "https://player.vimeo.com/video/" + vm[1] };
@@ -532,16 +530,21 @@
     if (!fp) return;
     var vw = document.documentElement.clientWidth, vh = window.innerHeight, mini = fp.mini;
     var ar = fp.kind === "audio" ? 0 : (fp.ar || 16 / 9), w, h;
+    // Drive's player puts its own bar along the top; a strip of extra height gives that bar somewhere to sit
+    // (Drive centers the picture, so the strip is split above and below it) instead of covering the video.
+    var pad = fp.drive ? (mini ? 44 : 64) : 0;
     if (!ar) { w = mini ? Math.min(300, vw - 24) : Math.min(Math.round(vw * 0.94), 560); h = 54; }
     else if (mini) {
       // Landscape: about 60% of the screen wide. Portrait: capped by height instead.
       w = Math.min(260, Math.round(vw * 0.62)); h = Math.round(w / ar);
       if (h > 220) { h = 220; w = Math.round(h * ar); }
+      h += pad;
     } else {
       // As big as fits, never taller than ~75% of the screen, so nothing is cut off and the buttons fit above.
       w = Math.min(Math.round(vw * 0.94), 820); h = Math.round(w / ar);
-      var maxH = Math.round(vh * 0.75);
+      var maxH = Math.round(vh * 0.75) - pad;
       if (h > maxH) { h = maxH; w = Math.round(h * ar); }
+      h += pad;
     }
     var left = mini ? vw - w - 12 : Math.round((vw - w) / 2);
     var top = mini ? vh - h - 14 - safeBottom() : Math.max(60, Math.round((vh - h) / 2) + 20);
@@ -577,13 +580,13 @@
   function openFloat(p) {
     closeFloat();
     var back = document.createElement("div"); back.className = "fpback";
-    var el = document.createElement("div"); el.className = "fp"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", "Episode video");
+    var el = document.createElement("div"); el.className = "fp" + (p.drive ? " drive" : ""); el.setAttribute("role", "dialog"); el.setAttribute("aria-label", "Episode video");
     // Shrink and close sit just above the video when it's big, and over its top corner when it's small.
     el.innerHTML = '<div class="fpctl"><button type="button" class="fpsize"></button>' +
       '<button type="button" class="fpx" aria-label="Close the video">' + ICON_X + '</button></div>' +
-      '<div class="fpmedia ' + p.kind + '">' + mediaHTML(p) + '</div>';
+      '<div class="fpmedia ' + p.kind + (p.drive ? ' drive' : '') + '">' + mediaHTML(p) + '</div>';
     document.body.appendChild(back); document.body.appendChild(el);
-    fp = { el: el, back: back, mini: false, opened: Date.now(), kind: p.kind };
+    fp = { el: el, back: back, mini: false, opened: Date.now(), kind: p.kind, drive: !!p.drive };
     var v = el.querySelector("video");
     if (v) {
       // Size the player to the video's real shape once it's known.
