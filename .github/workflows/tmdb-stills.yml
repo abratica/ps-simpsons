@@ -1,0 +1,50 @@
+# Fills in missing episode pictures from TMDB.
+# Runs whenever episode data changes (and can be run by hand from the Actions tab).
+# The TMDB key lives only in the repo secret TMDB_API_KEY; it never appears in the code or the app.
+name: TMDB stills
+
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/**", "index.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tmdb-stills
+  cancel-in-progress: false
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the key is set
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          if [ -z "$TMDB_API_KEY" ]; then
+            echo "::error::Add the TMDB_API_KEY secret (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+
+      - name: Fill in missing stills
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          python3 scripts/tmdb_stills.py --all
+          python3 scripts/tmdb_stills.py --index
+          python3 scripts/tmdb_stills.py --sync-index
+
+      - name: Save them
+        run: |
+          if git diff --quiet; then echo "No new stills."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes index.json
+          git commit -m "Fill in TMDB stills"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
