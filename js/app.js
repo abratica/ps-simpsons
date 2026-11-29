@@ -222,7 +222,7 @@
     if (ep.writer) credits.push('<span><b>Written by</b> ' + esc(ep.writer) + '</span>');
     if (ep.director) credits.push('<span><b>Directed by</b> ' + esc(ep.director) + '</span>');
     var html = credits.length ? '<p class="credits">' + credits.join('') + '</p>' : '';
-    // Watch links are filled in after render (they live in watch.json, not the episode file).
+    // Watch links are filled in after render (they live in Supabase, not the episode file).
     html += '<div class="watch" data-ep="' + esc(ep.id) + '"></div>';
     var indexHTML = "", indexCount = 0;
 
@@ -406,20 +406,39 @@
   });
 
   /* ---------- Watch links ----------
-     Links live in watch.json: { "s01e01": [ { "url", "label", "added" } ] }.
-     Everyone can read them. Andrew adds or removes them from inside the app: after signing in once at #/admin
-     with a GitHub token that can write to this repo (kept only on his device), each change is committed to
-     watch.json through the GitHub API. Without that token nothing can be saved, whatever the page shows. */
-  var REPO = "abratica/ps-simpsons";
-  var GH_KEY = "ps-simpsons-gh";
+     Links live in Supabase (project ps-simpsons, table watch_links). Everyone can read them and everyone sees
+     "+ Add a video", but saving or removing goes through database functions that check a PIN on the server,
+     so the PIN never appears in this code. The PIN is remembered on a device after it works once. */
+  var SB_URL = "https://xkmxsuvcsmeqzxtpimog.supabase.co";
+  var SB_KEY = "sb_publishable_Myz1rmN85YDnenTYOMkGXw_NsHkVIm8"; // publishable key: safe to be public
+  var PIN_KEY = "ps-simpsons-pin";
   var watchCache = null;
-  function ghToken() { try { return localStorage.getItem(GH_KEY) || ""; } catch (e) { return ""; } }
+  function savedPin() { try { return localStorage.getItem(PIN_KEY) || ""; } catch (e) { return ""; } }
+  function sb(path, body) {
+    return fetch(SB_URL + "/rest/v1/" + path, {
+      method: body ? "POST" : "GET", cache: "no-store",
+      headers: { "apikey": SB_KEY, "Authorization": "Bearer " + SB_KEY, "Content-Type": "application/json" },
+      body: body ? JSON.stringify(body) : undefined
+    }).then(function (r) { if (!r.ok) throw new Error("Couldn't reach the server (" + r.status + ")."); return r.json(); });
+  }
   function loadWatch(force) {
     if (watchCache && !force) return Promise.resolve(watchCache);
-    // The minute stamp gets past GitHub Pages' CDN cache so a new link shows up within a couple of minutes.
-    return getJSON("watch.json?m=" + Math.floor(Date.now() / 60000))
-      .catch(function () { return {}; })
-      .then(function (j) { watchCache = j && typeof j === "object" ? j : {}; return watchCache; });
+    return sb("watch_links?select=id,episode_id,url,label&order=created_at.asc").then(function (rows) {
+      var w = {};
+      rows.forEach(function (r) { (w[r.episode_id] = w[r.episode_id] || []).push(r); });
+      watchCache = w; return w;
+    }).catch(function () { return watchCache || {}; });
+  }
+  var PIN_ERR = { wrong: "That PIN isn't right.", locked: "Too many wrong PINs. Try again in an hour.", url: "That doesn't look like a web link.", episode: "Something's off with this episode." };
+  function rpc(fn, args) {
+    return sb("rpc/" + fn, args).then(function (res) {
+      if (!res || !res.ok) {
+        if (res && res.error === "wrong") { try { localStorage.removeItem(PIN_KEY); } catch (e) {} }
+        var err = new Error(PIN_ERR[res && res.error] || "That didn't save. Try again.");
+        err.code = res && res.error; throw err;
+      }
+      return res;
+    });
   }
   function safeURL(u) {
     try { var x = new URL(String(u).trim()); return /^https?:$/.test(x.protocol) ? x : null; } catch (e) { return null; }
@@ -444,7 +463,7 @@
     if (/\.(mp3|m4a|aac|wav|ogg)$/i.test(path)) return { kind: "audio", src: x.href };
     return null;
   }
-  function watchHTML(epId, links, admin) {
+  function watchHTML(links, canRemove) {
     var html = links.map(function (l, i) {
       var x = safeURL(l.url); if (!x) return "";
       var p = playerFor(l.url);
@@ -455,70 +474,23 @@
         ? '<button type="button" class="wbtn" data-i="' + i + '" aria-expanded="false">' + icon + '<span>' + esc(label) + '</span></button>'
         : '<a class="wbtn" href="' + esc(x.href) + '" target="_blank" rel="noopener">' + icon + '<span>' + esc(label) + '</span></a>';
       return '<div class="wlink">' + btn + '<span class="whost">' + esc(host) + '</span>' +
-        (admin ? '<button type="button" class="wdel" data-i="' + i + '" aria-label="Remove this link">Remove</button>' : '') +
+        (canRemove ? '<button type="button" class="wdel" data-id="' + esc(l.id) + '" aria-label="Remove this link">Remove</button>' : '') +
         '<div class="wplayer" hidden></div></div>';
     }).join("");
-    if (admin) {
-      html += '<button type="button" class="wadd">+ Add a video</button>' +
-        '<form class="wform" hidden><input type="url" name="url" placeholder="Paste a link (YouTube, Vimeo, an .mp4 or .mp3…)" required>' +
-        '<input type="text" name="label" placeholder="Button label (optional, e.g. Watch our episode)" maxlength="40">' +
-        '<div class="wfrow"><button type="submit" class="wsave">Save</button><button type="button" class="wcancel">Cancel</button>' +
-        '<span class="wmsg" role="status"></span></div></form>';
-    }
-    return html;
+    return html + '<button type="button" class="wadd">+ Add a video</button>' +
+      '<form class="wform" hidden><input type="url" name="url" placeholder="Paste a link (YouTube, Vimeo, an .mp4 or .mp3…)" required>' +
+      '<input type="text" name="label" placeholder="Button label (optional, e.g. Watch our episode)" maxlength="40">' +
+      (savedPin() ? '' : '<input type="password" name="pin" inputmode="numeric" autocomplete="off" placeholder="PIN" required>') +
+      '<div class="wfrow"><button type="submit" class="wsave">Save</button><button type="button" class="wcancel">Cancel</button>' +
+      '<span class="wmsg" role="status"></span></div></form>';
   }
-  function fillWatch() {
+  function fillWatch(force) {
     var boxes = document.querySelectorAll(".watch[data-ep]");
-    if (!boxes.length) return;
-    var admin = !!ghToken();
-    loadWatch().then(function (w) {
-      boxes.forEach(function (box) {
-        var links = w[box.getAttribute("data-ep")] || [];
-        box.innerHTML = watchHTML(box.getAttribute("data-ep"), links, admin);
-        box.hidden = !links.length && !admin;
-      });
+    if (!boxes.length) return Promise.resolve();
+    var canRemove = !!savedPin();
+    return loadWatch(force).then(function (w) {
+      boxes.forEach(function (box) { box.innerHTML = watchHTML(w[box.getAttribute("data-ep")] || [], canRemove); });
     });
-  }
-
-  // GitHub API: read watch.json, change it, write it back as one commit.
-  function b64decode(s) {
-    var bin = atob(s.replace(/\s/g, "")), bytes = new Uint8Array(bin.length);
-    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-    return new TextDecoder().decode(bytes);
-  }
-  function b64encode(str) {
-    var bytes = new TextEncoder().encode(str), bin = "";
-    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
-    return btoa(bin);
-  }
-  function gh(method, path, body) {
-    return fetch("https://api.github.com/repos/" + REPO + path, {
-      method: method, cache: "no-store",
-      headers: { "Authorization": "Bearer " + ghToken(), "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" },
-      body: body ? JSON.stringify(body) : undefined
-    });
-  }
-  function saveWatch(change, message, retried) {
-    return gh("GET", "/contents/watch.json?ref=main").then(function (r) {
-      if (r.status === 404) return { sha: null, data: {} };
-      if (r.status === 401 || r.status === 403) throw new Error("Your sign-in isn't working anymore. Sign in again at the Admin page.");
-      if (!r.ok) throw new Error("GitHub said " + r.status + ".");
-      return r.json().then(function (f) { return { sha: f.sha, data: JSON.parse(b64decode(f.content) || "{}") }; });
-    }).then(function (cur) {
-      var data = change(cur.data);
-      var body = { message: message, content: b64encode(JSON.stringify(data, null, 2) + "\n"), branch: "main" };
-      if (cur.sha) body.sha = cur.sha;
-      return gh("PUT", "/contents/watch.json", body).then(function (r) {
-        if ((r.status === 409 || r.status === 422) && !retried) return saveWatch(change, message, true);
-        if (r.status === 401 || r.status === 403) throw new Error("Your sign-in can't save to the app. Check the token's permissions.");
-        if (!r.ok) throw new Error("GitHub said " + r.status + ".");
-        watchCache = data;
-        return data;
-      });
-    });
-  }
-  function today() {
-    var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
   }
 
   document.addEventListener("click", function (e) {
@@ -550,13 +522,9 @@
         setTimeout(function () { if (del.isConnected && !del.disabled) { del.classList.remove("sure"); del.textContent = "Remove"; } }, 3000);
         return;
       }
-      var i = +del.getAttribute("data-i");
       del.disabled = true; del.textContent = "Removing…";
-      saveWatch(function (d) {
-        var list = (d[epId] || []).slice(); list.splice(i, 1);
-        if (list.length) d[epId] = list; else delete d[epId];
-        return d;
-      }, "Remove watch link from " + epId).then(fillWatch, function (err) { del.disabled = false; del.textContent = "Remove"; alertBox(box, err.message); });
+      rpc("remove_watch_link", { p_pin: savedPin(), p_id: del.getAttribute("data-id") })
+        .then(function () { return fillWatch(true); }, function (err) { fillWatch().then(function () { alertBox(box, err.message); }); });
     }
   });
   document.addEventListener("submit", function (e) {
@@ -564,59 +532,31 @@
     e.preventDefault();
     var box = f.closest(".watch[data-ep]"), epId = box.getAttribute("data-ep");
     var x = safeURL(f.url.value), msg = f.querySelector(".wmsg");
-    if (!x) { msg.textContent = "That doesn't look like a web link."; return; }
-    var label = f.label.value.trim().slice(0, 40);
+    if (!x) { msg.textContent = PIN_ERR.url; return; }
+    var pin = f.pin ? f.pin.value.trim() : savedPin();
     f.querySelector(".wsave").disabled = true; msg.textContent = "Saving…";
-    saveWatch(function (d) {
-      var item = { url: x.href, added: today() }; if (label) item.label = label;
-      d[epId] = (d[epId] || []).concat([item]); return d;
-    }, "Add watch link to " + epId).then(function () {
-      fillWatch();
-    }, function (err) { f.querySelector(".wsave").disabled = false; msg.textContent = err.message; });
+    rpc("add_watch_link", { p_pin: pin, p_episode: epId, p_url: x.href, p_label: f.label.value.trim().slice(0, 40) || null })
+      .then(function () {
+        try { localStorage.setItem(PIN_KEY, pin); } catch (err) {}
+        return fillWatch(true);
+      }, function (err) {
+        f.querySelector(".wsave").disabled = false; msg.textContent = err.message;
+        // A wrong saved PIN gets forgotten above; ask for it again.
+        if (err.code === "wrong" && !f.pin) {
+          var inp = document.createElement("input");
+          inp.type = "password"; inp.name = "pin"; inp.setAttribute("inputmode", "numeric"); inp.placeholder = "PIN"; inp.required = true; inp.autocomplete = "off";
+          f.insertBefore(inp, f.querySelector(".wfrow"));
+        }
+      });
   });
   function alertBox(box, text) {
     var m = box.querySelector(".werr") || box.appendChild(Object.assign(document.createElement("p"), { className: "werr" }));
     m.textContent = text;
   }
 
-  /* Admin: sign in once on this device so the "+ Add a video" button shows up on episodes. */
-  function renderAdmin() {
-    setChrome(true);
-    var signedIn = !!ghToken();
-    app.innerHTML = '<div class="admin card"><div class="cbody">' +
-      '<h2 class="eptitle">Admin</h2>' +
-      (signedIn
-        ? '<p>You’re signed in on this device. Open any episode and you’ll see <b>+ Add a video</b> under the credits.</p>' +
-          '<div class="wfrow"><a class="wsave" href="#/">Go to episodes</a><button type="button" class="wcancel asignout">Sign out on this device</button></div>'
-        : '<p>Paste your GitHub token to add and remove video links from inside the app. It stays on this device only.</p>' +
-          '<form class="aform"><input type="password" name="tok" placeholder="GitHub token" autocomplete="off" required>' +
-          '<div class="wfrow"><button type="submit" class="wsave">Sign in</button><span class="wmsg" role="status"></span></div></form>') +
-      '</div></div>';
-    document.title = "Admin · PS Simpsons";
-    return Promise.resolve();
-  }
-  document.addEventListener("submit", function (e) {
-    var f = e.target; if (!f.classList || !f.classList.contains("aform")) return;
-    e.preventDefault();
-    var tok = f.tok.value.trim(), msg = f.querySelector(".wmsg");
-    msg.textContent = "Checking…";
-    fetch("https://api.github.com/repos/" + REPO, { cache: "no-store", headers: { "Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json" } })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (repo) {
-        if (!repo || !repo.permissions || !repo.permissions.push) { msg.textContent = "That token can't write to the app's repo."; return; }
-        try { localStorage.setItem(GH_KEY, tok); } catch (err) { msg.textContent = "This browser won't save it."; return; }
-        renderAdmin();
-      }, function () { msg.textContent = "Couldn't reach GitHub. Try again."; });
-  });
-  document.addEventListener("click", function (e) {
-    if (!e.target.closest(".asignout")) return;
-    try { localStorage.removeItem(GH_KEY); } catch (err) {}
-    renderAdmin();
-  });
-
   function route() {
     var m = location.hash.match(/^#\/ep\/(s\d{2}e\d{2})$/);
-    var p = location.hash === "#/admin" ? renderAdmin() : m ? renderEpisode(m[1]) : renderHome();
+    var p = m ? renderEpisode(m[1]) : renderHome();
     p.catch(function (err) {
       app.innerHTML = '<p class="status">Couldn’t load that. Pull to refresh or try again in a minute.</p>';
       if (window.console) console.error(err);

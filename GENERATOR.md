@@ -2,7 +2,7 @@
 
 Instructions for the run that researches and publishes each week's episode page. The app presents each one as a general Simpsons episode companion for anyone, not a podcast study guide.
 All paths are relative to the root of the `abratica/ps-simpsons` repo (live at https://abratica.github.io/ps-simpsons/).
-The app (`index.html`, `js/`, `css/`, `sw.js`) only displays the JSON files. Do not change the app during a weekly run. Never edit `watch.json`: Andrew adds those links himself from the app.
+The app (`index.html`, `js/`, `css/`, `sw.js`) only displays the JSON files. Do not change the app during a weekly run. Watch links live in Supabase and are added from the app; a weekly run never touches them.
 
 The podcast records on **Wednesday**. The guide should be live by **Sunday morning** of that week.
 

@@ -15,6 +15,7 @@ Episode stills come from TMDB by default. To fill them in, get a key at https://
 
 ## Watch links
 
-`watch.json` holds video links per episode (`{ "s01e01": [ { "url", "label", "added" } ] }`). Episodes with a link show a Watch button under the credits: YouTube, Vimeo and .mp4/.mp3 links play in the page, anything else opens in a new tab.
+Video links per episode live in Supabase (project `ps-simpsons`, table `watch_links`), not in this repo. Episodes with a link show a Watch button under the credits: YouTube, Vimeo and .mp4/.mp3 links play in the page, anything else opens in a new tab.
 
-To add links from the app: open `#/admin` (https://abratica.github.io/ps-simpsons/#/admin) and paste a GitHub fine-grained token with access to only this repo and **Contents: Read and write**. It's stored on that device only. Every episode then shows **+ Add a video**, and each save is a commit to `watch.json`. Never commit the token.
+Anyone can see **+ Add a video**, but saving or removing a link needs the PIN, which the database checks (`add_watch_link`, `remove_watch_link`, `check_pin`; the PIN is stored only as a hash in the private schema). After 10 wrong PINs in an hour, saving locks until the hour is up. To change the PIN, run in the Supabase SQL editor:
+`update private.settings set value = extensions.crypt('NEWPIN', extensions.gen_salt('bf', 10)) where key = 'pin_hash';`
