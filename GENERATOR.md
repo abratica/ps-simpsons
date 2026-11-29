@@ -70,6 +70,7 @@ If a site is blocked or a page is missing, move to the next source. Never route 
 
 ## Writing rules
 
+- Write for a reader, not a researcher: never name sources or describe the research in the text (no "Wikipedia says," "one fan guide notes," "per the SNPP capsule," "treat this as her account"). The source numbers carry the proof. Attribute only when the person is part of the story ("Pond says," "Al Jean says," a named critic).
 - Everything in your own words. No passages copied from sources; a short quoted phrase at most, and rarely. The one exception is the Quotes section, which uses the show's exact dialogue, kept to short moments.
 - Never reproduce song lyrics, even a line. Refer to the song by title.
 - Plain, conversational, specific. Written for three friends prepping a podcast, not for a wiki.

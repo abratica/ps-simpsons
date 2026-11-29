@@ -208,6 +208,10 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .quotes blockquote p { margin: 0 0 4px; font-size: 16px; line-height: 1.45; }
 .quotes .who { font: 400 16px var(--display); letter-spacing: .02em; margin-right: 2px; }
 .quotes .cites { margin-left: 0; }
+/* Repeated labels shown once as a small subheading */
+.ghead { margin: 14px 0 2px; font-size: 11px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--label); }
+.ghead:first-child { margin-top: 2px; }
+.ghead + .items li:first-child { padding-top: 6px; }
 .items { list-style: none; margin: 0; padding: 0; }
 .items li { padding: 12px 0; border-top: 1px solid var(--rule); }
 .items li:first-child { border-top: 0; }
@@ -218,11 +222,11 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme]) .tag { color: color-mix(in srgb, var(--t) 55%, #fff); background: color-mix(in srgb, var(--t) 28%, var(--card)); } }
 .time { background: var(--soft); color: var(--muted); font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
 .flag { background: var(--flag-bg); color: var(--flag-ink); font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
-.cites { margin-left: 4px; white-space: nowrap; }
-.cites a {
-  display: inline-grid; place-items: center; min-width: 18px; height: 18px; margin-left: 3px; padding: 0 4px; vertical-align: 2px;
-  background: var(--pill); color: var(--pill-ink); border-radius: 6px; font-size: 10.5px; font-weight: 800; text-decoration: none;
-}
+/* Source numbers: small, faint superscripts so they don't compete with the text */
+.cites { margin-left: 1px; white-space: nowrap; font-size: 10px; line-height: 0; vertical-align: super; color: var(--label); }
+.cites a { color: var(--label); text-decoration: none; font-weight: 700; padding: 0 1px; }
+.cites a + a::before { content: ","; margin-right: 1px; }
+.cites a:hover, .cites a:focus-visible { color: var(--ink); text-decoration: underline; }
 .srclist { margin: 0; padding-left: 22px; font-size: 14px; }
 .srclist li { padding: 4px 0; }
 .tmdb { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 6px 2px 0; font-size: 14px; font-weight: 700; text-decoration: none; }

@@ -210,7 +210,15 @@
             itemsHTML(groups[k], false) + '</details>';
         }).join("");
       } else {
-        body += itemsHTML(sec.items, true);
+        // Runs of items with the same label get the label once, as a subheading.
+        var runs = [];
+        sec.items.forEach(function (it) {
+          var last = runs[runs.length - 1];
+          if (last && last.tag === (it.tag || "")) last.items.push(it); else runs.push({ tag: it.tag || "", items: [it] });
+        });
+        body += runs.map(function (r) {
+          return (r.tag ? '<h4 class="ghead">' + esc(r.tag) + '</h4>' : '') + itemsHTML(r.items, false);
+        }).join("");
       }
       var count = sec.style === "prose" ? null
         : sec.style === "walkthrough" ? sec.items.filter(function (b) { return b.text; }).length
