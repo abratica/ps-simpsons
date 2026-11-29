@@ -472,7 +472,10 @@
     // Google Drive files shared as "Anyone with the link" play through Drive's own preview player.
     if (h === "drive.google.com") {
       var did = (path.match(/^\/file\/d\/([\w-]{10,})/) || [])[1] || ((path === "/open" || path === "/uc") && x.searchParams.get("id"));
-      if (did && /^[\w-]{10,}$/.test(did)) return { kind: "iframe", src: "https://drive.google.com/file/d/" + did + "/preview" };
+      if (did && /^[\w-]{10,}$/.test(did)) return {
+        kind: "video", src: "https://drive.google.com/uc?export=download&id=" + did,
+        fallback: "https://drive.google.com/file/d/" + did + "/preview"
+      };
     }
     var vm = h === "vimeo.com" && path.match(/^\/(\d+)/);
     if (vm) return { kind: "iframe", src: "https://player.vimeo.com/video/" + vm[1] };
@@ -528,12 +531,22 @@
   function placeFloat() {
     if (!fp) return;
     var vw = document.documentElement.clientWidth, vh = window.innerHeight, mini = fp.mini;
-    var w = mini ? Math.min(260, Math.round(vw * 0.62)) : Math.min(Math.round(vw * 0.94), 760);
-    var bar = mini ? 34 : 46, h = (fp.kind === "audio" ? 54 : Math.round(w * 9 / 16)) + bar;
+    var ar = fp.kind === "audio" ? 0 : (fp.ar || 16 / 9), w, h;
+    if (!ar) { w = mini ? Math.min(300, vw - 24) : Math.min(Math.round(vw * 0.94), 560); h = 54; }
+    else if (mini) {
+      // Landscape: about 60% of the screen wide. Portrait: capped by height instead.
+      w = Math.min(260, Math.round(vw * 0.62)); h = Math.round(w / ar);
+      if (h > 220) { h = 220; w = Math.round(h * ar); }
+    } else {
+      // As big as fits, never taller than ~75% of the screen, so nothing is cut off and the buttons fit above.
+      w = Math.min(Math.round(vw * 0.94), 820); h = Math.round(w / ar);
+      var maxH = Math.round(vh * 0.75);
+      if (h > maxH) { h = maxH; w = Math.round(h * ar); }
+    }
     var left = mini ? vw - w - 12 : Math.round((vw - w) / 2);
-    var top = mini ? vh - h - 14 - safeBottom() : Math.max(12, Math.round((vh - h) / 2));
+    var top = mini ? vh - h - 14 - safeBottom() : Math.max(60, Math.round((vh - h) / 2) + 20);
     var st = fp.el.style;
-    st.width = w + "px"; st.left = left + "px"; st.top = top + "px";
+    st.width = w + "px"; st.height = h + "px"; st.left = left + "px"; st.top = top + "px";
     fp.el.classList.toggle("mini", mini);
     // Leave room at the bottom of the page so the mini player never hides the last bit of the guide.
     document.body.style.paddingBottom = mini ? (h + 28 + safeBottom()) + "px" : "";
@@ -555,19 +568,35 @@
     document.body.style.paddingBottom = "";
     document.querySelectorAll(".watchtop button.wbtn").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
   }
-  function openFloat(p, title) {
-    closeFloat();
-    var media = p.kind === "iframe"
+  function mediaHTML(p) {
+    return p.kind === "iframe"
       ? '<iframe src="' + esc(p.src) + '" title="Episode video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'
       : p.kind === "video" ? '<video src="' + esc(p.src) + '" controls playsinline autoplay preload="metadata"></video>'
       : '<audio src="' + esc(p.src) + '" controls autoplay preload="metadata"></audio>';
+  }
+  function openFloat(p) {
+    closeFloat();
     var back = document.createElement("div"); back.className = "fpback";
     var el = document.createElement("div"); el.className = "fp"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", "Episode video");
-    el.innerHTML = '<div class="fpbar"><button type="button" class="fptitle">' + esc(title) + '</button>' +
-      '<button type="button" class="fpsize"></button><button type="button" class="fpx" aria-label="Close the video">' + ICON_X + '</button></div>' +
-      '<div class="fpmedia ' + p.kind + '">' + media + '</div>';
+    // Shrink and close sit just above the video when it's big, and over its top corner when it's small.
+    el.innerHTML = '<div class="fpctl"><button type="button" class="fpsize"></button>' +
+      '<button type="button" class="fpx" aria-label="Close the video">' + ICON_X + '</button></div>' +
+      '<div class="fpmedia ' + p.kind + '">' + mediaHTML(p) + '</div>';
     document.body.appendChild(back); document.body.appendChild(el);
     fp = { el: el, back: back, mini: false, opened: Date.now(), kind: p.kind };
+    var v = el.querySelector("video");
+    if (v) {
+      // Size the player to the video's real shape once it's known.
+      v.addEventListener("loadedmetadata", function () { if (fp && v.videoWidth && v.videoHeight) { fp.ar = v.videoWidth / v.videoHeight; placeFloat(); } });
+      // If the file can't be played directly (e.g. Drive won't hand it over), use the fallback player page.
+      if (p.fallback) v.addEventListener("error", function () {
+        if (!fp || fp.el !== el) return;
+        fp.kind = "iframe"; fp.ar = 16 / 9;
+        var m = el.querySelector(".fpmedia"); m.className = "fpmedia iframe";
+        m.innerHTML = mediaHTML({ kind: "iframe", src: p.fallback });
+        placeFloat();
+      });
+    }
     placeFloat();
     requestAnimationFrame(function () { el.classList.add("in"); back.classList.add("in"); });
   }
@@ -579,13 +608,13 @@
       var l = ((watchCache || {})[epId] || [])[+play.getAttribute("data-i")];
       var p = l && playerFor(l.url); if (!p) return;
       var ep = epCache[epId];
-      openFloat(p, ep ? ep.title : "Episode video");
+      openFloat(p);
       play.setAttribute("aria-expanded", "true");
       return;
     }
     if (!fp) return;
     if (t.closest(".fpx")) { closeFloat(); return; }
-    if (t.closest(".fpsize") || t.closest(".fptitle")) { setMini(!fp.mini); return; }
+    if (t.closest(".fpsize")) { setMini(!fp.mini); return; }
     if (t.closest(".fpback")) setMini(true);
   });
   // Scrolling the page while it's big tucks it into the corner.
