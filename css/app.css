@@ -368,13 +368,17 @@ body:has(.install-bar) { padding-bottom: 84px; }
 .fp.mini.drive .fpctl { top: auto; right: 0; bottom: calc(100% + 6px); }
 .fp.mini.drive .fpsize, .fp.mini.drive .fpx { background: rgba(20,20,20,.85); box-shadow: 0 0 0 1px rgba(255,255,255,.22), 0 2px 6px rgba(0,0,0,.3); }
 
-/* Intro title card on launch */
-#splash { position: fixed; inset: 0; z-index: 100; background: linear-gradient(#53B3E5 50%, #93D7F9 50%); display: grid; place-items: center; transition: opacity .45s ease; cursor: pointer; }
+/* Intro title card on launch: a vertical video, fitted whole and feathered into a matching sky */
+#splash { position: fixed; inset: 0; z-index: 100; background: linear-gradient(#2D9FDB, #74CAEE); display: grid; place-items: center; transition: opacity .45s ease; cursor: pointer; }
 #splash video { width: 100%; height: 100%; object-fit: contain; display: block; }
-/* On a tall phone screen the video sits in the middle; feather its top and bottom edges into the sky behind it */
-@media (max-aspect-ratio: 16/10) {
-  #splash video { height: auto; -webkit-mask-image: linear-gradient(transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(transparent, #000 10%, #000 90%, transparent); }
-}
 #splash.out { opacity: 0; pointer-events: none; }
+/* Phones taller than the video: it sits in the middle, so blend its top and bottom edges */
+@media (max-aspect-ratio: 9/16) {
+  #splash video { height: auto; -webkit-mask-image: linear-gradient(transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(transparent, #000 8%, #000 92%, transparent); }
+}
+/* Wider screens: it sits in the middle horizontally, so blend its left and right edges */
+@media (min-aspect-ratio: 9/16) {
+  #splash video { width: auto; height: 100vh; height: 100dvh; max-width: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+}
 .splash-skip { position: absolute; right: 16px; bottom: calc(18px + env(safe-area-inset-bottom)); border: 0; border-radius: 999px; padding: 8px 16px; background: rgba(255,255,255,.75); color: #1B3A55; font: 700 14px var(--sans); cursor: pointer; }
 html.splashing, html.splashing body { overflow: hidden; }
