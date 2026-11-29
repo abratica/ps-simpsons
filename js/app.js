@@ -323,8 +323,7 @@
             esc(s.years) + ' · ' + s.episodes.length + ' episodes</span></span>' + CHEV_DOWN + '</summary><div class="grid">';
           s.episodes.forEach(function (e) {
             var inner = stillBox(e, "tstill", "(max-width: 640px) 50vw, 300px") +
-              '<p class="tn">E' + e.episode + '</p><p class="tt">' + esc(e.title) + '</p>' +
-              (e.ready ? "" : '<p class="soon">Coming soon</p>');
+              '<p class="tn">E' + e.episode + '</p><p class="tt">' + esc(e.title) + '</p>';
             html += e.ready
               ? '<a class="tile" href="#/ep/' + esc(e.id) + '">' + inner + '</a>'
               : '<div class="tile off" aria-disabled="true">' + inner + '</div>';
