@@ -167,14 +167,17 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .beatlist .beat::before { content: counter(beat); position: absolute; left: 0; top: 11px; width: 22px; text-align: right; font: 700 13px var(--sans); color: var(--label); }
 .beatlist .beat:first-child::before { top: 5px; }
 .beatlist .beat > p { margin: 0; font-size: 15.5px; line-height: 1.5; }
-.beatlist .act { padding: 8px 0 6px; border-top: 1px solid var(--rule); font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--label); text-align: center; }
+.beatlist .act { padding: 18px 0 6px; font: 400 20px/1.2 var(--display); letter-spacing: .01em; }
+.beatlist .act:first-child { padding-top: 2px; }
+.beatlist .act + .beat { border-top: 0; }
+.scene { margin: 0 0 2px; font-size: 13px; font-weight: 800; letter-spacing: .02em; }
 .wrows { margin-top: 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .wrows.loose { padding: 0 12px 12px; margin-top: 0; }
 .wrow { min-width: 0; background: var(--soft); border-radius: 10px; }
 .wrow > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 10px; }
 .wrow > summary::-webkit-details-marker { display: none; }
-.wrow .tag { flex: none; font-size: 10.5px; padding: 2px 8px; }
-.wsum { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 14px; }
+.wrow .tag { flex: none; align-self: flex-start; margin-top: 9px; font-size: 10.5px; padding: 2px 8px; }
+.wsum { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; font-size: 14px; line-height: 1.35; padding: 8px 0; }
 .wrow.rep[open] > summary .wsum { visibility: hidden; }
 .wrow[open] > summary .chev { transform: rotate(90deg); }
 .wbody { padding: 0 12px 10px; }
@@ -182,6 +185,12 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .wbody p:last-child { margin-bottom: 0; }
 .wbody .qctx { margin-bottom: 4px; }
 .wbody .who { font: 400 15px var(--display); letter-spacing: .02em; }
+.wtools { display: flex; justify-content: flex-end; margin: -2px 0 4px; }
+.openall {
+  min-height: 34px; padding: 0 14px; border: 1px solid var(--rule); border-radius: 999px; background: transparent;
+  color: var(--ink); font: 700 13px var(--sans); cursor: pointer;
+}
+.ititle { font-weight: 700; margin-bottom: 2px !important; }
 .index-h { margin: 22px 4px 10px; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--label); }
 /* Best Jokes */
 .jokes { list-style: none; margin: 0; padding: 0; counter-reset: joke; }

@@ -103,7 +103,7 @@
             (it.time ? '<span class="time">' + esc(it.time) + '</span>' : '') +
             (it.confirmed === false ? '<span class="flag">Unconfirmed</span>' : '') + '</div>';
         }
-        return '<li>' + meta + '<p>' + esc(it.text) + cites(it.src) + '</p></li>';
+        return '<li>' + meta + (it.title ? '<p class="ititle">' + esc(it.title) + '</p>' : '') + '<p>' + esc(it.text) + cites(it.src) + '</p></li>';
       }).join("") + '</ul>';
     }
     function card(title, count, body, extra, secId) {
@@ -134,14 +134,15 @@
         var first = (it.lines || [])[0] || { who: "", text: "" };
         return wrow("Quote", QUOTE_COLOR, '<b>' + esc(first.who) + '</b> ' + esc(first.text),
           (it.context ? '<p class="qctx">' + esc(it.context) + '</p>' : '') +
-          (it.lines || []).map(function (l) { return '<p><b class="who">' + esc(l.who) + '</b> ' + esc(l.text) + '</p>'; }).join("") +
-          '<p>' + cites(it.src) + '</p>', true);
+          (it.lines || []).map(function (l, i, all) {
+            return '<p><b class="who">' + esc(l.who) + '</b> ' + esc(l.text) + (i === all.length - 1 ? cites(it.src) : '') + '</p>';
+          }).join(""), true);
       },
       eggs: function (it) {
-        return wrow(it.tag || "Easter egg", TAG_COLORS[it.tag] || "#5B6B85", esc(it.text),
+        return wrow(it.tag || "Easter egg", TAG_COLORS[it.tag] || "#5B6B85", esc(it.title || it.text),
           ((it.time || it.confirmed === false) ? '<p>' + (it.time ? '<span class="time">' + esc(it.time) + '</span> ' : '') +
             (it.confirmed === false ? '<span class="flag">Unconfirmed</span>' : '') + '</p>' : '') +
-          '<p>' + esc(it.text) + cites(it.src) + '</p>', true);
+          '<p>' + esc(it.text) + cites(it.src) + '</p>', !it.title);
       }
     };
     ["jokes", "quotes", "eggs"].forEach(function (id) {
@@ -150,6 +151,7 @@
         var items = sec.items.slice();
         if (id === "eggs") items.sort(function (a, b) { return EGG_ORDER.indexOf(a.tag) - EGG_ORDER.indexOf(b.tag); });
         items.forEach(function (it) {
+          if (id === "eggs" && it.tag === "Goof") return;
           var row = rowsFor[id](it);
           if (it.beat) (byBeat[it.beat] = byBeat[it.beat] || []).push(row); else loose.push(row);
         });
@@ -157,11 +159,13 @@
     });
     function walkthroughHTML(sec) {
       var n = 0;
-      var html = '<ol class="beatlist">' + sec.items.map(function (b) {
+      var html = '<div class="wtools"><button type="button" class="openall" aria-pressed="false">Open all</button></div>' +
+        '<ol class="beatlist">' + sec.items.map(function (b) {
         if (b.act) return '<li class="act">' + esc(b.act) + '</li>';
         n += 1;
         var rows = byBeat[n] || [];
-        return '<li class="beat"><p>' + esc(b.text) + cites(b.src) + '</p>' +
+        return '<li class="beat">' + (b.scene ? '<h4 class="scene">' + esc(b.scene) + '</h4>' : '') +
+          '<p>' + esc(b.text) + cites(b.src) + '</p>' +
           (rows.length ? '<div class="wrows">' + rows.join("") + '</div>' : '') + '</li>';
       }).join("") + '</ol>';
       if (loose.length) {
@@ -320,6 +324,18 @@
   });
   if (darkMQ && darkMQ.addEventListener) darkMQ.addEventListener("change", applyTheme);
   applyTheme();
+
+  // "Open all" in the Podcast Walkthrough expands or collapses every row at once.
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest(".openall");
+    if (!btn) return;
+    var walk = btn.closest(".cbody");
+    var open = btn.getAttribute("aria-pressed") !== "true";
+    walk.querySelectorAll(".wrow").forEach(function (d) { d.open = open; });
+    walk.querySelectorAll(".sub").forEach(function (d) { d.open = open; });
+    btn.setAttribute("aria-pressed", open ? "true" : "false");
+    btn.textContent = open ? "Close all" : "Open all";
+  });
 
   function route() {
     var m = location.hash.match(/^#\/ep\/(s\d{2}e\d{2})$/);
