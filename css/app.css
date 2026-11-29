@@ -172,6 +172,13 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .beatlist .act + .beat { border-top: 0; }
 .scene { margin: 0 0 2px; font-size: 13px; font-weight: 800; letter-spacing: .02em; }
 .wrows { margin-top: 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+.beatmore { margin-top: 6px; }
+.beatmore > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px 0 8px;
+  border-radius: 999px; background: var(--soft); color: var(--muted); font-size: 13px; font-weight: 700; }
+.beatmore > summary::-webkit-details-marker { display: none; }
+.beatmore > summary .chev { font-size: 18px; line-height: 1; }
+.beatmore[open] > summary .chev { transform: rotate(90deg); }
+.beatmore[open] > summary { color: var(--ink); }
 .wrows.loose { padding: 0 12px 12px; margin-top: 0; }
 .wrow { min-width: 0; background: var(--soft); border-radius: 10px; }
 .wrow > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 10px; }

@@ -118,7 +118,7 @@
     });
 
     // Podcast Walkthrough: every joke, quote and Easter egg tagged with a beat shows up under that beat.
-    var byBeat = {}, loose = [];
+    var byBeat = {}, kinds = {}, loose = [];
     function wrow(label, color, summary, body, repeats) {
       // repeats: the summary text is shown again in full when opened, so hide it then.
       return '<details class="wrow' + (repeats ? ' rep' : '') + '"><summary><span class="tag" style="--t:' + color + '">' + esc(label) + '</span>' +
@@ -153,10 +153,24 @@
         items.forEach(function (it) {
           if (id === "eggs" && it.tag === "Goof") return;
           var row = rowsFor[id](it);
-          if (it.beat) (byBeat[it.beat] = byBeat[it.beat] || []).push(row); else loose.push(row);
+          if (it.beat) {
+            (byBeat[it.beat] = byBeat[it.beat] || []).push(row);
+            // Tally what's under each scene for its drop-down label, e.g. "Joke, 2 quotes, reference".
+            var kind = id === "jokes" ? "joke" : id === "quotes" ? "quote" : (it.tag || "easter egg").toLowerCase();
+            var k = (kinds[it.beat] = kinds[it.beat] || []);
+            var hit = k.filter(function (x) { return x.kind === kind; })[0];
+            if (hit) hit.n += 1; else k.push({ kind: kind, n: 1 });
+          } else loose.push(row);
         });
       });
     });
+    function kindLabel(list) {
+      var plural = { "sight gag": "sight gags", "reference": "references", "in-joke": "in-jokes", "running gag": "running gags",
+        "joke": "jokes", "quote": "quotes", "callback": "callbacks", "setup": "setups" };
+      var parts = (list || []).map(function (x) { return x.n > 1 ? x.n + " " + (plural[x.kind] || x.kind + "s") : x.kind; });
+      var txt = parts.join(", ");
+      return txt.charAt(0).toUpperCase() + txt.slice(1);
+    }
     function walkthroughHTML(sec) {
       var n = 0;
       var html = '<div class="wtools"><button type="button" class="openall" aria-pressed="false">Open all</button></div>' +
@@ -166,7 +180,8 @@
         var rows = byBeat[n] || [];
         return '<li class="beat">' + (b.scene ? '<h4 class="scene">' + esc(b.scene) + '</h4>' : '') +
           '<p>' + esc(b.text) + cites(b.src) + '</p>' +
-          (rows.length ? '<div class="wrows">' + rows.join("") + '</div>' : '') + '</li>';
+          (rows.length ? '<details class="beatmore"><summary><span class="chev" aria-hidden="true">›</span><span class="bmlabel">' +
+            esc(kindLabel(kinds[n])) + '</span></summary><div class="wrows">' + rows.join("") + '</div></details>' : '') + '</li>';
       }).join("") + '</ol>';
       if (loose.length) {
         html += '<details class="sub"><summary><h4>Not tied to a scene</h4><span class="n">' + loose.length +
@@ -331,7 +346,7 @@
     if (!btn) return;
     var walk = btn.closest(".cbody");
     var open = btn.getAttribute("aria-pressed") !== "true";
-    walk.querySelectorAll(".wrow").forEach(function (d) { d.open = open; });
+    walk.querySelectorAll(".beatmore, .wrow").forEach(function (d) { d.open = open; });
     walk.querySelectorAll(".sub").forEach(function (d) { d.open = open; });
     btn.setAttribute("aria-pressed", open ? "true" : "false");
     btn.textContent = open ? "Close all" : "Open all";
