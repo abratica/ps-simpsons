@@ -198,7 +198,12 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
   color: var(--ink); font: 700 13px var(--sans); cursor: pointer;
 }
 .ititle { font-weight: 700; margin-bottom: 2px !important; }
-.index-h { margin: 22px 4px 10px; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--label); }
+/* Index: one drop-down holding every section after the walkthrough */
+.card.index > .cbody { padding: 0 10px 10px; }
+.card.index .card { background: var(--soft); border-color: transparent; box-shadow: none; margin-bottom: 8px; }
+.card.index .card:last-child { margin-bottom: 0; }
+.card.index .card > summary { min-height: 52px; padding: 0 12px; }
+.card.index .card .cbody { padding: 0 12px 12px; }
 /* Best Jokes */
 .jokes { list-style: none; margin: 0; padding: 0; counter-reset: joke; }
 .jokes li { position: relative; counter-increment: joke; padding: 12px 0 12px 36px; border-top: 1px solid var(--rule); }

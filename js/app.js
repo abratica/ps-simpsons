@@ -195,6 +195,7 @@
     if (ep.writer) credits.push('<span><b>Written by</b> ' + esc(ep.writer) + '</span>');
     if (ep.director) credits.push('<span><b>Directed by</b> ' + esc(ep.director) + '</span>');
     var html = credits.length ? '<p class="credits">' + credits.join('') + '</p>' : '';
+    var indexHTML = "", indexCount = 0;
 
     ep.sections.forEach(function (sec) {
       var body = sec.note ? '<p class="note">' + esc(sec.note) + '</p>' : "";
@@ -242,11 +243,14 @@
       var count = sec.style === "prose" ? null
         : sec.style === "walkthrough" ? sec.items.filter(function (b) { return b.text; }).length
         : sec.items.length;
-      html += card(sec.title, count, body, sec.style === "walkthrough" ? " walk" : "", sec.id);
+      // The walkthrough stands on its own; every other section goes inside the Index drop-down.
+      if (sec.style === "walkthrough") html += card(sec.title, count, body, " walk", sec.id);
+      else { indexHTML += card(sec.title, count, body, "", sec.id); indexCount += 1; }
       // Everything after the walkthrough is the index: the same notes, sorted by type.
-      if (sec.style === "walkthrough") html += '<h2 class="index-h">Index</h2>';
+
     });
 
+    if (indexCount) html += card("Index", indexCount, indexHTML, " index", "index");
     return html + card("Sources", order.length, '<ol class="srclist">' + order.map(function (k) {
       return '<li><a href="' + esc(ep.sources[k].url) + '" target="_blank" rel="noopener">' + esc(ep.sources[k].title) + '</a></li>';
     }).join("") + '</ol>', " small") +
