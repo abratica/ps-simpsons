@@ -217,12 +217,10 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .jokes p { margin: 0; font-size: 15.5px; line-height: 1.55; }
 /* Quotes: the line first, then who said it and the moment */
 .quotes { list-style: none; margin: 0; padding: 4px 0 0; display: grid; gap: 10px; }
-.qcard { position: relative; margin: 0; padding: 14px 16px 12px 46px; background: var(--soft); border-radius: 12px; }
-.qcard::before {
-  content: "\201C"; position: absolute; left: 12px; top: 6px; font: 400 44px/1 var(--display); color: var(--brand);
-  -webkit-text-stroke: 1.5px #111; paint-order: stroke fill;
-}
+.qcard { position: relative; margin: 0; padding: 14px 16px 12px; background: var(--soft); border-radius: 12px; }
 .qcard blockquote { margin: 0; }
+.qcard blockquote p::before { content: "\201C"; }
+.qcard blockquote p::after { content: "\201D"; }
 .qcard .solo p { margin: 0 0 4px; font-size: 17px; line-height: 1.45; font-weight: 500; }
 .qcard .script { display: grid; gap: 6px; }
 .qcard .sl { display: grid; grid-template-columns: max-content 1fr; gap: 10px; align-items: baseline; }
@@ -235,7 +233,6 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 .qcard figcaption .cites { margin-left: 2px; }
 /* inside a walkthrough row the row already says "Quote" */
 .wbody .qcard { padding: 0; background: none; }
-.wbody .qcard::before { display: none; }
 /* Repeated labels shown once as a small subheading */
 .ghead { margin: 14px 0 2px; font-size: 11px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--label); }
 .ghead:first-child { margin-top: 2px; }
