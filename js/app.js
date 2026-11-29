@@ -506,6 +506,9 @@
       return '<div class="wlink"><span class="whost">Video: ' + esc(x.hostname.replace(/^www\./, "")) + '</span>' +
         '<button type="button" class="wdel" data-id="' + esc(l.id) + '" aria-label="Remove this link">Remove</button></div>';
     }).join("") : "";
+    // Once an episode has a video, "+ Add a video" goes away (Remove still shows on a device with the PIN,
+    // and removing the video brings the Add button back).
+    if (links.length) return html;
     return html + '<button type="button" class="wadd">+ Add a video</button>' +
       '<form class="wform" hidden><input type="url" name="url" placeholder="Paste a link (YouTube, Google Drive, Vimeo, .mp4…)" required>' +
       (savedPin() ? '' : '<input type="password" name="pin" inputmode="numeric" autocomplete="off" placeholder="PIN" required>') +
