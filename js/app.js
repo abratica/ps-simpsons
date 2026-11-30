@@ -306,7 +306,7 @@
       return Promise.all(slidesIds.map(loadEpisode)).then(function (eps) {
         var html = "";
         if (eps.length) {
-          html += '<p class="kicker" id="featk">Newest episode</p><div class="feat' + (eps.length > 1 ? ' multi' : '') + '">' +
+          html += '<p class="kicker" id="featk">Latest episodes</p><div class="feat' + (eps.length > 1 ? ' multi' : '') + '">' +
             '<div class="carousel" aria-label="Episodes. Swipe right for earlier ones.">' + eps.map(function (ep, i) {
               var nav = (i > 0 ? '<button type="button" class="cnav prev" aria-label="Earlier episode">' + ARROW_L + '</button>' : '') +
                 (i < eps.length - 1 ? '<button type="button" class="cnav next" aria-label="Later episode">' + ARROW_R + '</button>' : '');
@@ -359,7 +359,6 @@
     var open = feat.querySelector(".slide.open"), slides = feat.querySelectorAll(".slide");
     // The row is as tall as the card showing, so a longer title on another card doesn't leave a gap.
     if (slides[i]) c.style.height = slides[i].offsetHeight + "px";
-    var k = document.getElementById("featk"); if (k) k.textContent = i >= slides.length - 1 ? "Newest episode" : "Earlier episodes";
     if (open && open !== slides[i]) closeGuide(feat);
   }
   document.addEventListener("scroll", function (e) {
