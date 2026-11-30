@@ -237,8 +237,7 @@
       } else if (sec.style === "walkthrough") {
         body += walkthroughHTML(sec);
       } else if (sec.style === "opening") {
-        if (!sec.items.length) return;
-        body += openingHTML(sec.items);
+        return; // Shown at the top of the walkthrough only, not repeated in Deep Dive.
       } else if (sec.style === "themes") {
         // What the episode is about underneath, each with links back to earlier episodes on the same theme.
         body += '<div class="themes">' + sec.items.map(function (it) {

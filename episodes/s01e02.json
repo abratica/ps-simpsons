@@ -49,17 +49,6 @@
       ]
     },
     {
-      "id": "themes",
-      "title": "Themes",
-      "style": "themes",
-      "note": "Our read on what the episode is about underneath, with links to other episodes that share it.",
-      "items": [
-        { "tag": "School and labels", "text": "One test decides Bart is a genius, and everyone from Skinner to Homer treats him differently overnight. Writer Jon Vitti drew on classmates who didn't take a sixth-grade intelligence test seriously and paid for it for years.", "src": ["vitti91", "wiki"], "confirmed": true },
-        { "tag": "Homer and Bart", "text": "Believing his son is a genius, Homer finally connects with him, at the opera and playing catch, and that closeness is exactly why Bart can't bring himself to confess.", "src": ["wiki", "fandom", "snpp"], "confirmed": true, "also": [{ "id": "s01e01", "note": "Bart catches Homer as Santa" }, { "id": "s01e03", "note": "Bart's wave gets Homer fired" }] },
-        { "tag": "Fitting in", "text": "Bart can't keep up with the gifted kids, and his old friends now call him a nerd. He belongs nowhere until he's back to being himself.", "src": ["fandom", "snpp"], "confirmed": true }
-      ]
-    },
-    {
       "id": "plot",
       "title": "Plot",
       "style": "prose",
@@ -68,6 +57,17 @@
         { "text": "When Homer and Marge meet with Skinner about the graffiti, school psychologist Dr. J. Loren Pryor announces that Bart has an IQ of 216 and is only acting out because he's bored. Instead of being expelled, Bart is moved to the Enriched Learning Center for Gifted Children, and Homer suddenly can't stop bragging about his genius son.", "src": ["wiki", "fandom", "snpp"] },
         { "text": "The new school is a disaster for Bart. He can't follow the lessons, the other kids con him out of his lunch, and his old friends now call him a nerd. But at home, Homer treats him better than ever, taking him to the opera and playing catch with him, and Bart can't bring himself to give that up.", "src": ["wiki", "fandom"] },
         { "text": "A chemistry experiment gone wrong buries the school's top floor in green goo, and Bart finally confesses to Dr. Pryor, who sends him back to Springfield Elementary. While scrubbing the goo off him, Homer hears the truth too and chases him through the house until Bart locks himself in his room. Everything is back to normal.", "src": ["wiki", "fandom", "snpp"] }
+      ]
+    },
+    {
+      "id": "themes",
+      "title": "Themes",
+      "style": "themes",
+      "note": "Our read on what the episode is about underneath, with links to other episodes that share it.",
+      "items": [
+        { "tag": "School and labels", "text": "One test decides Bart is a genius, and everyone from Skinner to Homer treats him differently overnight. Writer Jon Vitti drew on classmates who didn't take a sixth-grade intelligence test seriously and paid for it for years.", "src": ["vitti91", "wiki"], "confirmed": true },
+        { "tag": "Homer and Bart", "text": "Believing his son is a genius, Homer finally connects with him, at the opera and playing catch, and that closeness is exactly why Bart can't bring himself to confess.", "src": ["wiki", "fandom", "snpp"], "confirmed": true, "also": [{ "id": "s01e01", "note": "Bart catches Homer as Santa" }, { "id": "s01e03", "note": "Bart's wave gets Homer fired" }] },
+        { "tag": "Fitting in", "text": "Bart can't keep up with the gifted kids, and his old friends now call him a nerd. He belongs nowhere until he's back to being himself.", "src": ["fandom", "snpp"], "confirmed": true }
       ]
     },
     {

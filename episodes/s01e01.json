@@ -40,17 +40,6 @@
       ]
     },
     {
-      "id": "themes",
-      "title": "Themes",
-      "style": "themes",
-      "note": "Our read on what the episode is about underneath, with links to other episodes that share it.",
-      "items": [
-        { "tag": "Money troubles", "text": "With no Christmas bonus, and the Christmas money already spent removing Bart's tattoo, the family is suddenly broke for the holidays. Homer hides it, takes a mall Santa job, and bets the $13 he earns on a dog.", "src": ["wiki", "snpp"], "confirmed": true, "also": [{ "id": "s01e03", "note": "Homer loses his job" }] },
-        { "tag": "Homer as a provider", "text": "Homer's shame is about letting his family down, not the money itself. When Bart catches him in the Santa suit, he's touched instead of angry: \"You must really love us to sink so low.\"", "src": ["snpp", "wsquotes"], "confirmed": true, "also": [{ "id": "s01e02", "note": "Homer's pride in his \"genius\" son" }, { "id": "s01e03", "note": "Homer can't provide" }] },
-        { "tag": "What the family really needs", "text": "There are no real presents in the end, just a losing greyhound nobody wanted, and the family decides that's enough.", "src": ["wiki", "snpp"], "confirmed": true }
-      ]
-    },
-    {
       "id": "plot",
       "title": "Plot",
       "style": "prose",
@@ -59,6 +48,17 @@
         { "text": "Bart goes for it anyway. At the mall he sneaks off and starts getting a tattoo that reads \"Mother,\" figuring Marge will love it. She catches him halfway through and spends the whole Christmas budget having it lasered off, counting on Homer's holiday bonus to cover the gifts. But Mr. Burns cancels the bonus over the plant's PA, and Homer keeps the news to himself.", "src": ["wiki"] },
         { "text": "On Barney's suggestion, Homer secretly takes a job as a mall Santa. On Christmas Eve, Bart yanks off Santa's beard and finds his dad underneath, but instead of being angry, he's touched that Homer was moonlighting to pay for presents. The paycheck turns out to be gutted by deductions for training and the uniform, so when Barney tips them off to the dog track, Homer and Bart head to Springfield Downs.", "src": ["wiki"] },
         { "text": "Homer bets everything on a 99-to-1 long shot named Santa's Little Helper, taking the name as a sign. The dog finishes last, and its owner dumps him. Bart begs to keep him, and back home the new pet interrupts Homer's confession, and the family ends the night singing \"Rudolph the Red-Nosed Reindeer.\"", "src": ["wiki"] }
+      ]
+    },
+    {
+      "id": "themes",
+      "title": "Themes",
+      "style": "themes",
+      "note": "Our read on what the episode is about underneath, with links to other episodes that share it.",
+      "items": [
+        { "tag": "Money troubles", "text": "With no Christmas bonus, and the Christmas money already spent removing Bart's tattoo, the family is suddenly broke for the holidays. Homer hides it, takes a mall Santa job, and bets the $13 he earns on a dog.", "src": ["wiki", "snpp"], "confirmed": true, "also": [{ "id": "s01e03", "note": "Homer loses his job" }] },
+        { "tag": "Homer as a provider", "text": "Homer's shame is about letting his family down, not the money itself. When Bart catches him in the Santa suit, he's touched instead of angry: \"You must really love us to sink so low.\"", "src": ["snpp", "wsquotes"], "confirmed": true, "also": [{ "id": "s01e02", "note": "Homer's pride in his \"genius\" son" }, { "id": "s01e03", "note": "Homer can't provide" }] },
+        { "tag": "What the family really needs", "text": "There are no real presents in the end, just a losing greyhound nobody wanted, and the family decides that's enough.", "src": ["wiki", "snpp"], "confirmed": true }
       ]
     },
     {

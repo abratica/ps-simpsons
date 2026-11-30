@@ -48,17 +48,6 @@
       ]
     },
     {
-      "id": "themes",
-      "title": "Themes",
-      "style": "themes",
-      "note": "Our read on what the episode is about underneath, with links to other episodes that share it.",
-      "items": [
-        { "tag": "Money troubles", "text": "Losing his job is played as real pain: Homer can't find work, Marge goes back to work, and he sinks into the couch, sure his family would be better off without him.", "src": ["wiki", "tvtropes"], "confirmed": true, "also": [{ "id": "s01e01", "note": "no Christmas bonus" }] },
-        { "tag": "Homer and Bart", "text": "Bart's wave from the catwalk is what gets his dad fired, in front of the whole class. At his lowest, Homer raids Bart's piggy bank for beer money and still comes up short.", "src": ["wiki", "fandom", "tvtropes"], "confirmed": true, "also": [{ "id": "s01e01", "note": "Bart catches Homer as Santa" }, { "id": "s01e02", "note": "Homer's pride in his \"genius\" son" }] },
-        { "tag": "Finding a purpose", "text": "Saving his family at an intersection with no stop sign gives Homer something to fight for. He becomes Springfield's safety crusader, and the job he lands at the end is the plant's safety inspector.", "src": ["wiki", "fandom", "snpp"], "confirmed": true }
-      ]
-    },
-    {
       "id": "plot",
       "title": "Plot",
       "style": "prose",
@@ -67,6 +56,17 @@
         { "text": "Homer can't find another job. Marge goes back to work, and Homer sinks into the couch. When he breaks into Bart's piggy bank for beer money and comes up short, he decides his family would be better off without him, leaves a note, and heads for a bridge.", "src": ["wiki", "fandom", "tvtropes"] },
         { "text": "His family chases after him and is nearly hit by a car at an intersection with no stop sign. Homer pulls them to safety and finds a new purpose: he gets the city to put up a stop sign, then becomes Springfield's safety crusader, plastering the town with signs and leading a protest against the power plant.", "src": ["wiki", "fandom"] },
         { "text": "To end the uproar, Mr. Burns offers him a job as the plant's safety inspector, with a higher salary. Homer takes it and tells his followers they'll have to carry on without him.", "src": ["wiki", "snpp"] }
+      ]
+    },
+    {
+      "id": "themes",
+      "title": "Themes",
+      "style": "themes",
+      "note": "Our read on what the episode is about underneath, with links to other episodes that share it.",
+      "items": [
+        { "tag": "Money troubles", "text": "Losing his job is played as real pain: Homer can't find work, Marge goes back to work, and he sinks into the couch, sure his family would be better off without him.", "src": ["wiki", "tvtropes"], "confirmed": true, "also": [{ "id": "s01e01", "note": "no Christmas bonus" }] },
+        { "tag": "Homer and Bart", "text": "Bart's wave from the catwalk is what gets his dad fired, in front of the whole class. At his lowest, Homer raids Bart's piggy bank for beer money and still comes up short.", "src": ["wiki", "fandom", "tvtropes"], "confirmed": true, "also": [{ "id": "s01e01", "note": "Bart catches Homer as Santa" }, { "id": "s01e02", "note": "Homer's pride in his \"genius\" son" }] },
+        { "tag": "Finding a purpose", "text": "Saving his family at an intersection with no stop sign gives Homer something to fight for. He becomes Springfield's safety crusader, and the job he lands at the end is the plant's safety inspector.", "src": ["wiki", "fandom", "snpp"], "confirmed": true }
       ]
     },
     {
