@@ -535,6 +535,23 @@
   var ICON_DOWN = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var ICON_UP = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var ICON_X = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+  var ICON_PIP = '<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="12" y="11.5" width="7" height="5.5" rx="1" fill="currentColor"/></svg>';
+  var CORNER_KEY = "ps-simpsons-player-corner";
+  // Which corner the mini player lives in ("br", "bl", "tr", "tl"); remembered on this device.
+  function savedCorner() { try { var c = localStorage.getItem(CORNER_KEY); return /^[bt][lr]$/.test(c || "") ? c : "br"; } catch (e) { return "br"; } }
+  // Can this browser put a video in the phone's own floating window?
+  function pipVideo() {
+    var v = fp && fp.kind === "video" && fp.el.querySelector("video");
+    if (!v) return null;
+    if (document.pictureInPictureEnabled && v.requestPictureInPicture && !v.disablePictureInPicture) return v;
+    if (v.webkitSupportsPresentationMode && v.webkitSupportsPresentationMode("picture-in-picture")) return v;
+    return null;
+  }
+  // Space at the top for the masthead plus the mini player's button bar.
+  function topClear() {
+    var m = document.querySelector(".masthead");
+    return (m ? m.getBoundingClientRect().bottom : 60) + 50;
+  }
   function placeFloat() {
     if (!fp) return;
     var vw = document.documentElement.clientWidth, vh = window.innerHeight, mini = fp.mini;
@@ -555,17 +572,19 @@
       if (h > maxH) { h = maxH; w = Math.round(h * ar); }
       h += pad;
     }
-    var left = mini ? vw - w - 12 : Math.round((vw - w) / 2);
-    var top = mini ? vh - h - 14 - safeBottom() : Math.max(60, Math.round((vh - h) / 2) + 20);
+    var corner = fp.corner || "br", bottom = corner.charAt(0) === "b";
+    var left = mini ? (corner.charAt(1) === "r" ? vw - w - 12 : 12) : Math.round((vw - w) / 2);
+    var top = mini ? (bottom ? vh - h - 14 - safeBottom() : topClear()) : Math.max(60, Math.round((vh - h) / 2) + 20);
     var st = fp.el.style;
     st.width = w + "px"; st.height = h + "px"; st.left = left + "px"; st.top = top + "px";
     fp.el.classList.toggle("mini", mini);
     // Leave room at the bottom of the page so the mini player never hides the last bit of the guide.
-    document.body.style.paddingBottom = mini ? (h + 28 + safeBottom()) + "px" : "";
+    document.body.style.paddingBottom = mini && bottom && !fp.inPip ? (h + 58 + safeBottom()) + "px" : "";
     fp.back.classList.toggle("show", !mini);
     var b = fp.el.querySelector(".fpsize");
     b.innerHTML = mini ? ICON_UP : ICON_DOWN;
     b.setAttribute("aria-label", mini ? "Make the video bigger" : "Shrink the video to the corner");
+    fp.el.querySelector(".fppip").hidden = !pipVideo();
   }
   // The phone's home-bar area at the bottom (an installed app draws under it), so the mini player sits above it.
   function safeBottom() {
@@ -591,13 +610,20 @@
     var back = document.createElement("div"); back.className = "fpback";
     var el = document.createElement("div"); el.className = "fp" + (p.drive ? " drive" : ""); el.setAttribute("role", "dialog"); el.setAttribute("aria-label", "Episode video");
     // Shrink and close sit just above the video when it's big, and over its top corner when it's small.
-    el.innerHTML = '<div class="fpctl"><button type="button" class="fpsize"></button>' +
+    // When small, a drag handle sits next to them so the player can be moved to any corner.
+    el.innerHTML = '<div class="fpctl"><span class="fpgrip" role="button" aria-label="Drag to move the video"></span>' +
+      '<button type="button" class="fppip" aria-label="Pop out into a floating window" hidden>' + ICON_PIP + '</button>' +
+      '<button type="button" class="fpsize"></button>' +
       '<button type="button" class="fpx" aria-label="Close the video">' + ICON_X + '</button></div>' +
       '<div class="fpmedia ' + p.kind + (p.drive ? ' drive' : '') + '">' + mediaHTML(p) + '</div>';
     document.body.appendChild(back); document.body.appendChild(el);
-    fp = { el: el, back: back, mini: false, opened: Date.now(), kind: p.kind, drive: !!p.drive };
+    fp = { el: el, back: back, mini: false, opened: Date.now(), kind: p.kind, drive: !!p.drive, corner: savedCorner() };
     var v = el.querySelector("video");
     if (v) {
+      // Coming back from the phone's floating window: show the in-app mini player again.
+      var backFromPip = function () { if (fp && fp.el === el) { fp.inPip = false; el.classList.remove("inpip"); fp.mini = true; placeFloat(); } };
+      v.addEventListener("leavepictureinpicture", backFromPip);
+      v.addEventListener("webkitpresentationmodechanged", function () { if (v.webkitPresentationMode === "inline") backFromPip(); });
       // Size the player to the video's real shape once it's known.
       v.addEventListener("loadedmetadata", function () { if (fp && v.videoWidth && v.videoHeight) { fp.ar = v.videoWidth / v.videoHeight; placeFloat(); } });
       // If the file can't be played directly (e.g. Drive won't hand it over), use the fallback player page.
@@ -629,6 +655,13 @@
     if (!fp) return;
     if (t.closest(".fpx")) { closeFloat(); return; }
     if (t.closest(".fpsize")) { setMini(!fp.mini); return; }
+    if (t.closest(".fppip")) {
+      var pv = pipVideo(); if (!pv) return;
+      var enter = function () { if (!fp) return; fp.inPip = true; fp.el.classList.add("inpip"); fp.mini = true; placeFloat(); fp.back.classList.remove("show"); };
+      if (document.pictureInPictureEnabled && pv.requestPictureInPicture) pv.requestPictureInPicture().then(enter, function () {});
+      else { pv.webkitSetPresentationMode("picture-in-picture"); enter(); }
+      return;
+    }
     if (t.closest(".fpback")) setMini(true);
   });
   // Scrolling the page while it's big tucks it into the corner.
@@ -638,6 +671,46 @@
     document.addEventListener(ev, function (e) { if (fp && !fp.mini && e.target.closest && e.target.closest(".fpback")) setMini(true); }, { passive: true });
   });
   window.addEventListener("resize", placeFloat);
+
+  // Dragging the mini player: hold the handle, move it anywhere, and on release it snaps to the nearest corner.
+  // Flinging it off the left or right edge closes it.
+  var drag = null;
+  document.addEventListener("pointerdown", function (e) {
+    var g = e.target.closest && e.target.closest(".fp.mini .fpgrip");
+    if (!g || !fp) return;
+    e.preventDefault();
+    var r = fp.el.getBoundingClientRect();
+    drag = { id: e.pointerId, dx: e.clientX - r.left, dy: e.clientY - r.top, w: r.width, h: r.height, lastX: e.clientX, lastT: e.timeStamp, vx: 0 };
+    fp.el.classList.add("dragging");
+    try { g.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  document.addEventListener("pointermove", function (e) {
+    if (!drag || e.pointerId !== drag.id || !fp) return;
+    var dt = Math.max(1, e.timeStamp - drag.lastT);
+    drag.vx = (e.clientX - drag.lastX) / dt; drag.lastX = e.clientX; drag.lastT = e.timeStamp;
+    fp.el.style.left = (e.clientX - drag.dx) + "px";
+    fp.el.style.top = (e.clientY - drag.dy) + "px";
+  });
+  function endDrag(e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var d = drag; drag = null;
+    if (!fp) return;
+    fp.el.classList.remove("dragging");
+    var vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    var r = fp.el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    // Flung or dragged mostly off the side: close it.
+    if (cx < 0 || cx > vw || (Math.abs(d.vx) > 1.2 && (r.left < 8 || r.right > vw - 8))) {
+      var el = fp.el;
+      el.classList.add("flung"); el.style.left = (d.vx < 0 || cx < vw / 2 ? -r.width - 40 : vw + 40) + "px";
+      setTimeout(function () { if (fp && fp.el === el) closeFloat(); }, 250);
+      return;
+    }
+    fp.corner = (cy < vh / 2 ? "t" : "b") + (cx < vw / 2 ? "l" : "r");
+    try { localStorage.setItem(CORNER_KEY, fp.corner); } catch (err) {}
+    placeFloat();
+  }
+  document.addEventListener("pointerup", endDrag);
+  document.addEventListener("pointercancel", endDrag);
   document.addEventListener("keydown", function (e) { if (fp && e.key === "Escape") { if (fp.mini) closeFloat(); else setMini(true); } });
 
   document.addEventListener("click", function (e) {

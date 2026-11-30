@@ -372,17 +372,25 @@ body:has(.install-bar) { padding-bottom: 84px; }
 .fpmedia audio { width: 100%; }
 /* Big: round buttons floating just above the video's top-right corner */
 .fpctl { position: absolute; right: 0; bottom: calc(100% + 10px); display: flex; gap: 10px; z-index: 1; }
-.fpsize, .fpx {
-  width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 50%; cursor: pointer;
+.fpsize, .fpx, .fppip {
+  width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 50%; cursor: pointer; flex: none;
   background: rgba(255,255,255,.16); color: #fff; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
 }
-.fpsize:hover, .fpx:hover { background: rgba(255,255,255,.26); }
-/* Mini: small buttons over the video's top-right corner (video controls stay at the bottom) */
-.fp.mini .fpctl { bottom: auto; top: 6px; right: 6px; gap: 6px; }
-.fp.mini .fpsize, .fp.mini .fpx { width: 30px; height: 30px; background: rgba(0,0,0,.55); }
-/* Drive's player has its own button in the top-right corner, so on the mini player our buttons sit just above it instead */
-.fp.mini.drive .fpctl { top: auto; right: 0; bottom: calc(100% + 6px); }
-.fp.mini.drive .fpsize, .fp.mini.drive .fpx { background: rgba(20,20,20,.85); box-shadow: 0 0 0 1px rgba(255,255,255,.22), 0 2px 6px rgba(0,0,0,.3); }
+.fpsize:hover, .fpx:hover, .fppip:hover { background: rgba(255,255,255,.26); }
+.fppip[hidden], .fpgrip { display: none; }
+/* Mini: a small bar just above the player with a drag handle and the buttons, so nothing covers the video */
+.fp.mini .fpctl { left: 0; right: 0; bottom: calc(100% + 6px); gap: 6px; }
+.fp.mini .fpgrip {
+  display: grid; place-items: center; flex: 1; height: 32px; border-radius: 999px; cursor: grab; touch-action: none;
+  background: rgba(20,20,20,.85); box-shadow: 0 0 0 1px rgba(255,255,255,.22), 0 2px 6px rgba(0,0,0,.3);
+}
+.fp.mini .fpgrip::before { content: ""; width: 34px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.7); }
+.fp.mini .fpsize, .fp.mini .fpx, .fp.mini .fppip { width: 32px; height: 32px; background: rgba(20,20,20,.85); box-shadow: 0 0 0 1px rgba(255,255,255,.22), 0 2px 6px rgba(0,0,0,.3); }
+.fp.dragging { transition: opacity .2s ease; }
+.fp.dragging .fpgrip { cursor: grabbing; }
+.fp.flung { transition: left .25s ease, opacity .25s ease; opacity: 0; }
+/* While the video is in the phone's own picture-in-picture window, the in-app player steps out of the way */
+.fp.inpip { opacity: 0; pointer-events: none; }
 
 /* Intro title card on launch: a vertical video, fitted whole and feathered into a matching sky */
 #splash { position: fixed; inset: 0; z-index: 100; background: linear-gradient(#2D9FDB, #74CAEE); display: grid; place-items: center; transition: opacity .45s ease; cursor: pointer; }
