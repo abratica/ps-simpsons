@@ -298,22 +298,25 @@
       var all = [];
       (idx.seasons || []).forEach(function (s) { s.episodes.forEach(function (e) { all.push({ s: s, e: e }); }); });
       var ready = all.filter(function (x) { return x.e.ready; });
-      // The home card always features the newest published episode.
-      var featId = ready.length ? ready[ready.length - 1].e.id : null;
-      return (featId ? loadEpisode(featId) : Promise.resolve(null)).then(function (ep) {
+      // The top of home is a swipeable row of published episodes, newest first; swipe left for older ones.
+      var slidesIds = ready.map(function (x) { return x.e.id; }).reverse();
+      return Promise.all(slidesIds.map(loadEpisode)).then(function (eps) {
         var html = "";
-        if (ep) {
-          // Newest episode card; its button opens the whole guide right here, with each section as its own drop-down.
-          html += '<p class="kicker">Newest episode</p>' +
-            '<div class="hero feat"><div class="gtap">' + stillBox(ep, "still", "(max-width: 640px) 100vw, 608px", true) + '</div>' +
-            '<div class="hb"><div class="gtap"><p class="code">' + esc(epCode(ep.season, ep.episode)) + '</p>' +
-            '<h2 class="eptitle">' + esc(ep.title) + '</h2>' +
-            '<p class="date">Aired ' + esc(fmtDate(ep.airDate, SHORT)) + '</p></div>' +
-            // Watch episode (when there's a video) sits next to the guide button; its player opens right here.
-            '<div class="watchtop" data-ep="' + esc(ep.id) + '"><div class="hbtns"><span class="wtbtns"></span>' +
-            '<button type="button" class="btn gtoggle" aria-expanded="false"><span class="t-closed"><span class="t-long">See episode guide</span><span class="t-short">Episode guide</span></span><span class="t-open"><span class="t-long">Hide episode guide</span><span class="t-short">Hide guide</span></span>' + CHEV_DOWN + '</button>' +
-            '</div></div>' +
-            '</div><div class="guide" hidden>' + guideHTML(ep) + '</div></div>';
+        if (eps.length) {
+          html += '<p class="kicker" id="featk">Newest episode</p><div class="feat' + (eps.length > 1 ? ' multi' : '') + '">' +
+            '<div class="carousel" aria-label="Episodes, newest first. Swipe for earlier ones.">' + eps.map(function (ep, i) {
+              return '<div class="slide hero" data-ep="' + esc(ep.id) + '"><div class="gtap">' + stillBox(ep, "still", "(max-width: 640px) 92vw, 600px", i === 0) + '</div>' +
+                '<div class="hb"><div class="gtap"><p class="code">' + esc(epCode(ep.season, ep.episode)) + '</p>' +
+                '<h2 class="eptitle">' + esc(ep.title) + '</h2>' +
+                '<p class="date">Aired ' + esc(fmtDate(ep.airDate, SHORT)) + '</p></div>' +
+                // Watch episode (when there's a video) sits next to the guide button.
+                '<div class="watchtop" data-ep="' + esc(ep.id) + '"><div class="hbtns"><span class="wtbtns"></span>' +
+                '<button type="button" class="btn gtoggle" aria-expanded="false"><span class="t-closed"><span class="t-long">See episode guide</span><span class="t-short">Episode guide</span></span><span class="t-open"><span class="t-long">Hide episode guide</span><span class="t-short">Hide guide</span></span>' + CHEV_DOWN + '</button>' +
+                '</div></div></div></div>';
+            }).join("") + '</div>' +
+            (eps.length > 1 ? '<div class="dots" aria-hidden="true">' + eps.map(function (ep, i) { return '<span class="dot' + (i ? '' : ' on') + '"></span>'; }).join("") + '</div>' : '') +
+            // The open episode's guide shows here, under the row.
+            '<div class="guide gpanel" hidden></div></div>';
         }
         (idx.seasons || []).forEach(function (s) {
           // Each season is a drop-down (same pattern as PS Sports); new seasons in index.json show up automatically.
@@ -333,8 +336,43 @@
         app.innerHTML = html;
         document.title = "PS Simpsons";
         fillWatch();
+        restoreHome();
       });
     });
+  }
+
+  // Which slide is showing; keeps the dots and the label in step, and closes a guide that belongs to another slide.
+  function carouselIndex(c) {
+    var sl = c.querySelector(".slide"); if (!sl) return 0;
+    return Math.round(c.scrollLeft / (sl.getBoundingClientRect().width + 12));
+  }
+  function syncCarousel(c) {
+    var i = carouselIndex(c), feat = c.closest(".feat");
+    feat.querySelectorAll(".dot").forEach(function (d, k) { d.classList.toggle("on", k === i); });
+    var k = document.getElementById("featk"); if (k) k.textContent = i === 0 ? "Newest episode" : "Earlier episodes";
+    var open = feat.querySelector(".slide.open"), slides = feat.querySelectorAll(".slide");
+    if (open && open !== slides[i]) closeGuide(feat);
+  }
+  document.addEventListener("scroll", function (e) {
+    var c = e.target; if (!c.classList || !c.classList.contains("carousel")) return;
+    clearTimeout(c._t); c._t = setTimeout(function () { syncCarousel(c); }, 80);
+  }, true);
+  function closeGuide(feat) {
+    feat.querySelectorAll(".slide.open").forEach(function (sl) { sl.classList.remove("open"); sl.querySelector(".gtoggle").setAttribute("aria-expanded", "false"); });
+    var g = feat.querySelector(".gpanel"); g.hidden = true; g.innerHTML = "";
+  }
+
+  // Coming back to home: put the page, the episode row and the seasons back where they were.
+  var homeState = null;
+  function saveHome() {
+    var c = app.querySelector(".carousel"); if (!c) return;
+    homeState = { y: window.scrollY, x: c.scrollLeft, seasons: [].map.call(app.querySelectorAll("details.season"), function (d) { return d.open; }) };
+  }
+  function restoreHome() {
+    var st = homeState; homeState = null; if (!st) return;
+    var c = app.querySelector(".carousel"); if (c) { c.scrollLeft = st.x; syncCarousel(c); }
+    app.querySelectorAll("details.season").forEach(function (d, i) { if (st.seasons[i]) d.open = true; });
+    window.scrollTo(0, st.y);
   }
 
   /* ---------- Episode page ---------- */
@@ -352,12 +390,18 @@
     });
   }
 
-  // Newest-episode card: the button (or tapping the picture or title) opens and closes the guide.
+  // Episode cards on home: the button (or tapping the picture or title) opens that episode's guide under the row.
   document.addEventListener("click", function (e) {
-    var card = e.target.closest && e.target.closest(".feat");
-    if (!card || !(e.target.closest(".gtoggle") || e.target.closest(".gtap"))) return;
-    var g = card.querySelector(".guide"), btn = card.querySelector(".gtoggle"), open = g.hidden;
-    g.hidden = !open; card.classList.toggle("open", open); btn.setAttribute("aria-expanded", open ? "true" : "false");
+    var sl = e.target.closest && e.target.closest(".feat .slide");
+    if (!sl || !(e.target.closest(".gtoggle") || e.target.closest(".gtap"))) return;
+    var feat = sl.closest(".feat"), wasOpen = sl.classList.contains("open");
+    closeGuide(feat);
+    if (wasOpen) return;
+    var ep = epCache[sl.getAttribute("data-ep")]; if (!ep) return;
+    var g = feat.querySelector(".gpanel");
+    g.innerHTML = guideHTML(ep); g.hidden = false;
+    sl.classList.add("open"); sl.querySelector(".gtoggle").setAttribute("aria-expanded", "true");
+    fillWatch();
   });
 
   /* ---------- Stills that can't load (e.g. no signal) fall back to the cloud picture ---------- */
@@ -762,13 +806,23 @@
     m.textContent = text;
   }
 
+  // Moving between screens is a quick, soft cross-fade (View Transitions where the browser has them,
+  // a short fade-in otherwise), and nothing animates for people who prefer reduced motion.
+  var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var firstRoute = true;
   function route() {
     var m = location.hash.match(/^#\/ep\/(s\d{2}e\d{2})$/);
-    var p = m ? renderEpisode(m[1]) : renderHome();
-    p.catch(function (err) {
-      app.innerHTML = '<p class="status">Couldn’t load that. Pull to refresh or try again in a minute.</p>';
-      if (window.console) console.error(err);
-    });
+    if (m) saveHome();
+    function render() {
+      var p = m ? renderEpisode(m[1]) : renderHome();
+      return p.catch(function (err) {
+        app.innerHTML = '<p class="status">Couldn’t load that. Pull to refresh or try again in a minute.</p>';
+        if (window.console) console.error(err);
+      });
+    }
+    if (firstRoute || calm) { firstRoute = false; render(); return; }
+    if (document.startViewTransition) { document.startViewTransition(render); return; }
+    render().then(function () { app.classList.remove("fadein"); void app.offsetWidth; app.classList.add("fadein"); });
   }
 
   window.addEventListener("hashchange", route);

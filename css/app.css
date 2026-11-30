@@ -94,10 +94,10 @@ main { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
 /* Newest episode: the card's button opens the full guide inline */
 .feat .gtap { cursor: pointer; }
 .btn { gap: 8px; border: 0; font-family: var(--sans); cursor: pointer; }
-.btn .t-open, .feat.open .btn .t-closed { display: none; }
-.feat.open .btn .t-open { display: inline; }
+.btn .t-open, .slide.open .btn .t-closed { display: none; }
+.slide.open .btn .t-open { display: inline; }
 .btn .toggle { color: inherit; }
-.feat.open .btn .toggle { transform: rotate(180deg); }
+.slide.open .btn .toggle { transform: rotate(180deg); }
 .guide[hidden] { display: none; }
 /* Watch episode sits beside See episode guide; its player opens under the buttons */
 .hbtns { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
@@ -404,3 +404,23 @@ body:has(.install-bar) { padding-bottom: 84px; }
 }
 .splash-skip { position: absolute; right: 16px; bottom: calc(18px + env(safe-area-inset-bottom)); border: 0; border-radius: 999px; padding: 8px 16px; background: rgba(255,255,255,.75); color: #1B3A55; font: 700 14px var(--sans); cursor: pointer; }
 html.splashing, html.splashing body { overflow: hidden; }
+
+/* Home: a swipeable row of episodes, newest first; the next card peeks in from the right */
+.carousel { display: flex; align-items: flex-start; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+  margin: 0 -16px; padding: 0 16px 4px; scroll-padding: 0 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.carousel::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.feat.multi .slide { flex-basis: calc(100% - 28px); }
+.dots { display: flex; justify-content: center; gap: 6px; margin: 10px 0 0; }
+.dot { width: 7px; height: 7px; border-radius: 4px; background: var(--rule); transition: width .2s ease, background .2s ease; }
+.dot.on { width: 18px; background: var(--label); }
+.gpanel { margin-top: 12px; background: var(--card); border: 1px solid var(--rule); border-radius: 18px; box-shadow: 0 1px 2px var(--shadow); }
+.feat + .season { margin-top: 24px; }
+
+/* Screen changes: a short, soft cross-fade */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .2s; animation-timing-function: ease; }
+.masthead { view-transition-name: masthead; }
+.fp { view-transition-name: floatplayer; }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+#app.fadein { animation: fadein .18s ease; }
+@media (prefers-reduced-motion: reduce) { #app.fadein { animation: none; } }
