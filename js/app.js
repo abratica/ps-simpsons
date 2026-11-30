@@ -550,7 +550,7 @@
   // Space at the top for the masthead plus the mini player's button bar.
   function topClear() {
     var m = document.querySelector(".masthead");
-    return (m ? m.getBoundingClientRect().bottom : 60) + 50;
+    return (m ? m.getBoundingClientRect().bottom : 60) + 12;
   }
   function placeFloat() {
     if (!fp) return;
@@ -579,7 +579,7 @@
     st.width = w + "px"; st.height = h + "px"; st.left = left + "px"; st.top = top + "px";
     fp.el.classList.toggle("mini", mini);
     // Leave room at the bottom of the page so the mini player never hides the last bit of the guide.
-    document.body.style.paddingBottom = mini && bottom && !fp.inPip ? (h + 58 + safeBottom()) + "px" : "";
+    document.body.style.paddingBottom = mini && bottom && !fp.inPip ? (h + 28 + safeBottom()) + "px" : "";
     fp.back.classList.toggle("show", !mini);
     var b = fp.el.querySelector(".fpsize");
     b.innerHTML = mini ? ICON_UP : ICON_DOWN;
@@ -610,8 +610,9 @@
     var back = document.createElement("div"); back.className = "fpback";
     var el = document.createElement("div"); el.className = "fp" + (p.drive ? " drive" : ""); el.setAttribute("role", "dialog"); el.setAttribute("aria-label", "Episode video");
     // Shrink and close sit just above the video when it's big, and over its top corner when it's small.
-    // When small, a drag handle sits next to them so the player can be moved to any corner.
-    el.innerHTML = '<div class="fpctl"><span class="fpgrip" role="button" aria-label="Drag to move the video"></span>' +
+    // When small, the whole player can be dragged (a see-through layer over the video catches the drag);
+    // a quick tap on it makes it big again.
+    el.innerHTML = '<div class="fpdrag" aria-hidden="true"></div><div class="fpctl">' +
       '<button type="button" class="fppip" aria-label="Pop out into a floating window" hidden>' + ICON_PIP + '</button>' +
       '<button type="button" class="fpsize"></button>' +
       '<button type="button" class="fpx" aria-label="Close the video">' + ICON_X + '</button></div>' +
@@ -672,22 +673,21 @@
   });
   window.addEventListener("resize", placeFloat);
 
-  // Dragging the mini player: hold the handle, move it anywhere, and on release it snaps to the nearest corner.
-  // Flinging it off the left or right edge closes it.
+  // Dragging the mini player: grab it anywhere, move it, and on release it snaps to the nearest corner.
+  // A tap without moving makes it big again; dragging it off the left or right edge closes it.
   var drag = null;
   document.addEventListener("pointerdown", function (e) {
-    var g = e.target.closest && e.target.closest(".fp.mini .fpgrip");
+    var g = e.target.closest && e.target.closest(".fp.mini .fpdrag");
     if (!g || !fp) return;
     e.preventDefault();
     var r = fp.el.getBoundingClientRect();
-    drag = { id: e.pointerId, dx: e.clientX - r.left, dy: e.clientY - r.top, w: r.width, h: r.height, lastX: e.clientX, lastT: e.timeStamp, vx: 0 };
-    fp.el.classList.add("dragging");
+    drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, dx: e.clientX - r.left, dy: e.clientY - r.top, moved: false };
     try { g.setPointerCapture(e.pointerId); } catch (err) {}
   });
   document.addEventListener("pointermove", function (e) {
     if (!drag || e.pointerId !== drag.id || !fp) return;
-    var dt = Math.max(1, e.timeStamp - drag.lastT);
-    drag.vx = (e.clientX - drag.lastX) / dt; drag.lastX = e.clientX; drag.lastT = e.timeStamp;
+    if (!drag.moved && Math.abs(e.clientX - drag.x0) + Math.abs(e.clientY - drag.y0) < 8) return;
+    if (!drag.moved) { drag.moved = true; fp.el.classList.add("dragging"); }
     fp.el.style.left = (e.clientX - drag.dx) + "px";
     fp.el.style.top = (e.clientY - drag.dy) + "px";
   });
@@ -696,12 +696,13 @@
     var d = drag; drag = null;
     if (!fp) return;
     fp.el.classList.remove("dragging");
+    if (!d.moved) { if (e.type === "pointerup") setMini(false); return; }
     var vw = document.documentElement.clientWidth, vh = window.innerHeight;
     var r = fp.el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
-    // Flung or dragged mostly off the side: close it.
-    if (cx < 0 || cx > vw || (Math.abs(d.vx) > 1.2 && (r.left < 8 || r.right > vw - 8))) {
+    // Dragged more than halfway off the side: close it.
+    if (cx < 0 || cx > vw) {
       var el = fp.el;
-      el.classList.add("flung"); el.style.left = (d.vx < 0 || cx < vw / 2 ? -r.width - 40 : vw + 40) + "px";
+      el.classList.add("flung"); el.style.left = (cx < vw / 2 ? -r.width - 40 : vw + 40) + "px";
       setTimeout(function () { if (fp && fp.el === el) closeFloat(); }, 250);
       return;
     }
