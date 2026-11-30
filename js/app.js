@@ -489,6 +489,30 @@
     btn.textContent = open ? "Close all" : "Open all";
   });
 
+  // Drop-downs (Deep Dive, its sections, seasons, walkthrough rows) glide open and shut instead of snapping.
+  var DROPS = "details.card, details.sub, details.season, details.beatmore, details.wrow";
+  document.addEventListener("click", function (e) {
+    var sum = e.target.closest("summary");
+    var d = sum && sum.parentElement;
+    if (!d || !d.matches(DROPS) || calm || !d.animate) return;
+    e.preventDefault();
+    if (d._anim) return;
+    var closing = d.open, from = d.offsetHeight, to;
+    if (closing) to = sum.offsetHeight + (d.offsetHeight - d.clientHeight);
+    else { d.open = true; to = d.offsetHeight; }
+    var dur = Math.min(460, 240 + Math.abs(to - from) / 12), ease = "cubic-bezier(.2,.7,.2,1)";
+    var body = sum.nextElementSibling;
+    d.style.overflow = "hidden";
+    d._anim = d.animate([{ height: from + "px" }, { height: to + "px" }], { duration: dur, easing: ease });
+    if (body) body.animate(closing ? [{ opacity: 1 }, { opacity: 0, offset: 0.6 }, { opacity: 0 }] : [{ opacity: 0 }, { opacity: 1 }],
+      { duration: dur, easing: "ease" });
+    d._anim.onfinish = d._anim.oncancel = function () {
+      if (closing) d.open = false;
+      d.style.overflow = "";
+      d._anim = null;
+    };
+  });
+
   /* ---------- Watch links ----------
      Links live in Supabase (project ps-simpsons, table watch_links). Everyone can read them and everyone sees
      "+ Add a video", but saving or removing goes through database functions that check a PIN on the server,
