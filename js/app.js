@@ -239,6 +239,16 @@
       } else if (sec.style === "opening") {
         if (!sec.items.length) return;
         body += openingHTML(sec.items);
+      } else if (sec.style === "themes") {
+        // What the episode is about underneath, each with links back to earlier episodes on the same theme.
+        body += '<div class="themes">' + sec.items.map(function (it) {
+          var also = (it.also || []).map(function (a) {
+            var m = /^s(\d{2})e(\d{2})$/.exec(a.id || "");
+            return m ? '<a href="#/ep/' + esc(a.id) + '">E' + (+m[2]) + (a.note ? ', ' + esc(a.note) : '') + '</a>' : '';
+          }).filter(Boolean);
+          return '<div class="theme"><h4>' + esc(it.tag) + '</h4><p>' + esc(it.text) + cites(it.src) + '</p>' +
+            (also.length ? '<p class="also">Also in ' + also.join(" · ") + '</p>' : '') + '</div>';
+        }).join("") + '</div>';
       } else if (sec.style === "prose") {
         body += '<div class="prose">' + sec.items.map(function (it) { return '<p>' + esc(it.text) + cites(it.src) + '</p>'; }).join("") + '</div>';
       } else if (sec.style === "steps") {

@@ -433,3 +433,12 @@ html.splashing, html.splashing body { overflow: hidden; }
 @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
 #app.fadein { animation: fadein .18s ease; }
 @media (prefers-reduced-motion: reduce) { #app.fadein { animation: none; } }
+
+/* Themes (Deep Dive): what the episode is about underneath */
+.themes { display: grid; }
+.theme { padding: 12px 0; border-top: 1px solid var(--rule); }
+.theme:first-child { border-top: 0; padding-top: 4px; }
+.theme h4 { margin: 0; font: 400 18px/1.15 var(--display); }
+.theme p { margin: 5px 0 0; font-size: 15.5px; line-height: 1.5; }
+.theme .also { font-size: 13.5px; color: var(--muted); }
+.theme .also a { color: var(--ink); font-weight: 700; text-decoration: none; border-bottom: 2px solid #FFD90F; }

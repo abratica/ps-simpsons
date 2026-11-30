@@ -40,6 +40,17 @@
       ]
     },
     {
+      "id": "themes",
+      "title": "Themes",
+      "style": "themes",
+      "note": "Our read on what the episode is about underneath, with links to other episodes that share it.",
+      "items": [
+        { "tag": "Money troubles", "text": "With no Christmas bonus, and the Christmas money already spent removing Bart's tattoo, the family is suddenly broke for the holidays. Homer hides it, takes a mall Santa job, and bets the $13 he earns on a dog.", "src": ["wiki", "snpp"], "confirmed": true, "also": [{ "id": "s01e03", "note": "Homer loses his job" }] },
+        { "tag": "Homer as a provider", "text": "Homer's shame is about letting his family down, not the money itself. When Bart catches him in the Santa suit, he's touched instead of angry: \"You must really love us to sink so low.\"", "src": ["snpp", "wsquotes"], "confirmed": true, "also": [{ "id": "s01e02", "note": "Homer's pride in his \"genius\" son" }, { "id": "s01e03", "note": "Homer can't provide" }] },
+        { "tag": "What the family really needs", "text": "There are no real presents in the end, just a losing greyhound nobody wanted, and the family decides that's enough.", "src": ["wiki", "snpp"], "confirmed": true }
+      ]
+    },
+    {
       "id": "plot",
       "title": "Plot",
       "style": "prose",
@@ -127,6 +138,7 @@
         { "tag": "Ratings", "text": "Fox re-ran it on Dec. 23. The weekly series started Jan. 14, 1990, and cracked Nielsen's top 15 within two months. Season 1 aired Sundays at 8:30, not the 8:00 slot it later held.", "src": ["ebsco", "cracked35"] },
         { "tag": "The world", "text": "It aired about five weeks after the Berlin Wall fell (Nov. 9, 1989), during the revolutions sweeping Eastern Europe. Three days later, on Dec. 20, the U.S. invaded Panama to arrest Manuel Noriega.", "src": ["adst"] },
         { "tag": "Worth discussing", "text": "A fun connection: Groening's pageant bit came from being told as a kid that communist Russia had no Christmas, and the episode aired just as communism was collapsing across Eastern Europe.", "src": ["cracked35", "adst"] },
+        { "tag": "The economy", "text": "The country was near the end of a long boom: unemployment was 5.4% in December 1989, and the expansion that started in late 1982 had been running for seven years. It ended seven months later, when a recession began in July 1990.", "src": ["fred", "nber"], "confirmed": true },
         { "tag": "What came next", "text": "Within months, Bart was everywhere: Rolling Stone and Newsweek covers, T-shirts and talking dolls. Some schools banned the \"Underachiever and Proud of It\" shirt, and drug czar William Bennett criticized Bart before backing off.", "src": ["ebsco"] }
       ]
     },
@@ -211,6 +223,8 @@
     "adst": { "title": "ADST: 1989, a swift look at an incredible year", "url": "https://adst.org/inside-foggy-bottom/1989-a-swift-look-at-an-incredible-year" },
     "wshotseiosho": { "title": "Wikisimpsons: Hotseiosho", "url": "https://simpsonswiki.com/wiki/Hotseiosho" },
     "hotei": { "title": "Religion News Service: How Japan's laughing Buddha Hotei is merging into Santa Claus", "url": "https://religionnews.com/2022/12/14/how-japans-laughing-buddha-hotei-is-merging-into-santa-claus/" },
-    "aitf": { "title": "TheTVDB: All in the Family, \"Christmas Day at the Bunkers\"", "url": "https://www.thetvdb.com/series/all-in-the-family/episodes/94888" }
+    "aitf": { "title": "TheTVDB: All in the Family, \"Christmas Day at the Bunkers\"", "url": "https://www.thetvdb.com/series/all-in-the-family/episodes/94888" },
+    "fred": { "title": "FRED (St. Louis Fed): Unemployment Rate, from the Bureau of Labor Statistics", "url": "https://fred.stlouisfed.org/series/UNRATE" },
+    "nber": { "title": "NBER: U.S. business cycle expansions and contractions", "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions" }
   }
 }

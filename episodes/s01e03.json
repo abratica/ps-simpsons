@@ -48,6 +48,17 @@
       ]
     },
     {
+      "id": "themes",
+      "title": "Themes",
+      "style": "themes",
+      "note": "Our read on what the episode is about underneath, with links to other episodes that share it.",
+      "items": [
+        { "tag": "Money troubles", "text": "Losing his job is played as real pain: Homer can't find work, Marge goes back to work, and he sinks into the couch, sure his family would be better off without him.", "src": ["wiki", "tvtropes"], "confirmed": true, "also": [{ "id": "s01e01", "note": "no Christmas bonus" }] },
+        { "tag": "Homer and Bart", "text": "Bart's wave from the catwalk is what gets his dad fired, in front of the whole class. At his lowest, Homer raids Bart's piggy bank for beer money and still comes up short.", "src": ["wiki", "fandom", "tvtropes"], "confirmed": true, "also": [{ "id": "s01e01", "note": "Bart catches Homer as Santa" }, { "id": "s01e02", "note": "Homer's pride in his \"genius\" son" }] },
+        { "tag": "Finding a purpose", "text": "Saving his family at an intersection with no stop sign gives Homer something to fight for. He becomes Springfield's safety crusader, and the job he lands at the end is the plant's safety inspector.", "src": ["wiki", "fandom", "snpp"], "confirmed": true }
+      ]
+    },
+    {
       "id": "plot",
       "title": "Plot",
       "style": "prose",
@@ -130,6 +141,8 @@
         { "tag": "TV in 1990", "text": "This was the second week of the weekly series, and the show was already climbing. It finished 28th for the week of Jan. 15–21 with a 14.9 Nielsen rating, about 13.7 million households, up from \"Bart the Genius\" the week before.", "src": ["wiki", "season1"], "confirmed": true },
         { "tag": "TV in 1990", "text": "It was Fox's highest-rated show that week, beating Married... with Children.", "src": ["wiki"], "confirmed": true },
         { "tag": "The world", "text": "Six days before it aired, a software bug in AT&T's network knocked out long-distance phone service, including 911 in some cities, for nine hours. Three days before, D.C. Mayor Marion Barry was arrested in an FBI drug sting.", "src": ["us1990"], "confirmed": true },
+        { "tag": "The economy", "text": "Homer loses his job at a time when unemployment was low, 5.4% in January 1990. Six months later the country slid into a recession, and by mid-1991 unemployment had climbed to 6.9%.", "src": ["fred", "nber"], "confirmed": true },
+        { "tag": "Worth discussing", "text": "Our own connection, not a sourced claim: Season 1's money stories, a lost bonus and then a lost job, landed just before the 1990 recession made those worries a lot more common.", "src": ["fred", "nber"], "confirmed": true },
         { "tag": "What came next", "text": "Bart-mania was about to explode, with T-shirts, posters and talking dolls everywhere, and the show cracked Nielsen's top 15 within two months of the weekly premiere.", "src": ["ebsco"], "confirmed": true }
       ]
     },
@@ -191,6 +204,8 @@
     "wsdvd": { "title": "Wikisimpsons: DVD features", "url": "https://simpsonswiki.com/wiki/Homer%27s_Odyssey/DVD_features" },
     "tvtropes": { "title": "TV Tropes: episode recap", "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheSimpsonsS1E3HomersOdyssey" },
     "ebsco": { "title": "EBSCO Research Starters: The Simpsons debuts, anchoring Fox", "url": "https://www.ebsco.com/research-starters/arts-and-entertainment/simpsons-debuts-anchoring-fledgling-fox-network" },
-    "us1990": { "title": "Wikipedia: 1990 in the United States", "url": "https://en.wikipedia.org/wiki/1990_in_the_United_States" }
+    "us1990": { "title": "Wikipedia: 1990 in the United States", "url": "https://en.wikipedia.org/wiki/1990_in_the_United_States" },
+    "fred": { "title": "FRED (St. Louis Fed): Unemployment Rate, from the Bureau of Labor Statistics", "url": "https://fred.stlouisfed.org/series/UNRATE" },
+    "nber": { "title": "NBER: U.S. business cycle expansions and contractions", "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions" }
   }
 }
