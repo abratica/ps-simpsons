@@ -298,7 +298,8 @@
       var all = [];
       (idx.seasons || []).forEach(function (s) { s.episodes.forEach(function (e) { all.push({ s: s, e: e }); }); });
       var ready = all.filter(function (x) { return x.e.ready; });
-      var featId = (idx.current && idx.current.id) || (ready.length ? ready[ready.length - 1].e.id : null);
+      // The home card always features the newest published episode.
+      var featId = ready.length ? ready[ready.length - 1].e.id : null;
       return (featId ? loadEpisode(featId) : Promise.resolve(null)).then(function (ep) {
         var html = "";
         if (ep) {
