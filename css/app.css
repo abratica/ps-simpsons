@@ -406,11 +406,20 @@ body:has(.install-bar) { padding-bottom: 84px; }
 html.splashing, html.splashing body { overflow: hidden; }
 
 /* Home: a swipeable row of episodes, newest first; the next card peeks in from the right */
-.carousel { display: flex; align-items: flex-start; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
-  margin: 0 -16px; padding: 0 16px 4px; scroll-padding: 0 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.carousel { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; border-radius: 18px; transition: height .2s ease; }
 .carousel::-webkit-scrollbar { display: none; }
 .slide { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
-.feat.multi .slide { flex-basis: calc(100% - 28px); }
+.slidepic { position: relative; }
+/* Little arrows on the picture: earlier episode to the left, later to the right */
+.cnav {
+  position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; display: grid; place-items: center;
+  border: 0; border-radius: 50%; cursor: pointer; color: #fff; background: rgba(0,0,0,.45);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 1px 4px rgba(0,0,0,.25);
+}
+.cnav.prev { left: 10px; }
+.cnav.next { right: 10px; }
+.cnav:hover { background: rgba(0,0,0,.6); }
 .dots { display: flex; justify-content: center; gap: 6px; margin: 10px 0 0; }
 .dot { width: 7px; height: 7px; border-radius: 4px; background: var(--rule); transition: width .2s ease, background .2s ease; }
 .dot.on { width: 18px; background: var(--label); }

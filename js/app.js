@@ -56,6 +56,8 @@
     return '<div class="' + cls + (img ? "" : " nostill") + '">' + img + '</div>';
   }
 
+  var ARROW_L = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ARROW_R = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var CHEV_DOWN = '<svg class="toggle" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   var EGG_ORDER = ["Reference", "Sight gag", "In-joke", "Running gag", "Setup", "Callback", "Goof"];
@@ -298,14 +300,17 @@
       var all = [];
       (idx.seasons || []).forEach(function (s) { s.episodes.forEach(function (e) { all.push({ s: s, e: e }); }); });
       var ready = all.filter(function (x) { return x.e.ready; });
-      // The top of home is a swipeable row of published episodes, newest first; swipe left for older ones.
-      var slidesIds = ready.map(function (x) { return x.e.id; }).reverse();
+      // The top of home is a swipeable row of published episodes in order, opening on the newest (far right);
+      // earlier episodes are to the left. Small arrows on the picture move one episode at a time.
+      var slidesIds = ready.map(function (x) { return x.e.id; });
       return Promise.all(slidesIds.map(loadEpisode)).then(function (eps) {
         var html = "";
         if (eps.length) {
           html += '<p class="kicker" id="featk">Newest episode</p><div class="feat' + (eps.length > 1 ? ' multi' : '') + '">' +
-            '<div class="carousel" aria-label="Episodes, newest first. Swipe for earlier ones.">' + eps.map(function (ep, i) {
-              return '<div class="slide hero" data-ep="' + esc(ep.id) + '"><div class="gtap">' + stillBox(ep, "still", "(max-width: 640px) 92vw, 600px", i === 0) + '</div>' +
+            '<div class="carousel" aria-label="Episodes. Swipe right for earlier ones.">' + eps.map(function (ep, i) {
+              var nav = (i > 0 ? '<button type="button" class="cnav prev" aria-label="Earlier episode">' + ARROW_L + '</button>' : '') +
+                (i < eps.length - 1 ? '<button type="button" class="cnav next" aria-label="Later episode">' + ARROW_R + '</button>' : '');
+              return '<div class="slide hero" data-ep="' + esc(ep.id) + '"><div class="slidepic"><div class="gtap">' + stillBox(ep, "still", "(max-width: 640px) 100vw, 608px", i === eps.length - 1) + '</div>' + nav + '</div>' +
                 '<div class="hb"><div class="gtap"><p class="code">' + esc(epCode(ep.season, ep.episode)) + '</p>' +
                 '<h2 class="eptitle">' + esc(ep.title) + '</h2>' +
                 '<p class="date">Aired ' + esc(fmtDate(ep.airDate, SHORT)) + '</p></div>' +
@@ -314,7 +319,7 @@
                 '<button type="button" class="btn gtoggle" aria-expanded="false"><span class="t-closed"><span class="t-long">See episode guide</span><span class="t-short">Episode guide</span></span><span class="t-open"><span class="t-long">Hide episode guide</span><span class="t-short">Hide guide</span></span>' + CHEV_DOWN + '</button>' +
                 '</div></div></div></div>';
             }).join("") + '</div>' +
-            (eps.length > 1 ? '<div class="dots" aria-hidden="true">' + eps.map(function (ep, i) { return '<span class="dot' + (i ? '' : ' on') + '"></span>'; }).join("") + '</div>' : '') +
+            (eps.length > 1 ? '<div class="dots" aria-hidden="true">' + eps.map(function (ep, i) { return '<span class="dot' + (i === eps.length - 1 ? ' on' : '') + '"></span>'; }).join("") + '</div>' : '') +
             // The open episode's guide shows here, under the row.
             '<div class="guide gpanel" hidden></div></div>';
         }
@@ -335,6 +340,8 @@
         });
         app.innerHTML = html;
         document.title = "PS Simpsons";
+        // Open on the newest episode, at the right end of the row.
+        var c = app.querySelector(".carousel"); if (c) { c.scrollLeft = c.scrollWidth; syncCarousel(c); }
         fillWatch();
         restoreHome();
       });
@@ -349,8 +356,10 @@
   function syncCarousel(c) {
     var i = carouselIndex(c), feat = c.closest(".feat");
     feat.querySelectorAll(".dot").forEach(function (d, k) { d.classList.toggle("on", k === i); });
-    var k = document.getElementById("featk"); if (k) k.textContent = i === 0 ? "Newest episode" : "Earlier episodes";
     var open = feat.querySelector(".slide.open"), slides = feat.querySelectorAll(".slide");
+    // The row is as tall as the card showing, so a longer title on another card doesn't leave a gap.
+    if (slides[i]) c.style.height = slides[i].offsetHeight + "px";
+    var k = document.getElementById("featk"); if (k) k.textContent = i >= slides.length - 1 ? "Newest episode" : "Earlier episodes";
     if (open && open !== slides[i]) closeGuide(feat);
   }
   document.addEventListener("scroll", function (e) {
@@ -389,6 +398,16 @@
       fillWatch();
     });
   }
+
+  // The little arrows on an episode's picture move the row one episode left or right.
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".cnav");
+    if (!b) return;
+    e.stopPropagation();
+    var c = b.closest(".carousel"), sl = c.querySelector(".slide");
+    var step = sl.getBoundingClientRect().width + 12, i = carouselIndex(c) + (b.classList.contains("next") ? 1 : -1);
+    c.scrollTo({ left: i * step, behavior: calm ? "auto" : "smooth" });
+  }, true);
 
   // Episode cards on home: the button (or tapping the picture or title) opens that episode's guide under the row.
   document.addEventListener("click", function (e) {
