@@ -368,8 +368,6 @@
     var i = carouselIndex(c), feat = c.closest(".feat");
     feat.querySelectorAll(".dot").forEach(function (d, k) { d.classList.toggle("on", k === i); });
     var open = feat.querySelector(".slide.open"), slides = feat.querySelectorAll(".slide");
-    // The row is as tall as the card showing, so a longer title on another card doesn't leave a gap.
-    if (slides[i]) c.style.height = slides[i].offsetHeight + "px";
     if (open && open !== slides[i]) closeGuide(feat);
   }
   document.addEventListener("scroll", function (e) {

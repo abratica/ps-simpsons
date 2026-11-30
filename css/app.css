@@ -406,10 +406,14 @@ body:has(.install-bar) { padding-bottom: 84px; }
 html.splashing, html.splashing body { overflow: hidden; }
 
 /* Home: a swipeable row of episodes, newest first; the next card peeks in from the right */
-.carousel { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch; border-radius: 18px; transition: height .2s ease; }
+.carousel { display: flex; align-items: stretch; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; border-radius: 18px; }
 .carousel::-webkit-scrollbar { display: none; }
 .slide { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+/* Every card in the row is the same height, so nothing jumps while swiping; the buttons sit at the bottom. */
+.slide.hero { display: flex; flex-direction: column; }
+.slide .hb { flex: 1; display: flex; flex-direction: column; }
+.slide .watchtop { margin-top: auto; }
 .slidepic { position: relative; }
 /* Little arrows on the picture: earlier episode to the left, later to the right */
 .cnav {
