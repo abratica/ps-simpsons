@@ -5,6 +5,7 @@
   var back = document.getElementById("back");
   var indexCache = null;
   var epCache = {};
+  var HIDE_THEMES = true; // Themes section is paused; flip to false to show it again.
 
   function esc(s) {
     return String(s == null ? "" : s)
@@ -239,6 +240,7 @@
       } else if (sec.style === "opening") {
         return; // Shown at the top of the walkthrough only, not repeated in Deep Dive.
       } else if (sec.style === "themes") {
+        if (HIDE_THEMES) return; // Paused for now; the data stays in the episode files.
         // What the episode is about underneath, each with links back to earlier episodes on the same theme.
         body += '<div class="themes">' + sec.items.map(function (it) {
           var also = (it.also || []).map(function (a) {
