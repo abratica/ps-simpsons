@@ -1,0 +1,199 @@
+{
+  "id": "s01e04",
+  "season": 1,
+  "episode": 4,
+  "prodCode": "7G04",
+  "title": "There's No Disgrace Like Home",
+  "airDate": "1990-01-28",
+  "writer": "Al Jean & Mike Reiss",
+  "director": "Gregg Vanzo & Kent Butterworth",
+  "runtime": "23 min",
+  "still": null,
+  "tmdbStill": null,
+  "sections": [
+    {
+      "id": "walkthrough",
+      "title": "Episode Walkthrough",
+      "style": "walkthrough",
+      "items": [
+        { "act": "Act One" },
+        { "scene": "Picnic morning", "text": "Bart and Lisa are fighting in the living room, and Homer breaks it up with a warning: behave today, because they're going to Mr. Burns's company picnic. In the kitchen he admires Marge's gelatin desserts, which Burns once praised, and hopes they'll impress him again.", "src": ["wikisimpsons", "tvtropes"] },
+        { "scene": "The drive over", "text": "The family drives to Burns Manor with everyone holding a dessert in their lap, while Homer begs them to act normal for one afternoon.", "src": ["wikisimpsons"] },
+        { "scene": "At the door", "text": "Burns greets each employee's family at the front door, reading their names off cards. The family ahead of the Simpsons learns the stakes fast: one wisecrack from the son, and Burns has the father fired on the spot.", "src": ["wikisimpsons", "tvtropes", "wiki"] },
+        { "scene": "The picnic", "text": "Out back, Bart and Lisa go straight for the fountain and Homer has to chase them. Maggie goes off to the nursery with the other babies, and the wives invite Marge over for punch, which she drinks a lot of.", "src": ["wikisimpsons", "wiki"] },
+        { "scene": "The sack race", "text": "Smithers announces a father-son sack race, and Burns gets a head start. Bart is about to win it for the Simpsons when Homer has to make sure the boss finishes first.", "src": ["wikisimpsons", "tvtropes"] },
+        { "scene": "Marge's big number", "text": "By now Marge is drunk, and she leads the other women in a sing-along. Homer pulls her away from the punch bowl before Burns gives his toast.", "src": ["wikisimpsons", "wiki"] },
+        { "scene": "Release the hounds", "text": "Burns tells his guests to clear out, because the hounds get released in ten minutes. When he sees a son kiss his father on the cheek, he gives the dad a raise, and Homer tries to get the same reward out of Bart.", "src": ["wikisimpsons", "wsquotes", "wiki"] },
+        { "scene": "The parking lot", "text": "Homer accuses the picnic's 'perfect' family of faking it, then watches them drive off and pictures how different the two families really are. He drives his own family home ashamed.", "src": ["wikisimpsons", "avclub"] },
+        { "act": "Act Two" },
+        { "scene": "Family dinner", "text": "The next night Homer insists they eat at the table like a real family. Bart's grace is lazy, so Homer takes over and uses the prayer to complain about his family, and he decides they might be the worst family in town.", "src": ["wikisimpsons", "snpp", "wsquotes"] },
+        { "scene": "Window shopping", "text": "To prove other families are better, Homer takes everyone on a walking tour, peeking in neighbors' windows. They see one family's perfect dinner and another family's father with a shotgun, and at the last house they peek into turns out to be their own.", "src": ["wikisimpsons", "tvtropes", "wiki"] },
+        { "scene": "Moe's", "text": "Homer heads to Moe's to vent, narrowly avoids two cops looking for a peeping tom, and gets into a fight with Barney. Then a TV ad for Dr. Marvin Monroe's Family Therapy Center promises family bliss or double your money back, and Homer calls the number.", "src": ["wikisimpsons", "tvtropes", "wiki"] },
+        { "act": "Act Three" },
+        { "scene": "The family meeting", "text": "Homer turns off the TV mid-cartoon to announce the therapy appointment. It costs $250, the kids' college fund holds only $85.50, and Homer has an idea for the rest.", "src": ["wikisimpsons", "snpp"] },
+        { "scene": "The pawn shop", "text": "Homer pawns the family TV to cover the bill.", "src": ["wiki", "wikisimpsons", "snpp"] },
+        { "scene": "Monroe's waiting room", "text": "Homer pays in cash, and the family waits with Monroe's other patients, including some familiar faces from the picnic, until the doctor comes out to greet them.", "src": ["wikisimpsons", "snpp", "tvtropes"] },
+        { "scene": "The drawings", "text": "Monroe has each of them draw the source of their unhappiness. Everyone else draws Homer, Homer draws something else entirely, and Monroe names him the problem.", "src": ["wiki", "wikisimpsons"] },
+        { "scene": "Foam mallets", "text": "Monroe tries letting them take out their anger on each other with big padded mallets, and it goes about as well as you'd expect.", "src": ["wiki", "wikisimpsons"] },
+        { "scene": "Shock therapy", "text": "Last resort: Monroe wires each family member's chair so they can shock anyone who hurts them emotionally. It turns into an all-out war that drains the power for the whole town.", "src": ["wiki", "wikisimpsons", "tvtropes"] },
+        { "scene": "Double your money back", "text": "Monroe throws them out, and Homer reminds him of his guarantee. Monroe pays them $500 to go away quietly, and the family heads off to buy a new TV.", "src": ["wiki", "wikisimpsons"] }
+      ]
+    },
+    {
+      "id": "opening",
+      "title": "Opening",
+      "style": "opening",
+      "items": [
+        { "tag": "Chalkboard", "text": "I will not burp in class", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Couch gag", "text": "The family rushes in and squeezes onto the couch, and Homer gets popped off the end and lands on the floor with a \"D'oh!\"", "src": ["wiki", "wikisimpsons"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "plot",
+      "title": "Plot",
+      "style": "prose",
+      "items": [
+        { "text": "Homer is dreading Mr. Burns's company picnic, where the boss sizes up his employees' families, and he begs his own to behave. It goes wrong almost at once. Burns fires a man over his son's wisecrack at the front door, Bart and Lisa run wild in the fountain, and Marge, who says she isn't much of a drinker, gets drunk on spiked punch and leads the wives in a sing-along. Homer watches a polished, well-mannered family win Burns's approval and wonders why his own can't be like that.", "src": ["wiki", "wikisimpsons", "tvtropes"] },
+        { "text": "At home, Homer decides they might be the worst family in town. He takes everyone on a tour of the neighborhood to peek through windows at other families, which ends with a homeowner chasing them off with a shotgun. Fed up, he goes to Moe's, where a TV ad for Dr. Marvin Monroe's Family Therapy Center promises \"family bliss or double your money back.\"", "src": ["wiki", "wikisimpsons", "snpp"] },
+        { "text": "The sessions cost $250, and the college fund has $85.50 in it, so Homer pawns the TV. At the center, Monroe has the family draw what makes them unhappy, and everyone but Homer draws Homer. A round with padded mallets ends with Bart whacking Monroe in the knee.", "src": ["wiki", "wikisimpsons"] },
+        { "text": "Finally Monroe hooks the family up to an aversion-therapy machine that lets each of them shock the others. They zap each other so relentlessly that the lights dim all over Springfield, to Burns's delight at the plant. Monroe pulls the plug and throws them out, but Homer holds him to his guarantee. Monroe pays them $500, double the fee, and the family goes to buy a new TV.", "src": ["wiki", "wikisimpsons", "snpp"] }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes",
+      "style": "quotes",
+      "items": [
+        { "beat": 4, "context": "Marge tastes the punch", "lines": [{ "who": "Marge", "text": "I don't want to alarm anyone, but I think there's a li'l al-key-hol in this punch." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 7, "context": "Burns watches a son kiss his father", "lines": [{ "who": "Mr. Burns", "text": "Awww... That's the kind of family unity I like to see." }], "src": ["wsquotes", "wikisimpsons"], "confirmed": false },
+        { "beat": 7, "context": "Homer tries to buy a kiss", "lines": [{ "who": "Homer", "text": "Bart, please. Five bucks for a kiss." }, { "who": "Bart", "text": "Kiss you? But, Dad, I'm your kid!" }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 9, "context": "Homer sums up the family", "lines": [{ "who": "Homer", "text": "I'm sorry, Marge, but sometimes I think we're the worst family in town." }, { "who": "Marge", "text": "Well, maybe we should move to a larger community." }, { "who": "Homer", "text": "D'oh!" }], "src": ["wsquotes", "snpp"], "confirmed": false },
+        { "beat": 10, "context": "Peeking in on a perfect dinner", "lines": [{ "who": "Homer", "text": "Look at that, kids! No fighting, no yelling." }, { "who": "Bart", "text": "No belching." }, { "who": "Lisa", "text": "That dad has a shirt on!" }, { "who": "Marge", "text": "Look, napkins!" }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 10, "context": "Bart's verdict on the perfect family", "lines": [{ "who": "Bart", "text": "These people are obviously freaks." }], "src": ["wsquotes", "snpp"], "confirmed": true },
+        { "beat": 11, "context": "Homer sees the Monroe ad at Moe's", "lines": [{ "who": "Homer", "text": "When will I learn? The answers to life's problems aren't at the bottom of a bottle, they're on TV!" }], "src": ["wsquotes"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "jokes",
+      "title": "Best Jokes",
+      "style": "jokes",
+      "items": [
+        { "beat": 3, "title": "Burns's cue cards", "text": "Burns greets each family at the door off cue cards, and his card for Bart reads \"Brat.\" Homer's advice to his son is not to correct the man. The family ahead of them isn't so lucky: the son mentions he's missing ball practice, and Burns fires the dad on the spot.", "src": ["tvtropes", "wikisimpsons"], "confirmed": false },
+        { "beat": 4, "title": "A li'l al-key-hol", "text": "Marge insists she isn't much of a drinker, but the wives keep the punch coming while the babies are parked in the nursery. By the time she notices there's alcohol in it, she's well past tipsy.", "src": ["tvtropes", "wsquotes", "wiki"], "confirmed": true },
+        { "beat": 5, "title": "The rigged sack race", "text": "Burns gets a head start in the father-son sack race, and Bart is still about to beat him. So Homer tackles his own son to make sure the boss wins.", "src": ["wikisimpsons", "tvtropes"], "confirmed": false },
+        { "beat": 6, "title": "Marge leads the sing-along", "text": "A drunk Marge rounds up the other wives for a song-and-dance number to the Dean Martin hit \"Hey, Brother, Pour the Wine,\" and Homer has to drag her away from the punch before Burns's toast.", "src": ["wikisimpsons", "wiki", "wsrefs"], "confirmed": true },
+        { "beat": 7, "title": "Five bucks for a kiss", "text": "Burns announces the hounds will be released in ten minutes, then spots a boy kissing his father on the cheek and has Smithers get the man's name for a raise. Homer offers Bart five dollars to do the same, and when the kiss finally happens, Burns couldn't care less.", "src": ["wikisimpsons", "wsquotes", "wiki", "tvtropes"], "confirmed": true },
+        { "beat": 8, "title": "Heaven and hell", "text": "As the perfect family drives away, Homer imagines them rising into heaven like angels, while his own family turns into little devils dragging him down to hell.", "src": ["wikisimpsons", "avclub"], "confirmed": true },
+        { "beat": 10, "title": "The window tour", "text": "Homer leads the family from window to window like a field trip. One family eats quietly with napkins and the dad in a shirt, which Bart decides makes them freaks. Another dad grabs a shotgun. At the last house, Homer tramples the flowerbed and peeks in before he and Bart realize it's their own home.", "src": ["wikisimpsons", "tvtropes", "wsquotes", "wiki"], "confirmed": true },
+        { "beat": 11, "title": "Wieners in his pocket", "text": "Two cops, Eddie and Lou, come into Moe's looking for a peeping tom, and their dog goes straight for Homer. He says it's just the wieners in his pocket, and they leave.", "src": ["tvtropes", "wikisimpsons"], "confirmed": false },
+        { "beat": 11, "title": "Fighting Barney", "text": "Barney tells Homer nobody can control their kids, Homer punches him for insulting the family, and Barney knocks him flat.", "src": ["wikisimpsons", "tvtropes"], "confirmed": false },
+        { "beat": 12, "title": "The college fund", "text": "Therapy costs $250. The kids' college fund comes to $85.50, so Homer's solution is to pawn the TV, the family's prized possession.", "src": ["wikisimpsons", "wiki"], "confirmed": true },
+        { "beat": 15, "title": "Everybody draws Homer", "text": "Asked to draw the source of their unhappiness, Marge, Bart and Lisa all draw Homer. Homer draws an airplane. Monroe pegs him as a stern authority figure, and Homer goes after Bart with a lamp.", "src": ["wiki", "wikisimpsons", "snpp"], "confirmed": true },
+        { "beat": 16, "title": "Foam mallets", "text": "Monroe hands out giant padded mallets so the family can vent safely. Bart takes the padding off his and whacks Monroe in the knee.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "beat": 17, "title": "Shock therapy", "text": "The rule is to shock someone only when they hurt you emotionally. Bart shocks Lisa and says his finger slipped, Lisa says hers slipped too, and within seconds everyone is zapping everyone, Maggie included. The lights dim all over Springfield, and Burns is thrilled by the power drain.", "src": ["wiki", "wikisimpsons", "tvtropes"], "confirmed": true },
+        { "beat": 18, "title": "Double your money back", "text": "Monroe wants them gone, but Homer holds him to \"family bliss or double your money back.\" Monroe pays $500 on the condition they keep quiet, and the family walks out ahead on the whole deal.", "src": ["wiki", "wikisimpsons", "snpp"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "eggs",
+      "title": "Easter Eggs",
+      "style": "items",
+      "note": "Times marked ~ are approximate.",
+      "items": [
+        { "title": "The title", "tag": "Reference", "time": null, "text": "The title twists \"There's no place like home,\" the line from the 1823 song \"Home! Sweet Home!\" that Dorothy made famous in The Wizard of Oz.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "Poachers will be shot", "beat": 3, "tag": "Sight gag", "time": null, "text": "The sign outside Burns Manor reads \"Poachers will be shot.\" It fits right in with the plant's \"Visitors will be shot\" sign from Episode 3.", "src": ["snpp"], "confirmed": false },
+        { "title": "Burns Manor is Xanadu", "beat": 3, "tag": "Reference", "time": null, "text": "Burns's mansion is modeled on Charles Foster Kane's estate in Citizen Kane.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "Stately Burns Manor", "beat": 3, "tag": "Reference", "time": null, "text": "Calling it \"stately Burns Manor\" borrows from the 1960s Batman TV series, whose narrator always introduced Bruce Wayne's home as \"stately Wayne Manor.\"", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "Cooling-tower desserts", "beat": 4, "tag": "Sight gag", "time": null, "text": "The picnic cakes and one of the gelatin desserts are shaped like the plant's cooling towers. Look for Maggie peeking out from behind the gelatin, looking like a pink blob is swallowing her.", "src": ["snpp"], "confirmed": false },
+        { "title": "Hey, Brother, Pour the Wine", "beat": 6, "tag": "Reference", "time": null, "text": "Marge's party number is \"Hey, Brother, Pour the Wine,\" a song Dean Martin made popular, and a fittingly boozy choice for a woman who just discovered the punch was spiked.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "One of us", "beat": 10, "tag": "Reference", "time": null, "text": "\"These people are obviously freaks\" and the repeated \"one of us\" point to Freaks, the 1932 horror film whose circus performers chant \"one of us\" as they welcome an outsider into their group.", "src": ["wiki", "wsrefs", "snpp"], "confirmed": true },
+        { "title": "Scratchy's cleaver", "beat": 12, "tag": "Sight gag", "time": null, "text": "When Homer switches off the TV for the family meeting, Scratchy is holding a meat cleaver over his head, and we never see what Itchy does next. It's Itchy & Scratchy's first appearance in the series, after showing up in the Tracey Ullman shorts.", "src": ["snpp", "wiki"], "confirmed": true },
+        { "title": "You break, you buy", "beat": 13, "tag": "Sight gag", "time": null, "text": "The pawn shop is covered in signs: \"Pawn shop\" in the window, \"Open\" and \"Abierto\" on the door, and a shelf sign that reads \"You break, you buy!\"", "src": ["snpp"], "confirmed": false },
+        { "title": "The waiting room", "beat": 14, "tag": "Sight gag", "time": null, "text": "Monroe's waiting room has a family in matching \"I'm with stupid\" T-shirts and the picnic's perfect family, who turn out to be his patients too. Their Homer lookalike even repeats Homer's \"frosty chocolate milkshakes\" line.", "src": ["snpp", "tvtropes"], "confirmed": false },
+        { "title": "Monroe's walls", "beat": 14, "tag": "Sight gag", "time": null, "text": "Monroe's office walls have a sign that seems to read \"Existential despair!\" (only part of it shows), another with \"Stress\" and a big question mark, and two diplomas where only the word \"Diploma\" is readable.", "src": ["snpp"], "confirmed": false },
+        { "title": "The Air Force Song", "beat": 15, "tag": "In-joke", "time": null, "text": "While everyone else draws him, Homer hums the \"Air Force Song\" as he draws his airplane, completely missing the point of the exercise.", "src": ["snpp"], "confirmed": false },
+        { "title": "A Clockwork Orange", "beat": 17, "tag": "Reference", "time": null, "text": "The shock chairs parody A Clockwork Orange, where the state \"cures\" a violent young man with aversion therapy. Here the therapy just makes everyone more violent.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "Maggie's buttons", "beat": 17, "tag": "Sight gag", "time": null, "text": "During the shock session, look at Maggie: she's smiling behind her pacifier while pressing every button she has. And when Homer announces the new TV at the end, her ears wiggle.", "src": ["snpp"], "confirmed": false },
+        { "title": "Release the hounds", "beat": 7, "tag": "Running gag", "time": null, "text": "Burns threatening to release the hounds starts here, as his way of ending the picnic. It becomes one of his signature lines.", "src": ["wiki", "tvtropes"], "confirmed": true },
+        { "title": "Color-changing guests", "beat": 4, "tag": "Goof", "time": null, "text": "At the picnic, some of the guests change color while they clap.", "src": ["snpp"], "confirmed": false },
+        { "title": "Here's five you haven't met", "beat": 11, "tag": "Goof", "time": null, "text": "Homer threatens Barney with \"five\" fingers, but like every Simpsons character he has only four.", "src": ["snpp"], "confirmed": false },
+        { "title": "Marge's silent line", "beat": 4, "tag": "Goof", "time": "~06:20", "text": "When a drunk Marge talks to Homer at the picnic, her lips don't move.", "src": ["moviemistakes"], "confirmed": false },
+        { "title": "Marshmallow count", "beat": 1, "tag": "Goof", "time": "~02:00", "text": "The number of marshmallows in the gelatin dessert changes between shots.", "src": ["moviemistakes"], "confirmed": false },
+        { "title": "Silver pennies", "beat": 12, "tag": "Goof", "time": null, "text": "Marge counts the college fund one cent at a time, but the coins she's counting are silver.", "src": ["snpp"], "confirmed": false },
+        { "title": "Pawn shop lettering", "beat": 13, "tag": "Goof", "time": "~14:20", "text": "The pawn shop's window lettering changes from black to dark brown between shots.", "src": ["moviemistakes"], "confirmed": false },
+        { "title": "Monroe's vanishing hands", "beat": 17, "tag": "Goof", "time": "~19:00", "text": "During the shock therapy, Monroe's hands are up at his head in one shot and gone in the next.", "src": ["moviemistakes"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "moment",
+      "title": "At the Time",
+      "style": "items",
+      "items": [
+        { "tag": "TV in 1990", "text": "It aired Sunday, Jan. 28, 1990, the same night as Super Bowl XXIV on CBS, where the 49ers beat the Broncos.", "src": ["wiki", "us1990"], "confirmed": true },
+        { "tag": "TV in 1990", "text": "Even against the Super Bowl, it drew an 11.2 Nielsen rating, about 10.3 million households, and finished 45th for the week. That made it Fox's second-highest show that week, behind Married... with Children. Estimates put the audience around 20 million viewers.", "src": ["wiki", "season1"], "confirmed": true },
+        { "tag": "TV in 1990", "text": "This first season became the first Fox series ever to finish in a season's top 30.", "src": ["season1"], "confirmed": false },
+        { "tag": "The news", "text": "It was a heavy week. D.C. Mayor Marion Barry had been arrested in an FBI drug sting on Jan. 18, and Avianca Flight 52 crashed on Long Island on Jan. 25, killing 73.", "src": ["us1990"], "confirmed": false },
+        { "tag": "The news", "text": "Days after the episode aired, the trial of Exxon Valdez captain Joseph Hazelwood opened in Anchorage (Jan. 29), and on Jan. 31 President George H. W. Bush gave his first State of the Union and the first McDonald's in Moscow opened its doors.", "src": ["us1990"], "confirmed": false },
+        { "tag": "Worth discussing", "text": "Our own connection, not a sourced claim: an episode about a family trying to look perfect for the boss went up against the biggest TV night of the year, and still pulled one of Fox's best numbers that week.", "src": ["wiki"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "writers",
+      "title": "Writers' Room",
+      "style": "items",
+      "items": [
+        { "tag": "The writers", "text": "Al Jean and Mike Reiss wrote it as a team, and Gregg Vanzo and Kent Butterworth directed.", "src": ["wiki", "wikisimpsons"], "confirmed": false },
+        { "tag": "Early days", "text": "It was one of the first episodes produced, and it shows. Lisa is a bratty troublemaker like she was in the Tracey Ullman shorts, Marge is the one who gets drunk and embarrasses the family, and Homer is the voice of reason worried about appearances, roles the show would soon flip.", "src": ["wiki", "wikisimpsons", "tvtropes"], "confirmed": true },
+        { "tag": "Mr. Burns", "text": "In the first draft Burns was called \"Mr. Meanie.\" He was partly modeled on Ronald Reagan early on, an idea the show later dropped, but it left one gag behind: Burns greeting guests off index cards comes from Reagan's reported habit of doing the same at his parties.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "The shock scene", "text": "The shock-therapy finale was inspired by Laurel and Hardy's pie fights, just played meaner. The sequence got rearranged in editing, and those early cuts went over so well they were kept.", "src": ["wiki", "wikisimpsons"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "commentary",
+      "title": "Commentary Notes",
+      "style": "items",
+      "note": "Stories from the DVD commentary, as retold in interviews and articles.",
+      "items": [
+        { "tag": "On the track", "text": "Matt Groening, Al Jean and Mike Reiss. It's on The Complete First Season DVD (2001).", "src": ["wiki", "wikisimpsons"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "firsts",
+      "title": "Firsts & Guest Voices",
+      "style": "items",
+      "items": [
+        { "tag": "Debuts", "text": "Dr. Marvin Monroe and the cops Eddie and Lou make their first appearances, and Itchy & Scratchy show up in the series for the first time, after appearing in the Tracey Ullman shorts.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Firsts", "text": "First time Burns threatens to release the hounds, first time he asks Smithers who Homer is, and the first of Homer's \"Mmm, (food)\" moments.", "src": ["wiki", "tvtropes"], "confirmed": false },
+        { "tag": "Lasts", "text": "The last proper use of the \"frosty chocolate milkshakes\" line, here coming from the Homer lookalike in Monroe's waiting room.", "src": ["tvtropes"], "confirmed": false },
+        { "tag": "Early versions", "text": "Smithers is yellow for the first time, after being colored Black in Episode 3. Lou, meanwhile, was animated yellow by mistake; he's Black from then on. Lou is named after former baseball player Lou Whitaker.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Voices", "text": "No big guest stars. Harry Shearer voices Burns, Smithers and Dr. Monroe, Hank Azaria does Moe and Lou, and Maggie Roswell and Pamela Hayden fill in smaller parts.", "src": ["wiki"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "reception",
+      "title": "Reception & Legacy",
+      "style": "items",
+      "items": [
+        { "tag": "Critics", "text": "Reviews are mixed. The authors of an early unofficial guide found it strange to see Homer pawn the TV to save the family, a stance that later seasons would give Marge, but they liked the swipe at family counseling and the shock-therapy set piece.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Critics", "text": "Colin Jacobson of DVD Movie Guide called it his least favorite episode of Season 1, saying this isn't the family we know and love. David B. Grelck gave it 2 out of 5.", "src": ["wiki", "wikisimpsons"], "confirmed": false },
+        { "tag": "Critics", "text": "Nathan Rabin of The A.V. Club was kinder in 2010, giving it an A- and praising its emotional core, the heaven-and-hell fantasy, and an ending that's sweet without getting sappy.", "src": ["avclub"], "confirmed": false },
+        { "tag": "In the UK", "text": "It was the first Simpsons episode the BBC ever aired, on Saturday, Nov. 23, 1996, and about five million people watched.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Other media", "text": "The shock-therapy scene plays as the in-flight movie in Die Hard 2 (1990), on the plane carrying Holly McClane. Space Ghost Coast to Coast later had Space Ghost and Zorak watch the episode's opening.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "tag": "Around the world", "text": "Its foreign titles include \"Eine ganz normale Familie\" (A completely normal family) in German, \"Simpsonothérapie\" in France and \"Una familia modelo\" (A model family) in Latin America.", "src": ["wikisimpsons"], "confirmed": false },
+        { "tag": "Home video", "text": "In the US it was on The Best of The Simpsons, Vol. 1 VHS in 1997, then The Complete First Season DVD (Sept. 25, 2001), and went digital on Dec. 20, 2010.", "src": ["wiki"], "confirmed": false }
+      ]
+    }
+  ],
+  "sources": {
+    "wiki": { "title": "Wikipedia: There's No Disgrace Like Home", "url": "https://en.wikipedia.org/wiki/There%27s_No_Disgrace_Like_Home" },
+    "season1": { "title": "Wikipedia: The Simpsons season 1", "url": "https://en.wikipedia.org/wiki/The_Simpsons_season_1" },
+    "snpp": { "title": "The Simpsons Archive (SNPP): 7G04 episode capsule", "url": "https://simpsonsarchive.com/episodes/7G04.txt" },
+    "wikisimpsons": { "title": "Wikisimpsons: There's No Disgrace Like Home", "url": "https://simpsonswiki.com/wiki/7G04" },
+    "wsquotes": { "title": "Wikisimpsons: There's No Disgrace Like Home/Quotes", "url": "https://simpsonswiki.com/wiki/There%27s_No_Disgrace_Like_Home/Quotes" },
+    "wsrefs": { "title": "Wikisimpsons: References", "url": "https://simpsonswiki.com/wiki/There%27s_No_Disgrace_Like_Home/References" },
+    "tvtropes": { "title": "TV Tropes: episode recap", "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheSimpsonsS1E4TheresNoDisgraceLikeHome" },
+    "moviemistakes": { "title": "MovieMistakes: There's No Disgrace Like Home", "url": "https://moviemistakes.com/tv3501/episode3885" },
+    "avclub": { "title": "The A.V. Club: There's No Disgrace Like Home (Nathan Rabin, 2010)", "url": "https://avclub.com/the-simpsons-classic-theres-no-disgrace-like-home-1798165333" },
+    "us1990": { "title": "Wikipedia: 1990 in the United States", "url": "https://en.wikipedia.org/wiki/1990_in_the_United_States" }
+  }
+}
