@@ -1,0 +1,229 @@
+{
+  "id": "s01e05",
+  "season": 1,
+  "episode": 5,
+  "prodCode": "7G05",
+  "title": "Bart the General",
+  "airDate": "1990-02-04",
+  "writer": "John Swartzwelder",
+  "director": "David Silverman",
+  "runtime": "23 min",
+  "still": null,
+  "tmdbStill": null,
+  "sections": [
+    {
+      "id": "walkthrough",
+      "title": "Episode Walkthrough",
+      "style": "walkthrough",
+      "items": [
+        { "act": "Act One" },
+        { "scene": "Cupcake morning", "text": "Lisa is baking chocolate cupcakes for her teacher, Miss Hoover, while Homer and Bart try to get their hands on them and decide she's just sucking up. The box of cupcakes is what sets off the whole war.", "src": ["wikisimpsons", "snpp"] },
+        { "scene": "The bus", "text": "On the school bus, Bart and Lisa trade insults until Bart apologizes and lays on the flattery to earn a cupcake. Lisa pays him back with a sneaky revenge treat.", "src": ["snpp", "wsquotes", "wikisimpsons"] },
+        { "scene": "The cupcake heist", "text": "In the schoolyard, one of Nelson Muntz's sidekicks grabs the box, takes a bite out of every cupcake and stomps it. Bart charges in to defend his sister, and a wild swing gives Nelson a bloody nose, which makes Bart the school bully's new target.", "src": ["wikisimpsons", "snpp", "wiki"] },
+        { "scene": "After school, son", "text": "Principal Skinner breaks things up and shoos everyone inside, brushing off Bart's protests. Nelson promises to get Bart after school.", "src": ["snpp", "wikisimpsons"] },
+        { "scene": "Waiting for doom", "text": "All day Bart dreads the fight. In class he daydreams about Nelson; at lunch the other kids treat him like a hero, but he's mostly afraid for his life, and Nelson's crew sets the showdown for 3:15 at the flagpole.", "src": ["snpp", "wikisimpsons"] },
+        { "scene": "Bart's funeral", "text": "Back in class, Bart pictures his own funeral, with his family and classmates gathered around the casket and Nelson getting in one last shot. It's the worst case he's walking into.", "src": ["wikisimpsons", "snpp", "tvtropes", "avclub"] },
+        { "scene": "The flagpole", "text": "After school, Nelson pummels Bart and stuffs him into a trash can, and the can rolls him all the way home.", "src": ["wikisimpsons", "snpp", "wiki"] },
+        { "act": "Act Two" },
+        { "scene": "Two kinds of advice", "text": "Bart hides in the bathroom to cry. Marge wants him to talk it out or tell the principal, but Homer says tattling breaks the code of the schoolyard and teaches him to fight dirty instead.", "src": ["wikisimpsons", "snpp", "wiki", "tvtropes"] },
+        { "scene": "Round two", "text": "The next day Bart tries Homer's dirty tricks at the flagpole. They only make Nelson madder, and Bart gets beaten and rolled home in a trash can again.", "src": ["wikisimpsons", "snpp", "wiki"] },
+        { "scene": "The retirement home", "text": "Lisa sends Bart to Grampa, whom she calls the toughest Simpson alive. Bart finds him at the Springfield Retirement Home, busy writing an angry letter, and Grampa decides to take him to a real expert.", "src": ["snpp", "wikisimpsons", "wsrefs"] },
+        { "scene": "Herman's Military Antiques", "text": "Grampa brings Bart to Herman, the one-armed owner of an army surplus store. Herman tells Bart he needs a small army and a formal declaration of war, and when Bart worries Herman is nuts, Grampa decides that's exactly why they can't lose.", "src": ["wiki", "wikisimpsons", "snpp", "tvtropes"] },
+        { "act": "Act Three" },
+        { "scene": "Raising an army", "text": "A note goes around class inviting anyone fed up with Nelson to Bart's treehouse. Bart shows up beaten up and rallies nearly all of Nelson's other victims to his side.", "src": ["wikisimpsons", "wiki", "snpp"] },
+        { "scene": "Boot camp", "text": "Bart plays drill sergeant in a training montage, putting his recruits through marching, obstacle courses and water-balloon drills.", "src": ["wikisimpsons", "snpp", "tvtropes"] },
+        { "scene": "The slap", "text": "When one frightened recruit falters, Bart slaps him for cowardice. Grampa slaps Bart right back and makes him apologize.", "src": ["snpp", "wsquotes", "tvtropes"] },
+        { "scene": "The war room", "text": "Back at the treehouse, Bart, Lisa, Herman and Grampa finalize the battle plan on a model of Springfield: hit Nelson with a saturation water-balloon attack as he leaves the Kwik-E-Mart.", "src": ["wikisimpsons", "snpp"] },
+        { "scene": "The ambush", "text": "Milhouse reports where Nelson is, and the army springs the trap. Bart's troops pelt Nelson and his sidekicks with water balloons until the sidekicks surrender and Nelson is captured.", "src": ["wikisimpsons", "snpp", "wiki"] },
+        { "scene": "Victory parade", "text": "Bart wheels a tied-up Nelson home in a wagon while the kids celebrate. But Nelson points out that Bart will have to untie him eventually, and then he'll get his revenge.", "src": ["wikisimpsons", "snpp", "tvtropes"] },
+        { "scene": "The armistice", "text": "Herman produces a peace treaty that lets Nelson keep his title but takes away his power, and Bart and Nelson sign it. Marge serves cupcakes to everyone.", "src": ["wiki", "wikisimpsons", "snpp"] },
+        { "scene": "A word about war", "text": "In a closing message from a library, Bart tells viewers that war is no fun and nobody really wins, and that the good wars are few and far between.", "src": ["wiki", "wikisimpsons", "snpp"] }
+      ]
+    },
+    {
+      "id": "opening",
+      "title": "Opening",
+      "style": "opening",
+      "items": [
+        { "tag": "Intro", "text": "Shortened opening: no chalkboard or couch gag this week. The episode ran long, so the intro cuts straight to a shot of the Simpson house.", "src": ["wiki", "wikisimpsons", "snpp"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "plot",
+      "title": "Plot",
+      "style": "prose",
+      "items": [
+        { "text": "Lisa bakes cupcakes for Miss Hoover, and on the way into school one of Nelson Muntz's sidekicks steals the box and ruins them. Bart jumps in to defend his sister and accidentally bloodies Nelson's nose. Nelson, the school bully, vows to get him after school, and Bart spends the day imagining his own funeral before Nelson beats him up at the flagpole and sends him home in a trash can.", "src": ["wiki", "wikisimpsons", "snpp"] },
+        { "text": "At home, Marge tells Bart to reason with Nelson, while Homer says tattling is against the code of the schoolyard and teaches him to fight dirty. Bart tries it the next day and gets beaten again. On Lisa's advice he turns to Grampa, who takes him to Herman, a one-armed army surplus dealer with a lot of ideas about warfare.", "src": ["wiki", "wikisimpsons", "snpp"] },
+        { "text": "Herman tells Bart to raise an army and declare war. Bart recruits nearly every kid Nelson has ever picked on, drills them at his treehouse, and with Herman, Grampa and Lisa plans an ambush. The kids catch Nelson and his sidekicks in a storm of water balloons, the sidekicks surrender, and Nelson is captured.", "src": ["wiki", "wikisimpsons", "snpp"] },
+        { "text": "Nelson warns that Bart will have to untie him someday, so Herman draws up an armistice: Nelson keeps his title as a figurehead of menace but gives up any real power, and agrees to recognize Bart's right to exist. Everyone eats Marge's cupcakes, and Bart closes the show by telling viewers that war is neither glamorous nor fun.", "src": ["wiki", "snpp", "wsquotes"] }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes",
+      "style": "quotes",
+      "items": [
+        { "context": "Homer on Lisa and her teacher", "lines": [{ "who": "Homer", "text": "Bart, you're saying butt-kisser like it's a bad thing!" }], "src": ["snpp"], "confirmed": false },
+        { "beat": 2, "context": "Lisa won't hand over a cupcake", "lines": [{ "who": "Bart", "text": "You sniveling toad! You little egg-sucker!" }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 2, "context": "Lisa gives Bart his cupcake", "lines": [{ "who": "Lisa", "text": "Open your mouth and close your eyes, and you will get a big surprise." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 3, "context": "Nelson sees his nose bleeding", "lines": [{ "who": "Nelson", "text": "You made me bleed my own blood." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 4, "context": "Skinner breaks it up", "lines": [{ "who": "Principal Skinner", "text": "...he'll get you after school, son." }], "src": ["wsquotes", "snpp"], "confirmed": true },
+        { "beat": 5, "context": "Nelson's sidekick sets the time", "lines": [{ "who": "Nelson's sidekick", "text": "He has four other beatings scheduled this afternoon." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 8, "context": "Marge says to tell the principal", "lines": [{ "who": "Homer", "text": "What? And violate the code of the schoolyard? I'd rather Bart die!" }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 8, "context": "Homer's dirty-fighting lesson", "lines": [{ "who": "Homer", "text": "And if you get the chance, get him right in the family jewels." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 10, "context": "Grampa's letter", "lines": [{ "who": "Grampa", "text": "I am disgusted with the way old people are depicted on television." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 11, "context": "Bart asks about Herman's arm", "lines": [{ "who": "Herman", "text": "Next time your teacher tells you to keep your arm inside the bus window, you do it!" }], "src": ["snpp"], "confirmed": false },
+        { "beat": 11, "context": "Sizing up Bart's forces", "lines": [{ "who": "Herman", "text": "How many men do you have?" }, { "who": "Bart", "text": "None." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 11, "context": "Herman at the map", "lines": [{ "who": "Herman", "text": "The key to Springfield has always been Elm Street. The Greeks knew it. The Carthaginians knew it. Now you know it." }], "src": ["wsquotes", "snpp"], "confirmed": true },
+        { "beat": 12, "context": "Bart rallies the troops", "lines": [{ "who": "Bart", "text": "I promise you victory! I promise you good times!" }], "src": ["snpp"], "confirmed": false },
+        { "beat": 14, "context": "Grampa after Bart slaps a recruit", "lines": [{ "who": "Grampa", "text": "But for some reason, you can't slap them." }], "src": ["wsquotes"], "confirmed": false },
+        { "context": "Herman sizes up the enemy", "lines": [{ "who": "Herman", "text": "It can't fail against a ten-year-old!" }], "src": ["snpp"], "confirmed": false },
+        { "beat": 16, "context": "Nelson calls Bart's bluff", "lines": [{ "who": "Nelson", "text": "Oh yeah? You and what army?" }, { "who": "Bart", "text": "This one." }], "src": ["snpp", "tvtropes"], "confirmed": true },
+        { "beat": 18, "context": "Marge brings out the cupcakes", "lines": [{ "who": "Marge", "text": "Are you boys through playing war?" }], "src": ["snpp"], "confirmed": false },
+        { "beat": 19, "context": "Bart's closing message", "lines": [{ "who": "Bart", "text": "Contrary to what you've just seen, war is neither glamorous nor fun." }], "src": ["wsquotes", "snpp"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "jokes",
+      "title": "Best Jokes",
+      "style": "jokes",
+      "items": [
+        { "beat": 2, "title": "The surprise cupcake", "text": "Bart calls Lisa a sniveling toad and an egg-sucker when she won't share, then switches to apologies and flattery to earn a cupcake. Lisa tells him to open his mouth and close his eyes, and shoves in a cupcake that had fallen on the floor.", "src": ["snpp", "wsquotes", "wikisimpsons"], "confirmed": true },
+        { "beat": 3, "title": "Arm's length", "text": "Nelson's sidekick bites into every cupcake and stomps the box. Bart charges, Nelson holds him off at arm's length, and Bart's blind swing connects with Nelson's nose. Nelson assumes the blood is someone else's until he realizes he's bleeding his own blood, while Bart insists it was an accident.", "src": ["snpp", "tvtropes", "wikisimpsons", "wsquotes"], "confirmed": true },
+        { "beat": 5, "title": "A busy schedule", "text": "Bart daydreams that a giant Nelson swallows him whole. At lunch Lisa hails him as \"the bully-killer,\" and Nelson's sidekicks set the fight for 3:15 at the flagpole, telling him to be prompt because Nelson has four other beatings scheduled that afternoon.", "src": ["snpp", "tvtropes", "wsquotes"], "confirmed": true },
+        { "beat": 6, "title": "Bart's funeral", "text": "In Bart's imagined funeral, his corpse has X's for eyes. Otto and Skinner speak over the casket, Otto pops his Walkman back on after paying his respects, and Milhouse and Homer are pleased about the day off until Marge sets Homer straight. Lisa leaves a cupcake on her brother, and Nelson swipes it and punches the body one last time.", "src": ["snpp", "tvtropes", "avclub"], "confirmed": true },
+        { "beat": 7, "title": "Put 'em up", "text": "Nelson tells Bart to put 'em up, so Bart literally raises his hands, and Nelson punches him over and over. Then Nelson's gang stuffs him in a trash can and rolls him home.", "src": ["tvtropes", "wikisimpsons", "snpp"], "confirmed": true },
+        { "beat": 8, "title": "The hair dryer", "text": "Homer tenderly wipes away Bart's tears, then dries the rest of his face with a hair dryer. It's the first time Bart has cried on the show.", "src": ["snpp", "avclub", "fandom"], "confirmed": true },
+        { "beat": 8, "title": "The code of the schoolyard", "text": "Marge wants Bart to tell the principal, but Homer says that would violate the code of the schoolyard and he'd rather Bart die. He lists the code's rules (girls have cooties is one of them), then ignores Marge's talk-it-out advice and coaches Bart on a punching bag: throw mud, hit low, and go for the family jewels.", "src": ["snpp", "wsquotes", "tvtropes", "avclub"], "confirmed": true },
+        { "beat": 9, "title": "Homer's advice, live", "text": "At the flagpole, Bart throws mud in Nelson's eye and tries the low kick, but Nelson just holds him off with one hand. Homer's advice floats onscreen as a little figure who winces while Bart gets beaten offscreen.", "src": ["tvtropes", "snpp", "wikisimpsons"], "confirmed": false },
+        { "beat": 10, "title": "Grampa's letter", "text": "Grampa pounds out an outraged letter on an old typewriter about how TV depicts old people, and lists three words he never wants to hear on TV again: \"bra,\" \"horny\" and \"family jewels.\" Then Jasper takes his newspaper, and Grampa loses the tug-of-war.", "src": ["snpp", "tvtropes", "avclub", "fandom"], "confirmed": true },
+        { "beat": 11, "title": "Let me in, you idiot", "text": "The password at Herman's Military Antiques is \"Let me in, you idiot!\" When Bart asks about the missing arm, Herman tells him to keep his arm inside the bus window next time his teacher says so.", "src": ["snpp", "fandom"], "confirmed": true },
+        { "beat": 11, "title": "Crazy enough to win", "text": "Bart thinks Herman is nuts. Grampa points out that Patton was a little crazy too, and since Herman is completely out of his mind, they can't fail.", "src": ["tvtropes", "snpp"], "confirmed": true },
+        { "beat": 13, "title": "Boot camp", "text": "The training montage goes all in: swing rings, monkey bars, a stream crossing, marching through mud, a lesson in water-balloon munitions, a dog-barking drill and bayonet practice on a stuffed bag.", "src": ["snpp", "wikisimpsons"], "confirmed": false },
+        { "beat": 14, "title": "You can't slap them", "text": "Bart slaps a scared recruit for being a disgrace, Patton-style. Grampa slaps Bart and makes him apologize, explaining that you can send soldiers off to die, but for some reason you can't slap them.", "src": ["snpp", "wsquotes", "tvtropes", "wsrefs"], "confirmed": true },
+        { "beat": 15, "title": "Saltshaker strategy", "text": "Herman and Bart plot the attack on a scale model of Springfield using saltshakers. The plan: wait for Nelson to leave the Kwik-E-Mart with a Squishee, then hit him with a saturation water-balloon bombing and a pincer movement.", "src": ["snpp", "tvtropes"], "confirmed": true },
+        { "beat": 16, "title": "You and what army?", "text": "Nelson sneers \"You and what army?\" and Bart's troops rise up around him. The balloons chase Nelson and his crew right past the Simpson house, where Homer catches one too, and the sidekicks who talked so tough beg for mercy and claim they were only following orders.", "src": ["snpp", "tvtropes"], "confirmed": true },
+        { "beat": 18, "title": "Nelson's terms", "text": "Herman's armistice requires Nelson never to raise his fists in anger and to recognize Bart's right to exist. In return he gets to stay on as a figurehead of menace. Then everybody eats cupcakes, and Maggie burps.", "src": ["snpp", "wiki", "tvtropes"], "confirmed": true },
+        { "beat": 19, "title": "The good wars", "text": "Bart's anti-war message from the library says war has no winners and that there are very few good wars: the American Revolution, World War II and the Star Wars trilogy. He tells kids to look it up at the library, where there are cool gory pictures.", "src": ["wiki", "snpp", "fandom"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "eggs",
+      "title": "Easter Eggs",
+      "style": "items",
+      "note": "Times marked ~ are approximate.",
+      "items": [
+        { "title": "The Patton score", "tag": "Reference", "time": null, "text": "The music is lifted from Jerry Goldsmith's score for Patton (1970), the film the whole episode is built on. Fox owned the film, so using the soundtrack was easy.", "src": ["wiki", "wsrefs", "fandom", "snpp"], "confirmed": true },
+        { "title": "Six cupcakes or four?", "beat": 3, "tag": "Goof", "time": null, "text": "After the sidekick starts eating, the box shows four cupcakes left, but just before he shuts the lid you can see the tops of six.", "src": ["moviemistakes", "fandom"], "confirmed": true },
+        { "title": "Family jewels", "beat": 10, "tag": "In-joke", "time": null, "text": "The censors objected to Homer's \"family jewels\" line. The producers kept it and then had Grampa list \"family jewels\" among the words he wants banned from TV, a jab at the censors that lands minutes after Homer says it.", "src": ["wiki", "wikisimpsons", "tvtropes"], "confirmed": true },
+        { "title": "Typing out of sync", "beat": 10, "tag": "Goof", "time": null, "text": "Grampa's spoken words don't match what his fingers are typing.", "src": ["moviemistakes"], "confirmed": false },
+        { "title": "The bus window", "beat": 11, "tag": "Callback", "time": null, "text": "Herman's warning to keep your arm inside the bus window pays off Mrs. Krabappel's line on the school bus in \"Homer's Odyssey,\" where she warns about a kid who lost an arm that way. Later episodes give Herman other stories, including one where a young Chief Wiggum's dog-catcher van takes it off.", "src": ["fandom", "wsherman"], "confirmed": true },
+        { "title": "Borrowed declaration of war", "beat": 11, "tag": "Reference", "time": null, "text": "Herman's declaration of war against Nelson is copied from the Franco-Prussian War, with \"Bart\" swapped in for Otto von Bismarck. Historically it was Napoleon III who declared that war, not Bismarck.", "src": ["wsrefs", "moviemistakes", "tvtropes"], "confirmed": true },
+        { "title": "Olajuwon enlists", "beat": 12, "tag": "In-joke", "time": null, "text": "One of Bart's recruits is named Olajuwon, after Hakeem Olajuwon, then playing for the Houston Rockets. He'd go on to win the 1994 and 1995 NBA titles with them.", "src": ["fandom", "snpp"], "confirmed": true },
+        { "title": "Full Metal Jacket march", "beat": 13, "tag": "Reference", "time": null, "text": "The marching drills and the kids silhouetted on the jungle gym at sunset come from Stanley Kubrick's Full Metal Jacket (1987). Total Film later ranked this nod 11th among the show's best film references.", "src": ["wiki", "snpp", "fandom"], "confirmed": true },
+        { "title": "The marching chant", "beat": 13, "tag": "Reference", "time": null, "text": "The cadence the kids chant while marching resembles one from the 1949 war film Battleground.", "src": ["fandom"], "confirmed": false },
+        { "title": "Bayonet practice", "beat": 13, "tag": "Reference", "time": null, "text": "When Bart yells to attack the sandbag, Herman runs it through with a bayonet, a gag borrowed from the 1981 film Stripes.", "src": ["wsrefs", "snpp"], "confirmed": true },
+        { "title": "The Patton slap", "beat": 14, "tag": "Reference", "time": null, "text": "Bart slapping a frightened soldier for being a disgrace recreates the soldier-slapping scene from Patton. Here Grampa slaps Bart back, which flips the scene into a jab at military logic.", "src": ["wiki", "wsrefs", "avclub"], "confirmed": true },
+        { "title": "The Quick-E-Mart", "beat": 15, "tag": "Goof", "time": null, "text": "The store on the battle plan is labeled \"Quick-E-Mart,\" and the captions call it the \"Quicky-Mart.\" It gets its real name, the Kwik-E-Mart, in \"The Telltale Head.\"", "src": ["snpp", "wsrefs"], "confirmed": true },
+        { "title": "Milhouse in the sewer", "beat": 16, "tag": "Sight gag", "time": null, "text": "Before the ambush, look for Milhouse peeking out from under a manhole cover. He's the scout who tells Bart where Nelson is.", "src": ["snpp", "wikisimpsons"], "confirmed": true },
+        { "title": "Only following orders", "beat": 16, "tag": "Reference", "time": null, "text": "Nelson's captured sidekicks plead that they were only following orders, echoing the defense heard at the Nuremberg trials.", "src": ["snpp", "tvtropes"], "confirmed": true },
+        { "title": "The V-J Day kiss", "beat": 17, "tag": "Reference", "time": null, "text": "During the victory celebration, a boy in a sailor cap grabs Lisa and kisses her, posed like the famous 1945 photo of a sailor kissing a woman in Times Square on V-J Day. Unlike the photo, Lisa shoves him off, slaps him and says \"Ew! Knock it off!\"", "src": ["wiki", "wsrefs", "fandom"], "confirmed": true },
+        { "title": "A figurehead of menace", "beat": 18, "tag": "Reference", "time": null, "text": "Letting Nelson keep his title with no real power mirrors Japan's surrender after World War II, when the emperor stayed on in a symbolic role. The demand that he recognize Bart's right to exist echoes the language of real peace treaties.", "src": ["snpp"], "confirmed": false },
+        { "title": "The Star Wars exception", "beat": 19, "tag": "Reference", "time": null, "text": "Bart's short list of good wars ends with the Star Wars trilogy, which at the time meant just the three original films.", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "title": "The Longest Day helmet", "tag": "Reference", "time": null, "text": "A GI helmet resting upside down borrows the closing image of the 1962 war film The Longest Day.", "src": ["snpp", "tvtropes", "wiki"], "confirmed": true },
+        { "title": "Cool Hand Luke shades", "tag": "Reference", "time": null, "text": "A close-up of Bart's sunglasses with a reflection in the lenses nods to the 1969 prison film Cool Hand Luke.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "Credits over the house", "tag": "Sight gag", "time": null, "text": "The end credits roll in yellow over the shot of the Simpson house. White credits come back in \"The Call of the Simpsons.\"", "src": ["fandom"], "confirmed": false },
+        { "title": "The disappearing hat", "tag": "Goof", "time": null, "text": "In the treehouse, Bart's hat hangs on a peg behind him in angled shots but vanishes in shots from the front.", "src": ["moviemistakes", "fandom"], "confirmed": true },
+        { "title": "Color-changing sidekicks", "tag": "Goof", "time": null, "text": "Nelson's sidekicks keep changing skin color: one turns dark while taking cover from the balloons, and at the end both are brown in one shot before one goes back to yellow.", "src": ["fandom", "moviemistakes"], "confirmed": true },
+        { "title": "Missing treehouse", "tag": "Goof", "time": null, "text": "In the fade to the Simpson house at the top of the episode, Bart's treehouse isn't there.", "src": ["fandom"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "moment",
+      "title": "At the Time",
+      "style": "items",
+      "items": [
+        { "tag": "TV in 1990", "text": "It aired Sunday, Feb. 4, 1990, at 8:30 on Fox, between America's Most Wanted and Married... with Children.", "src": ["swartzwelder", "wiki"], "confirmed": false },
+        { "tag": "TV in 1990", "text": "It drew a 14.3 Nielsen rating and finished 31st for the week of Jan. 29 to Feb. 4, making it Fox's highest-rated show that week. About 27.1 million people watched.", "src": ["wiki", "season1"], "confirmed": true },
+        { "tag": "TV in 1990", "text": "This first season became the first Fox series ever to finish in a season's top 30.", "src": ["season1"], "confirmed": false },
+        { "tag": "The news", "text": "Four days before it aired, on Jan. 31, President George H. W. Bush gave his first State of the Union and proposed deep cuts to U.S. and Soviet troops in Europe. The same day, the first McDonald's in Moscow opened.", "src": ["us1990"], "confirmed": false },
+        { "tag": "The news", "text": "A week after it aired, on Feb. 11, James \"Buster\" Douglas knocked out Mike Tyson in one of boxing's great upsets to take the heavyweight title.", "src": ["us1990"], "confirmed": false },
+        { "tag": "Worth discussing", "text": "Our own connection, not a sourced claim: a cartoon about a kid who gangs up on the unbeatable bully landed between a president talking about shrinking Cold War armies and the night the unbeatable Tyson went down.", "src": ["us1990"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "writers",
+      "title": "Writers' Room",
+      "style": "items",
+      "items": [
+        { "tag": "The writer", "text": "This is John Swartzwelder's first Simpsons script. He went on to write more episodes than anyone else on the show; Nathan Rabin counts 59, and notes that Swartzwelder later self-published his own novels.", "src": ["wiki", "fandom", "avclub"], "confirmed": true },
+        { "tag": "The director", "text": "David Silverman directed, and he was storyboarding this one while also directing \"Bart the Genius,\" which he says left him stressed out.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Herman", "text": "Swartzwelder created Herman, and Herman's face, everything except the missing arm, is modeled on Swartzwelder. Harry Shearer voiced him partly as an impression of George H. W. Bush.", "src": ["wiki", "wsherman", "wikisimpsons"], "confirmed": true },
+        { "tag": "Herman", "text": "The original plan was for Herman to tell a different story about losing his arm every time he showed up. One cut version had it stuck in a bowling alley's ball return.", "src": ["wiki", "wsherman"], "confirmed": true },
+        { "tag": "Cut ideas", "text": "Nelson's parents were planned as characters but cut from the final script.", "src": ["wikisimpsons"], "confirmed": false },
+        { "tag": "The music", "text": "Silverman wanted to use Edwin Starr's \"War\" but dropped it because it didn't fit the story. The Patton score, which Fox owned, did the job instead.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Censors", "text": "The network censors didn't want \"family jewels\" said on prime-time TV. The producers ignored them, and slipped the phrase into Grampa's list of banned TV words as a wink.", "src": ["wiki", "wikisimpsons", "fandom"], "confirmed": true },
+        { "tag": "Running long", "text": "The episode ran too long for the usual opening, so the chalkboard and couch gag were cut and the show jumps straight to the house.", "src": ["wiki", "wikisimpsons"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "commentary",
+      "title": "Commentary Notes",
+      "style": "items",
+      "note": "Stories from the DVD commentary, as retold in interviews and articles.",
+      "items": [
+        { "tag": "On the track", "text": "Matt Groening, James L. Brooks and David Silverman. It's on The Complete First Season DVD (2001).", "src": ["wiki"], "confirmed": true },
+        { "tag": "Stories", "text": "Silverman talks about juggling this episode's storyboards while directing \"Bart the Genius,\" and about dropping \"War\" from the soundtrack.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Stories", "text": "Groening says the episode felt controversial when it came out but seems harmless now. He also explains that the Patton music was easy to use because Fox owned the film.", "src": ["wiki", "fandom"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "firsts",
+      "title": "Firsts & Guest Voices",
+      "style": "items",
+      "items": [
+        { "tag": "Debuts", "text": "Nelson Muntz and Herman both make their first appearances. It's Nelson's only appearance in Season 1, and the first time we see the Springfield Retirement Home.", "src": ["wiki", "wikisimpsons", "fandom", "wsrefs"], "confirmed": true },
+        { "tag": "Firsts", "text": "The first time Bart cries on the show (the next is \"Bart Gets an 'F'\"), and the first time the series shows blood.", "src": ["wsrefs", "fandom"], "confirmed": true },
+        { "tag": "Firsts", "text": "Lisa's first on-screen kiss, from the sailor-cap kid. Later, \"Lisa's Date with Density\" calls Nelson her first kiss, so apparently this one doesn't count.", "src": ["fandom"], "confirmed": false },
+        { "tag": "Firsts", "text": "John Swartzwelder's first episode, and the second episode with Bart's name in the title, after \"Bart the Genius.\"", "src": ["wiki", "wsrefs"], "confirmed": true },
+        { "tag": "Early versions", "text": "Nelson has a different laugh and a pair of sidekicks, Grampa is a bitter schemer with Jasper as his rival, and Lisa likes her teacher, whom she calls Mrs. Hoover. Janey is drawn as a white girl here.", "src": ["tvtropes", "snpp", "fandom"], "confirmed": true },
+        { "tag": "Early versions", "text": "Bart's lucky red hat has a white visor; by \"The Call of the Simpsons\" it's all red.", "src": ["wsrefs"], "confirmed": false },
+        { "tag": "Voices", "text": "Dana Hill was cast as Nelson and came to the table read, but didn't show up for the recording, for reasons never explained. Nancy Cartwright took over the part.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Voices", "text": "Harry Shearer voices Herman.", "src": ["wiki", "wsherman"], "confirmed": true },
+        { "tag": "Later payoffs", "text": "Nelson stuck around as one of the show's most-used recurring characters. After this defeat he drifted from feared bully toward comic relief and an on-and-off ally of Bart and Lisa, with Jimbo, Dolph and Kearney taking over as the real threats.", "src": ["wiki", "tvtropes"], "confirmed": true },
+        { "tag": "Later payoffs", "text": "Bart finally stands up to Nelson on his own in \"The Devil Wears Nada,\" and Marge's talk-it-out approach actually works in \"Lisa Simpson, This Isn't Your Life.\"", "src": ["fandom"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "reception",
+      "title": "Reception & Legacy",
+      "style": "items",
+      "items": [
+        { "tag": "Critics", "text": "The authors of an early unofficial guide found it a little unsure of itself, especially toward the end. David B. Grelck gave it 3 out of 5 and credited it with sending Bart's popularity into the stratosphere.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Critics", "text": "Colin Jacobson of DVD Movie Guide found it reasonably amusing, but said it lacks the subtlety and cleverness of later episodes.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Critics", "text": "Nathan Rabin of The A.V. Club gave it a B+ in 2010. He loved the hair-dryer gag and Grampa's typewriter rant, and argued that the Patton slap goes beyond a movie reference to become a sharp satire of the military mindset.", "src": ["avclub"], "confirmed": false },
+        { "tag": "Rankings", "text": "Total Film's Nathan Ditum ranked the Full Metal Jacket homage 11th on his list of the show's best film references.", "src": ["wiki"], "confirmed": true },
+        { "tag": "In science", "text": "A 2004 Dartmouth study published in NeuroImage used this episode and Seinfeld's \"The Tape\" to look at what the brain does when people find something funny.", "src": ["wiki", "wikisimpsons"], "confirmed": true },
+        { "tag": "Reruns", "text": "Nelson originally punches Bart twelve times in the flagpole beating; FXX reruns cut it to six.", "src": ["fandom"], "confirmed": false },
+        { "tag": "Around the world", "text": "In France it's called \"Terror at recess,\" in Quebec \"Bart goes to war,\" in Germany \"Bart fights a battle\" and in Italy \"Bart the Great\" (all translated). The Czech dub turns Herman into a Nazi-style character.", "src": ["wikisimpsons", "fandom"], "confirmed": false },
+        { "tag": "Home video", "text": "In the US it was on The Best of The Simpsons, Vol. 2 VHS in 1997 with \"Moaning Lisa,\" then The Complete First Season DVD (Sept. 25, 2001), and went digital on Dec. 20, 2010.", "src": ["wiki"], "confirmed": false }
+      ]
+    }
+  ],
+  "sources": {
+    "wiki": { "title": "Wikipedia: Bart the General", "url": "https://en.wikipedia.org/wiki/Bart_the_General" },
+    "season1": { "title": "Wikipedia: The Simpsons season 1", "url": "https://en.wikipedia.org/wiki/The_Simpsons_season_1" },
+    "snpp": { "title": "The Simpsons Archive (SNPP): 7G05 episode capsule", "url": "https://www.simpsonsarchive.com/episodes/7G05.html" },
+    "wikisimpsons": { "title": "Wikisimpsons: Bart the General", "url": "https://simpsonswiki.com/wiki/7G05" },
+    "wsquotes": { "title": "Wikisimpsons: Bart the General/Quotes", "url": "https://simpsonswiki.com/wiki/Bart_the_General/Quotes" },
+    "wsrefs": { "title": "Wikisimpsons: Bart the General/References", "url": "https://simpsonswiki.com/wiki/Bart_the_General/References" },
+    "wsherman": { "title": "Wikisimpsons: Herman Hermann", "url": "https://simpsonswiki.com/wiki/Herman" },
+    "fandom": { "title": "Simpsons Wiki (Fandom): Bart the General/References", "url": "https://simpsons.fandom.com/wiki/Bart_the_General/References" },
+    "tvtropes": { "title": "TV Tropes: episode recap", "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheSimpsonsS1E5BartTheGeneral" },
+    "moviemistakes": { "title": "MovieMistakes: Bart the General", "url": "https://www.moviemistakes.com/tv3501/episode3886/chronological" },
+    "avclub": { "title": "The A.V. Club: Bart the General (Nathan Rabin, 2010)", "url": "https://www.avclub.com/the-simpsons-classic-bart-the-general-1798165421" },
+    "swartzwelder": { "title": "johnswartzwelder.com: Bart the General", "url": "https://johnswartzwelder.com/simpsons/episodes/s01e05" },
+    "us1990": { "title": "Wikipedia: 1990 in the United States", "url": "https://en.wikipedia.org/wiki/1990_in_the_United_States" }
+  }
+}
