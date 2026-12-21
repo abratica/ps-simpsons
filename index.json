@@ -1,6 +1,6 @@
 {
-  "current": { "id": "s01e05", "recording": "2026-12-16" },
-  "upNext": "s01e06",
+  "current": { "id": "s01e06", "recording": "2026-12-23" },
+  "upNext": "s01e07",
   "seasons": [
     {
       "season": 1,
@@ -11,7 +11,7 @@
         { "id": "s01e03", "episode": 3, "title": "Homer's Odyssey", "ready": true, "tmdbStill": "/tPxc5e1hk6eUP1apMbKVb6GohXX.jpg" },
         { "id": "s01e04", "episode": 4, "title": "There's No Disgrace Like Home", "ready": true, "tmdbStill": "/tEgv8vl308F3uM3jYmfRZXZlhSL.jpg" },
         { "id": "s01e05", "episode": 5, "title": "Bart the General", "ready": true, "tmdbStill": "/zKi8d86pry4Qj2SiUrsGQdQZbYm.jpg" },
-        { "id": "s01e06", "episode": 6, "title": "Moaning Lisa", "ready": false, "tmdbStill": "/zmu0zpREHn6RRxbvS3oxmIPeiDd.jpg" },
+        { "id": "s01e06", "episode": 6, "title": "Moaning Lisa", "ready": true, "tmdbStill": "/zmu0zpREHn6RRxbvS3oxmIPeiDd.jpg" },
         { "id": "s01e07", "episode": 7, "title": "The Call of the Simpsons", "ready": false, "tmdbStill": "/l0Q73yGXKYook8gsBFITff3pSth.jpg" },
         { "id": "s01e08", "episode": 8, "title": "The Telltale Head", "ready": false, "tmdbStill": "/4xhe3umFrTMHpxuAXUKi2zNFNJg.jpg" },
         { "id": "s01e09", "episode": 9, "title": "Life on the Fast Lane", "ready": false, "tmdbStill": "/8YgLazRliTXKZlwZN7Qnr9Z86gW.jpg" },

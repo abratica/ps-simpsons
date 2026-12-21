@@ -1,0 +1,242 @@
+{
+  "id": "s01e06",
+  "season": 1,
+  "episode": 6,
+  "prodCode": "7G06",
+  "title": "Moaning Lisa",
+  "airDate": "1990-02-11",
+  "writer": "Al Jean & Mike Reiss",
+  "director": "Wes Archer",
+  "runtime": "23 min",
+  "still": null,
+  "tmdbStill": null,
+  "sections": [
+    {
+      "id": "walkthrough",
+      "title": "Episode Walkthrough",
+      "style": "walkthrough",
+      "items": [
+        { "act": "Act One" },
+        { "scene": "Morning mirror", "text": "Lisa wakes up sad and stares at herself in the bathroom mirror while Homer pounds on the door waiting his turn. When she finally comes out, Bart slips in ahead of him.", "src": ["snpp", "wikisimpsons", "wsquotes"] },
+        { "scene": "The missing keys", "text": "Homer can't find his keys and tears the house apart looking for them, with Bart needling him the whole time. Lisa is the one who quietly finds them.", "src": ["snpp", "wikisimpsons"] },
+        { "scene": "Two cupcakes", "text": "At breakfast Marge has only two cupcakes for three people, and Lisa simply gives hers up. It's the first clear sign to the family that something is wrong with her.", "src": ["snpp", "wikisimpsons"] },
+        { "scene": "Band practice", "text": "At school Lisa plays her sax beautifully while the rest of the band struggles, and slips into an improvised solo. Mr. Largo, the music teacher, shuts her down.", "src": ["wikisimpsons", "snpp", "wsquotes"] },
+        { "scene": "Lunch and dodgeball", "text": "Lisa sits out the cafeteria food fight, then stands in gym class letting dodgeballs hit her without reacting. The school sends a note home.", "src": ["snpp", "wikisimpsons", "hiddenremote"] },
+        { "scene": "Super Slugfest", "text": "At home, Homer loses yet another round of the boxing video game Super Slugfest to Bart. Marge and Lisa come in with the note from school, and Bart finishes off Homer's boxer just as Homer takes it.", "src": ["snpp", "wikisimpsons", "wiki"] },
+        { "act": "Act Two" },
+        { "scene": "Too sad", "text": "Homer reads the note and asks Lisa what's wrong. She wonders whether it would make any difference if she had never existed and how anyone can sleep with so much suffering in the world. Homer has no answer, so he falls back on what he knows: he offers a horsey ride and puts Bart on vacuum duty.", "src": ["snpp", "wikisimpsons", "vice"] },
+        { "scene": "Maggie decides", "text": "Bart and Lisa start bickering about whether Bart only thinks about himself, and each tries to prove Maggie loves them more. Maggie settles it her own way.", "src": ["snpp", "tvtropes", "wikisimpsons"] },
+        { "scene": "Sax after dark", "text": "Homer blames his latest loss on Lisa's saxophone and goes up to yell at her about it. After he leaves, Lisa hears a saxophone somewhere outside and sneaks out into the night to find it.", "src": ["wikisimpsons", "snpp"] },
+        { "scene": "The man on the bridge", "text": "Lisa follows the music to a man playing alone on a bridge: blues musician Bleeding Gums Murphy. He gets her talking, and the two of them play the blues together.", "src": ["wiki", "wikisimpsons", "snpp", "vice"] },
+        { "scene": "Bad dreams", "text": "At home, Marge dreams of her own childhood and her mother's advice about smiling, and Homer has a nightmare about the video game. Both wake up worried, each about something different.", "src": ["snpp", "wikisimpsons", "tvtropes"] },
+        { "scene": "Midnight pickup", "text": "Back on the bridge, Murphy keeps teaching Lisa until Marge discovers she's gone and drives out to get her. Marge hustles her into the car, and Murphy plays on into the night.", "src": ["snpp", "wikisimpsons", "wsquotes"] },
+        { "act": "Act Three" },
+        { "scene": "The evening news", "text": "Homer settles in front of the TV news and takes in a report on destruction downtown. He thinks Marge is upset about the same thing, but she's worried about Lisa, and Homer realizes he is too.", "src": ["snpp", "wikisimpsons"] },
+        { "scene": "Bart tries", "text": "Marge sends Bart to cheer Lisa up. Lisa doesn't want his pity, and his best material, a prank call to Moe's Tavern, doesn't get a smile out of her.", "src": ["wikisimpsons", "tvtropes", "snpp"] },
+        { "scene": "Noiseland Arcade", "text": "Determined to beat Bart, Homer goes to the arcade and talks a kid named Howie into coaching him. The lessons run late, until Howie's mother shows up.", "src": ["snpp", "wikisimpsons", "wiki"] },
+        { "scene": "Smile, Lisa", "text": "Driving Lisa to band practice, Marge passes on her own mother's advice: smile, keep the feelings down, and people will like you. Lisa tries it, and the result is kids taking advantage of her and Mr. Largo praising her for dropping the creativity, which shows Marge she was wrong.", "src": ["wiki", "wikisimpsons", "snpp"] },
+        { "scene": "Marge takes it back", "text": "Marge pulls Lisa back into the car, apologizes, and tells her to be herself and feel whatever she feels. Lisa finally cheers up.", "src": ["wiki", "wikisimpsons", "wsquotes"] },
+        { "scene": "The rematch", "text": "Homer's training pays off and he's on the verge of beating Bart for the first time. Then Marge unplugs the game to announce that Lisa is feeling better, and Bart retires on the spot.", "src": ["wiki", "snpp"] },
+        { "scene": "The Jazz Hole", "text": "The whole family goes to a jazz club, The Jazz Hole, to hear Bleeding Gums Murphy perform a blues song Lisa wrote. Not every line about the family goes over well with Homer.", "src": ["wiki", "wikisimpsons", "snpp", "fandombgm"] }
+      ]
+    },
+    {
+      "id": "opening",
+      "title": "Opening",
+      "style": "opening",
+      "items": [
+        { "tag": "Chalkboard", "text": "I will not instigate revolution", "src": ["snpp", "wikisimpsons", "wiki"], "confirmed": true },
+        { "tag": "Couch gag", "text": "The family piles onto the couch so hard that Maggie pops up into the air, and Marge catches her and sets her on her lap. The same gag later turned up in The Simpsons arcade game.", "src": ["wikisimpsons", "snpp", "wiki", "fandom"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "plot",
+      "title": "Plot",
+      "style": "prose",
+      "items": [
+        { "text": "Lisa wakes up sad and can't say why. She gives away her breakfast cupcake, gets scolded by Mr. Largo for improvising in band, skips the lunchroom food fight and lets herself get pelted in dodgeball, which earns her a note home. When Homer asks what's wrong, she wonders whether it would make any difference if she had never existed. Homer, who is busy losing to Bart at the boxing video game Super Slugfest, can only offer a horsey ride.", "src": ["wiki", "wikisimpsons", "snpp", "vice"] },
+        { "text": "That night Lisa hears a saxophone outside, sneaks out, and finds Bleeding Gums Murphy playing alone on a bridge. The jazzman teaches her about the blues and they play together, until Marge tracks her down and takes her home. Meanwhile Homer, haunted by a nightmare of Bart beating him, pays a kid at the arcade to coach him.", "src": ["wiki", "wikisimpsons", "snpp", "tvtropes"] },
+        { "text": "Marge, remembering what her own mother taught her, tells Lisa to smile and push her feelings down so people will like her. Lisa tries it and is quickly taken advantage of by classmates, while her teacher approves of the new, less creative Lisa. Marge sees what's happening, takes her advice back, and tells Lisa to be herself, and Lisa finally perks up.", "src": ["wiki", "wikisimpsons", "snpp"] },
+        { "text": "Homer is about to win his first Super Slugfest match when Marge unplugs the game to tell everyone the news about Lisa, and Bart retires undefeated. The family heads to The Jazz Hole to hear Bleeding Gums Murphy sing a blues song Lisa wrote.", "src": ["wiki", "snpp", "wikisimpsons"] }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes",
+      "style": "quotes",
+      "items": [
+        { "beat": 1, "context": "Bart cuts in line for the bathroom", "lines": [{ "who": "Bart", "text": "Sorry Dad, women and children first!" }], "src": ["snpp", "wsquotes"], "confirmed": true },
+        { "beat": 2, "context": "Homer's search begins", "lines": [{ "who": "Homer", "text": "Where the hell are my keys? Who stole my keys?" }], "src": ["snpp"], "confirmed": false },
+        { "beat": 2, "context": "Marge on Homer's memory", "lines": [{ "who": "Marge", "text": "Oh Homer, you'd lose your head if it weren't securely fastened to your neck." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 4, "context": "Lisa improvises in band", "lines": [{ "who": "Mr. Largo", "text": "Lisa, there's no room for crazy bebop in 'My Country 'tis Of Thee!'" }, { "who": "Lisa", "text": "But, Mr. Largo, that's what 'My Country' is all about." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 5, "context": "Lisa sits out the food fight", "lines": [{ "who": "Lisa", "text": "I choose not to participate." }], "src": ["snpp"], "confirmed": false },
+        { "context": "Lisa's mood in one line", "lines": [{ "who": "Lisa", "text": "I'm too sad." }], "src": ["snpp", "avclub"], "confirmed": true },
+        { "context": "Bart's all-purpose defense", "lines": [{ "who": "Bart", "text": "I didn't do it. No one saw me do it. No one can prove anything." }], "src": ["wsquotes", "hiddenremote"], "confirmed": false },
+        { "beat": 7, "context": "Homer reads the note from school", "lines": [{ "who": "Homer", "text": "Lisa refuses to play dodgeball because she is sad." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 7, "context": "Lisa asks the big question", "lines": [{ "who": "Lisa", "text": "What's the point? Would it make any difference at all if I never existed?" }], "src": ["vice"], "confirmed": false },
+        { "beat": 7, "context": "Homer hands Bart the vacuum", "lines": [{ "who": "Homer", "text": "In times of trouble you've got to go with what you know." }], "src": ["snpp"], "confirmed": false },
+        { "context": "Bart introduces the champ", "lines": [{ "who": "Bart", "text": "In the red trunks, with the record of 48 wins and no losses..." }, { "who": "Homer", "text": "Must you do this every time?" }], "src": ["wsquotes"], "confirmed": false },
+        { "context": "Homer begs for mercy in the game", "lines": [{ "who": "Homer", "text": "Bart! Go easy on me! I'm your Dad!" }, { "who": "Bart", "text": "I am going easy on ya." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 9, "context": "Homer storms up to Lisa's room", "lines": [{ "who": "Homer", "text": "What did I tell you about playing that saxamuhthing in the house?" }], "src": ["snpp"], "confirmed": false },
+        { "beat": 10, "context": "Murphy introduces himself", "lines": [{ "who": "Bleeding Gums Murphy", "text": "My friends call me 'Bleeding Gums.'" }, { "who": "Lisa", "text": "Ewwww, how'd you get a name like that?" }], "src": ["snpp", "wsquotes"], "confirmed": true },
+        { "beat": 10, "context": "On seeing a dentist", "lines": [{ "who": "Bleeding Gums Murphy", "text": "I suppose I should go to one, but I got enough pain in my life as it is." }], "src": ["wsquotes"], "confirmed": false },
+        { "context": "Murphy sizes up his student", "lines": [{ "who": "Bleeding Gums Murphy", "text": "You know you play pretty well for someone with no real problems." }], "src": ["wsquotes", "vice"], "confirmed": true },
+        { "beat": 12, "context": "Marge finds Lisa on the bridge", "lines": [{ "who": "Marge", "text": "Lisa, get away from that jazzman!" }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 12, "context": "Marge to Murphy", "lines": [{ "who": "Marge", "text": "Nothing personal, I just fear the unfamiliar." }], "src": ["snpp", "wsquotes", "tvtropes"], "confirmed": true },
+        { "beat": 14, "context": "Bart tries to cheer up Lisa", "lines": [{ "who": "Lisa", "text": "I don't want your pity." }], "src": ["tvtropes"], "confirmed": false },
+        { "beat": 15, "context": "Howie names his price", "lines": [{ "who": "Howie", "text": "I'll tell you what. I'll do it if you'll bark like a dog." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 15, "context": "After Homer barks", "lines": [{ "who": "Howie", "text": "You've got yourself a deal, Fido." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 16, "context": "Marge's philosophy", "lines": [{ "who": "Marge", "text": "It's what shows up on the surface that counts." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 16, "context": "Lisa after agreeing to do a boy's homework", "lines": [{ "who": "Lisa", "text": "I feel more popular already." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 17, "context": "Marge changes her mind", "lines": [{ "who": "Marge", "text": "Lisa, I apologize to you, I was wrong, I take it all back." }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 17, "context": "Lisa cheers up", "lines": [{ "who": "Lisa", "text": "I feel like smiling!" }], "src": ["wsquotes"], "confirmed": false },
+        { "beat": 18, "context": "Marge pulls the plug", "lines": [{ "who": "Marge", "text": "I'm sorry, but this is more important than that silly loud game." }], "src": ["snpp"], "confirmed": false },
+        { "beat": 19, "context": "Homer hears a line about himself in Lisa's song", "lines": [{ "who": "Homer", "text": "What!?" }], "src": ["snpp", "wsquotes"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "jokes",
+      "title": "Best Jokes",
+      "style": "jokes",
+      "items": [
+        { "beat": 1, "title": "Women and children first", "text": "Homer bangs on the bathroom door while Lisa mopes at the mirror. The second she comes out, Bart darts in ahead of him, announces \"women and children first,\" and slams the door.", "src": ["snpp", "wsquotes", "hiddenremote"], "confirmed": true },
+        { "beat": 2, "title": "Who stole my keys?", "text": "Homer decides somebody stole his keys and pulls the couch apart in the den while Bart helpfully asks whether he checked the den. Marge tells him he'd lose his head if it weren't fastened to his neck. Lisa ends the hunt by finding them at the front door.", "src": ["snpp", "wikisimpsons"], "confirmed": true },
+        { "beat": 3, "title": "The cupcake math", "text": "Marge has two cupcakes and three takers. Bart starts a crack about Homer's cupcake habits and Homer shuts him down, then Lisa just says to take hers, and Homer and Bart celebrate with a high five.", "src": ["snpp", "wikisimpsons"], "confirmed": true },
+        { "beat": 4, "title": "Crazy bebop", "text": "The school band grinds through \"My Country, 'Tis of Thee\" while Lisa drifts into a jazz solo. Mr. Largo tells her there's no room for crazy bebop in that song, and Lisa answers that bebop is what \"My Country\" is all about.", "src": ["wsquotes", "wikisimpsons", "wsrefs"], "confirmed": true },
+        { "beat": 5, "title": "Human target", "text": "In the middle of a cafeteria food fight, Lisa announces that she chooses not to participate. In gym she just stands there while the dodgeballs bounce off her, which is what gets her the note home.", "src": ["snpp", "wikisimpsons", "hiddenremote"], "confirmed": true },
+        { "beat": 6, "title": "Off with his block", "text": "Homer keeps losing at Super Slugfest. Right as he looks away to take Lisa's note from school, Bart knocks his boxer's block clean off.", "src": ["snpp", "wikisimpsons"], "confirmed": true },
+        { "beat": 7, "title": "Go with what you know", "text": "Lisa asks Homer how people can sleep at night with so much suffering in the world. Homer has nothing, so he offers her a horsey ride. When Bart points out that Homer has a problem, Homer sends him off to vacuum, explaining that in times of trouble you go with what you know.", "src": ["snpp", "wikisimpsons"], "confirmed": true },
+        { "beat": 8, "title": "Maggie chooses", "text": "To settle their fight, Bart and Lisa have Maggie walk to whichever of them she loves most. Lisa warns her not to go for the glitter but to look for substance. Maggie looks at them both, toddles off, and hugs the TV.", "src": ["snpp", "tvtropes", "wikisimpsons"], "confirmed": true },
+        { "beat": 10, "title": "Bleeding Gums", "text": "Murphy says his friends call him Bleeding Gums, and Lisa is grossed out. Asked about seeing a dentist, he figures he probably should, but he's got enough pain in his life already.", "src": ["snpp", "wsquotes"], "confirmed": true },
+        { "title": "What the blues is for", "text": "Murphy tells Lisa the blues isn't about making yourself feel better. He also tells her she plays pretty well for someone with no real problems.", "src": ["wsquotes", "hiddenremote", "vice"], "confirmed": true },
+        { "beat": 11, "title": "Put on a happy face", "text": "Marge dreams of her childhood, when her mother told her to put her happy face on because people judge a mother by her daughter's smile. Young Marge answers with a ridiculous forced grin.", "src": ["snpp", "tvtropes", "wiki"], "confirmed": true },
+        { "beat": 11, "title": "Homer's nightmare", "text": "Homer dreams he's inside Super Slugfest and the fight is real. Bart pounds him while calling him old, slow, weak and pathetic, and Homer wakes up screaming.", "src": ["snpp", "tvtropes", "hiddenremote"], "confirmed": true },
+        { "beat": 13, "title": "The lanes!", "text": "Snacking on a bag of light pork rinds, Homer hears the news that downtown is being gutted: Symphony Hall, the natural history museum, the arts center and Barney's Bowl-o-rama. He chokes, then frets about the lanes and all the food, assuming that's what Marge is upset about too. She's actually worried about Lisa.", "src": ["snpp", "wikisimpsons", "wsapp"], "confirmed": true },
+        { "beat": 14, "title": "Bart's prank call", "text": "Bart calls Moe's Tavern and asks for a man whose name adds up to \"jock strap.\" Moe gets the whole bar laughing at the name before he realizes it's a prank and threatens to gut the caller like a fish and drink his blood. Lisa isn't amused.", "src": ["snpp", "wsrefs", "fandom", "wikisimpsons"], "confirmed": true },
+        { "beat": 15, "title": "Bark like a dog", "text": "Homer asks Howie, a kid at the arcade, to teach him to fight. Howie agrees on one condition: Homer has to bark like a dog. Homer does, and Howie calls it a deal, Fido. When Howie's mother finds them late at night, she scolds Howie for wasting money and tells Homer he should be ashamed, and Homer escapes by claiming he hears his wife calling.", "src": ["snpp", "wikisimpsons"], "confirmed": false },
+        { "beat": 16, "title": "The smile works", "text": "Lisa follows Marge's advice and smiles. A boy tells her he thought she was a brainiac but she's actually okay, and another asks her to come over after practice and do his homework. Lisa agrees through her grin and says she feels more popular already.", "src": ["snpp", "wiki", "wikisimpsons"], "confirmed": true },
+        { "beat": 18, "title": "Retired undefeated", "text": "Homer, freshly trained, is about to win at last when Marge pulls the plug to share the news about Lisa. Homer protests that he could have beaten the boy, and Bart announces his retirement from video boxing, undefeated.", "src": ["snpp", "wiki", "wsquotes"], "confirmed": true },
+        { "beat": 19, "title": "A song about the family", "text": "Murphy sings the blues Lisa wrote, and some of her lines about her family are less than flattering. When the song claims her dad belongs in a zoo, Homer shouts \"What!?\"", "src": ["fandombgm", "snpp", "wsquotes"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "eggs",
+      "title": "Easter Eggs",
+      "style": "items",
+      "note": "Times marked ~ are approximate.",
+      "items": [
+        { "title": "The Mona Lisa pun", "tag": "Reference", "time": null, "text": "The title puns on Leonardo da Vinci's Mona Lisa. The show went back to the pun later with \"Moe'N'a Lisa,\" \"Mona Leaves-a\" and \"Loan-a Lisa.\"", "src": ["wsrefs", "fandom"], "confirmed": true },
+        { "title": "Glum toothpaste", "beat": 1, "tag": "Sight gag", "time": null, "text": "Lisa brushes her teeth with a brand called Glum, a play on the real toothpaste Gleem. It's the perfect product for her mood that morning.", "src": ["wsrefs", "fandom", "snpp"], "confirmed": true },
+        { "title": "Marge's changing pearls", "beat": 2, "tag": "Goof", "time": "~02:00", "text": "Marge's necklace is white when she tells Homer he'd lose his head, then red when she hands out the cupcakes. It flips back and forth again in the car later, when her dress briefly turns red too.", "src": ["moviemistakes", "wsrefs", "fandom"], "confirmed": true },
+        { "title": "The wrong key", "beat": 2, "tag": "Goof", "time": null, "text": "The front door has an old skeleton-key lock, but the key Homer's been hunting for isn't a skeleton key.", "src": ["snpp"], "confirmed": false },
+        { "title": "God Save the Queen", "beat": 4, "tag": "Reference", "time": null, "text": "The band is playing \"My Country, 'Tis of Thee,\" which uses the same melody as the British national anthem, \"God Save the Queen.\" Mr. Largo's complaint about \"bebop\" is a nod to the jazz style Lisa is slipping into.", "src": ["wsrefs", "fandom", "wsquotes"], "confirmed": true },
+        { "title": "The shirt that won't stay put", "beat": 4, "tag": "Goof", "time": null, "text": "A band student's green shirt with a white stripe keeps changing colors during practice.", "src": ["fandom"], "confirmed": false },
+        { "title": "Super Slugfest is Punch-Out!!", "beat": 6, "tag": "Reference", "time": null, "text": "Super Slugfest is a take-off on Nintendo's boxing game Mike Tyson's Punch-Out!!. Bart's controllers look like old Atari 2600 joysticks, even though the graphics on screen look like a newer system's.", "src": ["wsrefs", "fandom", "tvtropes", "avclub"], "confirmed": true },
+        { "title": "Familiar fighters", "beat": 6, "tag": "In-joke", "time": null, "text": "Look closely at the two video boxers: they're drawn to look like Homer and Bart. The referee is based on a character from Matt Groening's comic strip Life in Hell.", "src": ["snpp", "wiki"], "confirmed": true },
+        { "title": "The shifting living room", "beat": 7, "tag": "Goof", "time": "~06:00", "text": "While Homer and Bart play video boxing, the living room behind them keeps changing between shots.", "src": ["moviemistakes"], "confirmed": false },
+        { "title": "Bart's bad deck", "beat": 7, "tag": "Goof", "time": null, "text": "Some of the playing cards Bart vacuums up are impossible cards, such as an ace of spades drawn in red and a diamond drawn in black.", "src": ["snpp", "fandom"], "confirmed": true },
+        { "title": "Day turns to night", "beat": 9, "tag": "Goof", "time": null, "text": "It's broad daylight outside the living room window during the game, but when Homer blames his loss on the sax and the shot cuts to Lisa's room, it's suddenly night. Her window also has no frame from outside but one down the middle from inside.", "src": ["moviemistakes"], "confirmed": false },
+        { "title": "Homer's bridge", "beat": 10, "tag": "Callback", "time": null, "text": "Murphy plays on the same Springfield bridge where Homer went to jump in \"Homer's Odyssey\" after losing his job at the plant. This time the bridge is where Lisa's mood starts to lift.", "src": ["wsrefs", "fandom"], "confirmed": true },
+        { "title": "Sonny Rollins on the bridge", "beat": 10, "tag": "Reference", "time": null, "text": "A sax player alone on a bridge at night recalls jazz great Sonny Rollins, who stepped away from performing and was found practicing by himself on New York's Williamsburg Bridge. Murphy's look is loosely based on Rollins.", "src": ["fandombgm"], "confirmed": false },
+        { "title": "Marge dresses for a crisis", "beat": 12, "tag": "Sight gag", "time": null, "text": "Frantic about Lisa in the middle of the night, Marge still takes the time to get fully dressed, pearls and all, before going out after her.", "src": ["snpp"], "confirmed": false },
+        { "title": "Moe goes gray", "beat": 14, "tag": "Sight gag", "time": null, "text": "Moe's hair is gray here, the look he keeps from then on. When he answers Bart's call, his top half doesn't line up with his body and his apron is too short.", "src": ["fandom", "wsrefs"], "confirmed": true },
+        { "title": "Arcade freeze-frame", "beat": 15, "tag": "Sight gag", "time": null, "text": "Pause on the Noiseland Arcade to read the cabinets: Eat My Shorts, Pac-Rat (a Pac-Man knockoff, with a Pac-Rat II), Itchy vs. Scratchy, Escape from Grandma's House, Robert Goulet Destroyer, Freeway and Time Waster. Sherri and Terri are playing in tandem, and Martin and Lewis are in the crowd.", "src": ["snpp", "wsrefs", "tvtropes", "wsapp"], "confirmed": true },
+        { "title": "Tetris in the background", "beat": 15, "tag": "Reference", "time": null, "text": "The music playing in the background at the arcade is borrowed from Tetris.", "src": ["wsrefs", "fandom"], "confirmed": true },
+        { "title": "Slugfest or Super Slugfest?", "beat": 15, "tag": "Goof", "time": null, "text": "The arcade cabinet calls the game Slugfest, but the title screen says Super Slugfest.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "The rearranging arcade", "beat": 15, "tag": "Goof", "time": null, "text": "The arcade's layout shifts between shots, a wall disappears, the Pac-Rat machines turn into Pac-Rat II, and Sherri and Terri show up somewhere Homer couldn't see them from where he's standing.", "src": ["wsrefs"], "confirmed": false },
+        { "title": "Largo's red pants", "beat": 17, "tag": "Goof", "time": null, "text": "Mr. Largo's pants turn red when Marge pulls Lisa away from the school.", "src": ["wsrefs", "fandom"], "confirmed": true },
+        { "title": "Who's on the curb?", "beat": 17, "tag": "Goof", "time": null, "text": "Lisa walks up to the school entrance to talk with the boys, but when Marge comes back she's standing at the roadside with them and the music teacher.", "src": ["moviemistakes"], "confirmed": false },
+        { "title": "The Jazz Hole", "beat": 19, "tag": "Reference", "time": null, "text": "The club's name may be a nod to Birdland, the famous New York basement jazz club named after Charlie Parker. It may also play on \"jass,\" an old spelling of jazz.", "src": ["wsrefs", "fandom"], "confirmed": false },
+        { "title": "Gloria sings the blues", "tag": "Reference", "time": null, "text": "Lisa's story loosely follows a 1974 All in the Family episode, \"Gloria Sings the Blues,\" about Gloria feeling low. Lisa's version adds the late-night walk, the musician and working out her feelings through music.", "src": ["fandom"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "moment",
+      "title": "At the Time",
+      "style": "items",
+      "items": [
+        { "tag": "TV in 1990", "text": "It aired Sunday, Feb. 11, 1990, on Fox. It drew a 13.8 Nielsen rating and finished 34th for the week of Feb. 5 to 11, Fox's highest-rated show that week.", "src": ["wiki"], "confirmed": false },
+        { "tag": "TV in 1990", "text": "This first season became the first Fox series ever to rank among a season's top 30 shows.", "src": ["season1"], "confirmed": false },
+        { "tag": "Pop culture", "text": "Super Slugfest spoofs Mike Tyson's Punch-Out!!, and the episode aired the same day Tyson lost his heavyweight title to Buster Douglas. About six months later Nintendo re-released the game without Tyson, swapping in a made-up champ, Mr. Dream.", "src": ["fandom"], "confirmed": false },
+        { "tag": "The news", "text": "The same day, Feb. 11, 1990, Nelson Mandela walked out of South Africa's Victor Verster prison after 27 years behind bars.", "src": ["sahistory"], "confirmed": false },
+        { "tag": "The news", "text": "Three days after it aired, on Feb. 14, Voyager 1 sent back the \"Pale Blue Dot\" photo of Earth, taken from about 3.7 billion miles away at the end of its main mission.", "src": ["us1990"], "confirmed": false },
+        { "tag": "Worth discussing", "text": "Our own connection, not a sourced claim: an episode where a little girl asks whether it would matter if she'd never existed aired the same week as a photo that showed the whole planet as one speck of light.", "src": ["us1990", "vice"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "writers",
+      "title": "Writers' Room",
+      "style": "items",
+      "items": [
+        { "tag": "The team", "text": "Al Jean and Mike Reiss wrote it, and Wes Archer directed, credited here as Wesley Meyer \"Bud\" Archer. The table draft of the script is dated July 12, 1989.", "src": ["wiki", "wsdvd"], "confirmed": true },
+        { "tag": "Brooks's idea", "text": "Producer James L. Brooks pitched the episode: Lisa is sad, and doesn't know why. Sam Simon told the staff Brooks had been trying to do this story since Taxi, and nobody would let him.", "src": ["wiki", "cracked"], "confirmed": true },
+        { "tag": "Brooks's idea", "text": "The writers felt they'd done a lot of jokey episodes and wanted something emotional. Even so, Jean and Reiss doubted a depression story would work, and Matt Groening teased them about getting the assignment. Reiss says it didn't sound fun or like a good use of animation, and nobody had much faith in it.", "src": ["wiki", "cracked"], "confirmed": true },
+        { "tag": "Brooks's idea", "text": "Reiss later caught a rerun of Brooks's The Mary Tyler Moore Show with nearly the same plot: Murray is sad, and Mary gives him a speech a lot like Marge's to Lisa. The Simpsons writers hadn't known about it.", "src": ["cracked"], "confirmed": false },
+        { "tag": "Finding Lisa", "text": "Reiss says this is the episode that establishes who Lisa is, after \"There's No Disgrace Like Home\" had her misbehaving like Bart. Al Jean says Brooks was the one who suggested making Lisa the out-of-place intellectual in the family once the show went to series.", "src": ["wiki", "vice"], "confirmed": true },
+        { "tag": "Bleeding Gums", "text": "Bleeding Gums Murphy was loosely based on blues musician Blind Lemon Jefferson. Ron Taylor did his voice, and Dan Higgins played his saxophone.", "src": ["wiki", "fandombgm"], "confirmed": true },
+        { "tag": "Characters", "text": "Mr. Largo was partly inspired by a music teacher from Groening's childhood.", "src": ["wiki"], "confirmed": true },
+        { "tag": "The song", "text": "Lisa's blues, \"Moanin' Lisa Blues,\" is credited to Al Jean, Mike Reiss, Jai Winding and John Boylan.", "src": ["wsblues"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "commentary",
+      "title": "Commentary Notes",
+      "style": "items",
+      "note": "Stories from the DVD commentary, as retold in interviews and articles.",
+      "items": [
+        { "tag": "On the track", "text": "Matt Groening, Mike Reiss, Wes Archer and Al Jean. It's on The Complete First Season DVD (Sept. 25, 2001).", "src": ["wiki", "wsdvd"], "confirmed": true }
+      ]
+    },
+    {
+      "id": "firsts",
+      "title": "Firsts & Guest Voices",
+      "style": "items",
+      "items": [
+        { "tag": "Debuts", "text": "Bleeding Gums Murphy, Ralph Wiggum and Marge's mother, Jacqueline Bouvier (in Marge's flashback), all appear for the first time by production order. The Jazz Hole and the Noiseland Arcade debut here too.", "src": ["wiki", "wsrefs", "fandom"], "confirmed": true },
+        { "tag": "Firsts", "text": "The first episode built mainly around Lisa, the first with Lisa's name in the title, the first time she cries, and the first episode with a true B-story, Homer versus Bart at video boxing.", "src": ["wsrefs", "fandom", "avclub"], "confirmed": true },
+        { "tag": "Firsts", "text": "The show's first flashback to Marge as a little girl.", "src": ["fandom"], "confirmed": false },
+        { "tag": "Guest voices", "text": "Ron Taylor voices Bleeding Gums Murphy, and Miriam Flynn plays Miss Barr, the gym teacher. In airing order it's the first episode with a special guest star from outside the regular cast; in production order that's \"Some Enchanted Evening.\"", "src": ["wiki", "tvtropes", "fandom"], "confirmed": true },
+        { "tag": "Early versions", "text": "Moe has gray hair for the first time, and keeps it from here on. Snowball II shows up even though her first-aired appearance is in \"Simpsons Roasting on an Open Fire.\"", "src": ["fandom", "wsrefs", "wsapp"], "confirmed": true },
+        { "tag": "Later payoffs", "text": "Murphy becomes Lisa's mentor and idol, and she keeps his picture on her wall. He dies in Season 6's \"'Round Springfield,\" where Lisa is the only Simpson at his funeral, Bart spends $500 on Murphy's only album, Sax on the Beach, and Lisa gets the jazz station to play it so all of Springfield hears it.", "src": ["fandombgm", "cracked"], "confirmed": true },
+        { "tag": "Later payoffs", "text": "Lisa's song turns up in a longer version on The Simpsons Sing the Blues, with Joe Walsh on slide guitar, John Sebastian on harmonica and the Tower of Power horns. In that version Lisa says she's eight, though she doesn't turn eight until \"Stark Raving Dad.\"", "src": ["wsblues", "wiki"], "confirmed": true },
+        { "tag": "Later payoffs", "text": "Taylor came back as Murphy for a duet with Lisa on the same album. When Murphy returned on the show in \"Dancin' Homer,\" Daryl L. Coley voiced him.", "src": ["fandombgm"], "confirmed": false }
+      ]
+    },
+    {
+      "id": "reception",
+      "title": "Reception & Legacy",
+      "style": "items",
+      "items": [
+        { "tag": "Critics", "text": "Gary Russell and Gareth Roberts called it the most syrupy Simpsons episode and thought the Homer-and-Bart subplot worked better than the main story. Colin Jacobson of DVD Movie Guide called it a pretty drab episode overall.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Critics", "text": "David B. Grelck gave it 2.5 out of 5 but noted that Lisa develops much of her future personality here.", "src": ["wiki"], "confirmed": true },
+        { "tag": "Critics", "text": "Nathan Rabin of The A.V. Club, in 2010, called it the least funny episode to that point, but one with more on its mind than gags. He praised Yeardley Smith's delivery of \"I'm too sad,\" found the ending's fix a little hacky, and criticized Murphy as a \"Magical Negro\" type. He said it could almost have worked as a live-action sitcom.", "src": ["avclub"], "confirmed": false },
+        { "tag": "Legacy", "text": "The episode set Lisa on her path from \"the girl Bart\" to the brainy, jazz-loving conscience of the family.", "src": ["cracked", "tvtropes", "wiki"], "confirmed": true },
+        { "tag": "Legacy", "text": "Yeardley Smith has named it one of her favorites, and Mike Reiss's 2018 memoir, Springfield Confidential, lists it among four episodes that broke new ground. Smith has said she was very sad when the show killed Murphy off.", "src": ["wiki", "cracked"], "confirmed": true },
+        { "tag": "Reruns", "text": "UK broadcasts cut much of the video-game violence, including Homer's nightmare.", "src": ["tvtropes"], "confirmed": false },
+        { "tag": "Around the world", "text": "In Latin America it's \"Lisa's Depression,\" in Spain \"The Blues of Mona Lisa,\" in Italy \"Lisa Dreams of the Blues\" and in Hungary \"Lisa and the Weltschmerz\" (all translated).", "src": ["wikisimpsons"], "confirmed": false },
+        { "tag": "Home video", "text": "In the UK it came out on VHS paired with \"Homer's Odyssey.\" In the US it was on The Best of The Simpsons, Vol. 2 VHS in 1997 with \"Bart the General,\" then The Complete First Season DVD (Sept. 25, 2001), and went digital on Dec. 20, 2010.", "src": ["wiki"], "confirmed": false }
+      ]
+    }
+  ],
+  "sources": {
+    "wiki": { "title": "Wikipedia: Moaning Lisa (The Simpsons)", "url": "https://en.wikipedia.org/wiki/Moaning_Lisa_(The_Simpsons)" },
+    "season1": { "title": "Wikipedia (Wikiwand): The Simpsons season 1", "url": "https://www.wikiwand.com/en/articles/The_Simpsons_(season_1)" },
+    "snpp": { "title": "The Simpsons Archive (SNPP): 7G06 episode capsule", "url": "https://www.simpsonsarchive.com/episodes/7G06.html" },
+    "wikisimpsons": { "title": "Wikisimpsons: Moaning Lisa", "url": "https://simpsonswiki.com/wiki/7G06" },
+    "wsquotes": { "title": "Wikisimpsons: Moaning Lisa/Quotes", "url": "https://simpsonswiki.com/wiki/Moaning_Lisa/Quotes" },
+    "wsrefs": { "title": "Wikisimpsons: Moaning Lisa/References", "url": "https://simpsonswiki.com/wiki/Moaning_Lisa/References" },
+    "wsapp": { "title": "Wikisimpsons: Moaning Lisa/Appearances", "url": "https://simpsonswiki.com/wiki/Moaning_Lisa/Appearances" },
+    "wsdvd": { "title": "Wikisimpsons: Moaning Lisa/DVD features", "url": "https://simpsonswiki.com/wiki/Moaning_Lisa/DVD_features" },
+    "wsblues": { "title": "Wikisimpsons: Moanin' Lisa Blues", "url": "https://simpsonswiki.com/wiki/Moanin'_Lisa_Blues" },
+    "fandom": { "title": "Simpsons Wiki (Fandom): Moaning Lisa/References", "url": "https://simpsons.fandom.com/wiki/Moaning_Lisa/References" },
+    "fandombgm": { "title": "Simpsons Wiki (Fandom): Bleeding Gums Murphy", "url": "https://simpsons.fandom.com/wiki/Bleeding_Gums_Murphy" },
+    "tvtropes": { "title": "TV Tropes: episode recap", "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheSimpsonsS1E6MoaningLisa" },
+    "moviemistakes": { "title": "MovieMistakes: Moaning Lisa", "url": "https://moviemistakes.com/tv3501/episode3887/chronological" },
+    "avclub": { "title": "The A.V. Club: Moaning Lisa (Nathan Rabin, 2010)", "url": "https://www.avclub.com/the-simpsons-classic-moaning-lisa-1798165467" },
+    "cracked": { "title": "Cracked: The Simpsons: How One Episode Changed Lisa Forever", "url": "https://www.cracked.com/article_33360_the-simpsons-how-one-episode-changed-lisa-forever.html" },
+    "vice": { "title": "VICE: Thirty Years with Lisa Simpson (Sara David, 2017)", "url": "https://vice.com/en/article/thirty-years-with-lisa-simpson" },
+    "hiddenremote": { "title": "Hidden Remote: Every Simpsons Ever: Moaning Lisa (Bill Reick, 2018)", "url": "https://hiddenremote.com/2018/03/27/moaning-lisa/" },
+    "sahistory": { "title": "South African History Online: Nelson Mandela released from prison", "url": "https://www.sahistory.org.za/content/nelson-mandela-released-prison-11-february-1990" },
+    "us1990": { "title": "Wikipedia (Wikiwand): 1990 in the United States", "url": "https://www.wikiwand.com/en/1990_in_the_United_States" }
+  }
+}
